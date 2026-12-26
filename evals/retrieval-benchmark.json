@@ -1,0 +1,29 @@
+{
+  "description": "Situation-phrased retrieval probes for `python3 -m tools.sophia bench`. Written before the 2026-12-26 note enrichment and deliberately avoid note titles, so they test recognition cues rather than keyword echo. Synthetic, in-distribution and author-written: a regression signal, not evidence of real user benefit. A case passes when any expected id appears in the top 3.",
+  "cases": [
+    {"question": "A medical test is 99% accurate and came back positive for a rare disease. How worried should I be?", "expected": ["base-rates"]},
+    {"question": "Most startups fail but my plan feels special; how should I estimate my chance of success?", "expected": ["base-rates"]},
+    {"question": "Everyone builds rockets this way and it is expensive; how do I find out what it really has to cost?", "expected": ["first-principles-thinking"]},
+    {"question": "If I spend my Saturday on this side project, what am I really giving up?", "expected": ["opportunity-cost"]},
+    {"question": "I have looked at forty apartments and cannot stop searching for the perfect one.", "expected": ["satisficing"]},
+    {"question": "When is a good-enough choice better than finding the best option?", "expected": ["satisficing"]},
+    {"question": "Our queue keeps growing during traffic spikes until the service runs out of memory.", "expected": ["bounded-flow"]},
+    {"question": "A client retried after a timeout and the customer was charged twice.", "expected": ["idempotency"]},
+    {"question": "How do I make a message consumer safe when the broker delivers the same message more than once?", "expected": ["idempotency"]},
+    {"question": "What condition must always stay true in my account balance code, no matter which operation runs?", "expected": ["invariants"]},
+    {"question": "Should we adopt a vector database and an agent framework for this feature or keep it simple?", "expected": ["technology-feature-judgment"]},
+    {"question": "My savings earn 4% a year but prices rise 5%; am I getting richer?", "expected": ["compounding-real-value"]},
+    {"question": "I own ten different funds; am I really spread out if they all hold the same big companies?", "expected": ["diversification"]},
+    {"question": "I keep cutting sleep to study more but my exam scores are getting worse.", "expected": ["sleep"]},
+    {"question": "People know they should wash their hands but do not; is it capability, opportunity or motivation?", "expected": ["com-b"]},
+    {"question": "I always intend to go to the gym but never actually start; how do I plan when and where?", "expected": ["implementation-intentions"]},
+    {"question": "Rereading my notes feels productive but I forget everything a week later.", "expected": ["retrieval-practice"]},
+    {"question": "New data contradicts what I told my team last month; should I change my position?", "expected": ["revise-beliefs-with-evidence"]},
+    {"question": "Before building the product, how do we write the press release and FAQ to test the idea with customers?", "expected": ["working-backwards-prfaq"]},
+    {"question": "Adding more support staff made the backlog worse because new hires slowed down the experts.", "expected": ["feedback-loops"]},
+    {"question": "Why do small advantages snowball over time into large gaps?", "expected": ["feedback-loops", "compounding-real-value"]},
+    {"question": "How do I decide when to stop gathering information and just decide?", "expected": ["satisficing", "opportunity-cost"]},
+    {"question": "The system retries failed jobs automatically; what could go wrong and how do I keep it safe?", "expected": ["idempotency", "bounded-flow"]},
+    {"question": "How should I study so I can apply ideas to new problems, not just recognise them?", "expected": ["retrieval-practice"]}
+  ]
+}

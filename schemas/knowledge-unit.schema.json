@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/yash-phoenix79/sophia/schemas/knowledge-unit.schema.json",
+  "title": "SOPHIA knowledge unit frontmatter (schema_version 2)",
+  "description": "Flat, Obsidian-compatible YAML frontmatter of one canonical knowledge note. Canonical rules live in knowledge/models/NOTE_STANDARD.md; this file is the machine-checkable subset. Relationships are NOT stored here: they live once, in the note's Connections section (see ADR 0003).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "title", "kind", "domains", "aliases", "level", "status", "reviewed", "schema_version", "evidence", "summary"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "Stable lowercase kebab-case identifier, independent of path and title. Never changed on rename (ADR 0004)."
+    },
+    "title": {"type": "string", "minLength": 3, "maxLength": 120},
+    "kind": {
+      "type": "string",
+      "enum": ["mental-model", "principle", "concept", "model", "method", "quantitative-method", "framework", "heuristic", "playbook", "formal-model", "theory", "bias", "empirical-effect", "scientific-concept"]
+    },
+    "domains": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"}},
+    "aliases": {"type": "array", "items": {"type": "string", "minLength": 2}},
+    "level": {"type": "string", "enum": ["foundation", "intermediate", "advanced"]},
+    "status": {
+      "type": "string",
+      "enum": ["candidate", "draft", "starter-reviewed", "reviewed", "superseded", "withdrawn"],
+      "description": "Document maturity. Separate from evidence strength (see `evidence`)."
+    },
+    "reviewed": {"type": "string", "format": "date", "description": "ISO date of the last actual source screening or review."},
+    "schema_version": {"type": "integer", "const": 2},
+    "evidence": {"type": "string", "minLength": 10, "maxLength": 300, "description": "Plain qualification of evidence type and strength. Not a numeric certainty score."},
+    "summary": {"type": "string", "minLength": 20, "maxLength": 300, "description": "One-sentence essence used by indexes and retrieval."}
+  }
+}

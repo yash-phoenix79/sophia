@@ -1,0 +1,678 @@
+{
+  "schema": "sophia.knowledge-graph/1",
+  "node_count": 17,
+  "edge_count": 70,
+  "nodes": [
+    {
+      "id": "base-rates",
+      "title": "Base rates and conditional probability",
+      "kind": "mental-model",
+      "domains": [
+        "probability",
+        "decision-making"
+      ],
+      "path": "knowledge/decision/base-rates.md"
+    },
+    {
+      "id": "bounded-flow",
+      "title": "Bounded flow and backpressure",
+      "kind": "model",
+      "domains": [
+        "engineering",
+        "systems"
+      ],
+      "path": "knowledge/engineering/bounded-flow.md"
+    },
+    {
+      "id": "com-b",
+      "title": "COM-B model",
+      "kind": "model",
+      "domains": [
+        "behavior",
+        "psychology",
+        "learning"
+      ],
+      "path": "knowledge/learning/com-b.md"
+    },
+    {
+      "id": "compounding-real-value",
+      "title": "Compounding and real purchasing power",
+      "kind": "quantitative-method",
+      "domains": [
+        "finance",
+        "economics"
+      ],
+      "path": "knowledge/finance/compounding-real-value.md"
+    },
+    {
+      "id": "diversification",
+      "title": "Diversification and shared exposure",
+      "kind": "mental-model",
+      "domains": [
+        "finance",
+        "risk"
+      ],
+      "path": "knowledge/finance/diversification.md"
+    },
+    {
+      "id": "feedback-loops",
+      "title": "Feedback loops",
+      "kind": "model",
+      "domains": [
+        "systems-thinking",
+        "engineering",
+        "behavior"
+      ],
+      "path": "knowledge/systems/feedback-loops.md"
+    },
+    {
+      "id": "first-principles-thinking",
+      "title": "First-principles thinking",
+      "kind": "framework",
+      "domains": [
+        "reasoning",
+        "engineering",
+        "strategy"
+      ],
+      "path": "knowledge/decision/first-principles-thinking.md"
+    },
+    {
+      "id": "idempotency",
+      "title": "Idempotency and safe retries",
+      "kind": "concept",
+      "domains": [
+        "engineering",
+        "distributed-systems"
+      ],
+      "path": "knowledge/engineering/idempotency.md"
+    },
+    {
+      "id": "implementation-intentions",
+      "title": "Implementation intentions",
+      "kind": "method",
+      "domains": [
+        "psychology",
+        "learning",
+        "behavior"
+      ],
+      "path": "knowledge/learning/implementation-intentions.md"
+    },
+    {
+      "id": "invariants",
+      "title": "Invariants",
+      "kind": "concept",
+      "domains": [
+        "engineering",
+        "software-design"
+      ],
+      "path": "knowledge/engineering/invariants.md"
+    },
+    {
+      "id": "opportunity-cost",
+      "title": "Opportunity cost",
+      "kind": "mental-model",
+      "domains": [
+        "economics",
+        "decision-making"
+      ],
+      "path": "knowledge/decision/opportunity-cost.md"
+    },
+    {
+      "id": "retrieval-practice",
+      "title": "Retrieval practice and transfer",
+      "kind": "method",
+      "domains": [
+        "learning"
+      ],
+      "path": "knowledge/learning/retrieval-practice.md"
+    },
+    {
+      "id": "revise-beliefs-with-evidence",
+      "title": "Revise beliefs when evidence changes",
+      "kind": "principle",
+      "domains": [
+        "epistemology",
+        "decision-making",
+        "learning"
+      ],
+      "path": "knowledge/principles/revise-beliefs-with-evidence.md"
+    },
+    {
+      "id": "satisficing",
+      "title": "Satisficing",
+      "kind": "mental-model",
+      "domains": [
+        "decision-making",
+        "economics",
+        "psychology"
+      ],
+      "path": "knowledge/decision/satisficing.md"
+    },
+    {
+      "id": "sleep",
+      "title": "Sleep, capacity and recovery",
+      "kind": "principle",
+      "domains": [
+        "health",
+        "learning"
+      ],
+      "path": "knowledge/health/sleep.md"
+    },
+    {
+      "id": "technology-feature-judgment",
+      "title": "Technology and Feature Judgment — When to Use What",
+      "kind": "playbook",
+      "domains": [
+        "engineering",
+        "ai-engineering",
+        "product",
+        "decision-making"
+      ],
+      "path": "knowledge/engineering/technology-selection.md"
+    },
+    {
+      "id": "working-backwards-prfaq",
+      "title": "Working Backwards — First-Principles Product Discovery and PRFAQ",
+      "kind": "playbook",
+      "domains": [
+        "product",
+        "entrepreneurship",
+        "engineering",
+        "decision-making"
+      ],
+      "path": "knowledge/product/working-backwards.md"
+    }
+  ],
+  "edges": [
+    {
+      "source": "base-rates",
+      "predicate": "applies-in",
+      "target": "working-backwards-prfaq",
+      "class": "associative",
+      "rationale": "check compelling customer anecdotes and demand claims against how often similar requests or launches actually turned into usage."
+    },
+    {
+      "source": "base-rates",
+      "predicate": "complements",
+      "target": "diversification",
+      "class": "associative",
+      "rationale": "a low probability of loss does not settle a risk decision; how much exposure you hold and how correlated it is decide the damage when the rare event happens."
+    },
+    {
+      "source": "base-rates",
+      "predicate": "complements",
+      "target": "revise-beliefs-with-evidence",
+      "class": "associative",
+      "rationale": "the base rate is the prior and the signal's hit and false-alarm rates set the size of the update; revising beliefs without a prior over-reacts to vivid evidence."
+    },
+    {
+      "source": "base-rates",
+      "predicate": "contrasts",
+      "target": "first-principles-thinking",
+      "class": "associative",
+      "rationale": "base rates reason from how often similar cases turned out (outside view), whereas first principles derive from mechanism; use the reference class when mechanisms are poorly known, and derivation when the case really differs."
+    },
+    {
+      "source": "bounded-flow",
+      "predicate": "analogous-to",
+      "target": "diversification",
+      "class": "analogy",
+      "rationale": "shuffle sharding and per-tenant isolation limit correlated blast radius like spreading holdings; the analogy breaks because shards can share hidden dependencies (hosts, networks) that engineers can inspect and redesign."
+    },
+    {
+      "source": "bounded-flow",
+      "predicate": "applies-in",
+      "target": "technology-feature-judgment",
+      "class": "associative",
+      "rationale": "when deciding to add a queue, remember it absorbs bursts but cannot fix sustained mismatch and lengthens recovery after outages."
+    },
+    {
+      "source": "bounded-flow",
+      "predicate": "complements",
+      "target": "opportunity-cost",
+      "class": "associative",
+      "rationale": "every unit of capacity spent on doomed or low-priority work is unavailable for goodput, which is why shedding by criticality is a value decision."
+    },
+    {
+      "source": "bounded-flow",
+      "predicate": "specializes",
+      "target": "feedback-loops",
+      "class": "formal",
+      "rationale": "backpressure is a balancing loop from receiver to producer; unbudgeted retries turn overload into a reinforcing loop, as in the AWS 2021 congestion."
+    },
+    {
+      "source": "com-b",
+      "predicate": "complements",
+      "target": "feedback-loops",
+      "class": "associative",
+      "rationale": "COM-B claims behavior feeds back on its own components; loop thinking shows how that can reinforce or dampen change, subject to observation."
+    },
+    {
+      "source": "com-b",
+      "predicate": "complements",
+      "target": "implementation-intentions",
+      "class": "associative",
+      "rationale": "when diagnosis points to a missing cue or start-up friction, an if-then plan specifies the feasible cue-action; COM-B decides whether that tool fits at all."
+    },
+    {
+      "source": "com-b",
+      "predicate": "complements",
+      "target": "revise-beliefs-with-evidence",
+      "class": "associative",
+      "rationale": "the chosen barrier is a hypothesis; observed attempts after a small test are the evidence that should update it."
+    },
+    {
+      "source": "com-b",
+      "predicate": "complements",
+      "target": "sleep",
+      "class": "associative",
+      "rationale": "sleep and recovery shape physical and psychological capability, so an apparent motivation gap may be a capacity limit that must be respected."
+    },
+    {
+      "source": "com-b",
+      "predicate": "limits",
+      "target": "retrieval-practice",
+      "class": "formal",
+      "rationale": "insufficient skill, time or capacity can make a particular retrieval exercise inappropriate; a capability gap may call for worked examples first."
+    },
+    {
+      "source": "compounding-real-value",
+      "predicate": "complements",
+      "target": "base-rates",
+      "class": "associative",
+      "rationale": "the assumed rate should come from a reference class of historical outcomes and a range, not a single hoped-for number."
+    },
+    {
+      "source": "compounding-real-value",
+      "predicate": "complements",
+      "target": "opportunity-cost",
+      "class": "associative",
+      "rationale": "compounding turns a forgone real rate into a forgone future amount, so alternatives should be compared in real terms over the same horizon."
+    },
+    {
+      "source": "compounding-real-value",
+      "predicate": "complements",
+      "target": "revise-beliefs-with-evidence",
+      "class": "associative",
+      "rationale": "a projection is a hypothesis; when published inflation or realized returns differ from the assumed inputs, update the inputs rather than defend the old total."
+    },
+    {
+      "source": "diversification",
+      "predicate": "complements",
+      "target": "base-rates",
+      "class": "associative",
+      "rationale": "distinguish assumed probabilities and correlations from observed frequencies; probability alone does not settle how much exposure to accept."
+    },
+    {
+      "source": "diversification",
+      "predicate": "complements",
+      "target": "opportunity-cost",
+      "class": "associative",
+      "rationale": "diversifying gives up the upside of a concentrated bet and may add fees, so the risk reduction should be weighed against what is forgone."
+    },
+    {
+      "source": "diversification",
+      "predicate": "complements",
+      "target": "revise-beliefs-with-evidence",
+      "class": "associative",
+      "rationale": "dependence between holdings is an estimate that should be re-checked when holdings, fund contents or market behaviour change."
+    },
+    {
+      "source": "diversification",
+      "predicate": "limits",
+      "target": "compounding-real-value",
+      "class": "formal",
+      "rationale": "uncertain and shared exposures mean a single assumed compounding rate hides the range of outcomes a portfolio can actually produce."
+    },
+    {
+      "source": "feedback-loops",
+      "predicate": "applies-in",
+      "target": "retrieval-practice",
+      "class": "associative",
+      "rationale": "attempt, check and repair form a balancing loop on recall errors whose usefulness depends on the feedback delay and on what the check actually measures."
+    },
+    {
+      "source": "feedback-loops",
+      "predicate": "applies-in",
+      "target": "working-backwards-prfaq",
+      "class": "associative",
+      "rationale": "adoption and distribution questions in a PRFAQ are hypotheses about loops (use, referral, trust) that a bounded test should confirm before scale."
+    },
+    {
+      "source": "feedback-loops",
+      "predicate": "complements",
+      "target": "compounding-real-value",
+      "class": "associative",
+      "rationale": "accumulation can be modeled quantitatively; not all exponential effects share a feedback mechanism, so name the return path before calling growth a loop."
+    },
+    {
+      "source": "feedback-loops",
+      "predicate": "limits",
+      "target": "idempotency",
+      "class": "formal",
+      "rationale": "idempotency makes a repeated request correct, but loop analysis shows the retries can still amplify load and sustain an overload, so safe retries also need budgets and backoff."
+    },
+    {
+      "source": "first-principles-thinking",
+      "predicate": "applies-in",
+      "target": "idempotency",
+      "class": "associative",
+      "rationale": "derive replay behaviour from the invariant and the failure window between applying and acknowledging, instead of starting from a framework."
+    },
+    {
+      "source": "first-principles-thinking",
+      "predicate": "applies-in",
+      "target": "invariants",
+      "class": "associative",
+      "rationale": "explicit requirements become invariants that constrain every valid state, which is the \"must be true\" layer this method extracts."
+    },
+    {
+      "source": "first-principles-thinking",
+      "predicate": "complements",
+      "target": "revise-beliefs-with-evidence",
+      "class": "associative",
+      "rationale": "tests of the decisive assumption can overturn a derivation, so the loop needs a rule for updating."
+    },
+    {
+      "source": "first-principles-thinking",
+      "predicate": "complements",
+      "target": "technology-feature-judgment",
+      "class": "associative",
+      "rationale": "deriving from fundamentals must be checked against the smallest proven baseline before building something new."
+    },
+    {
+      "source": "first-principles-thinking",
+      "predicate": "complements",
+      "target": "working-backwards-prfaq",
+      "class": "associative",
+      "rationale": "Working Backwards establishes the customer problem and observable value; first principles then derives a minimal mechanism to deliver it."
+    },
+    {
+      "source": "idempotency",
+      "predicate": "applies-in",
+      "target": "technology-feature-judgment",
+      "class": "associative",
+      "rationale": "deterministic workflows and bounded agents with retries and checkpoints are only safe when each side-effecting step or tool call is idempotent."
+    },
+    {
+      "source": "idempotency",
+      "predicate": "complements",
+      "target": "bounded-flow",
+      "class": "associative",
+      "rationale": "idempotency makes a retry correct while retry budgets, backoff and jitter make it affordable; a system needs both to survive timeouts under load."
+    },
+    {
+      "source": "idempotency",
+      "predicate": "specializes",
+      "target": "invariants",
+      "class": "formal",
+      "rationale": "an idempotency key enforces one specific invariant, at most one durable effect per caller-scoped intent, and it holds only if checked in the same atomic step as the mutation."
+    },
+    {
+      "source": "implementation-intentions",
+      "predicate": "analogous-to",
+      "target": "feedback-loops",
+      "class": "analogy",
+      "rationale": "plan, observe and revise form a corrective loop; the analogy breaks because a person's priorities can change the goal itself, not only the action."
+    },
+    {
+      "source": "implementation-intentions",
+      "predicate": "applies-in",
+      "target": "retrieval-practice",
+      "class": "associative",
+      "rationale": "a specific cue can start an observable retrieval attempt, the step that study plans most often skip."
+    },
+    {
+      "source": "implementation-intentions",
+      "predicate": "complements",
+      "target": "opportunity-cost",
+      "class": "associative",
+      "rationale": "each plan claims a time slot, so reserve capacity for the actual chosen goal rather than stacking plans."
+    },
+    {
+      "source": "implementation-intentions",
+      "predicate": "complements",
+      "target": "revise-beliefs-with-evidence",
+      "class": "associative",
+      "rationale": "the cue/attempt/result record is the evidence for revising a plan instead of blaming the person."
+    },
+    {
+      "source": "invariants",
+      "predicate": "analogous-to",
+      "target": "feedback-loops",
+      "class": "analogy",
+      "rationale": "a balancing loop pulls a system back toward a set point after drift; the analogy breaks because an invariant forbids the violating transition instead of correcting it afterwards."
+    },
+    {
+      "source": "invariants",
+      "predicate": "applies-in",
+      "target": "bounded-flow",
+      "class": "associative",
+      "rationale": "a queue bound or in-flight limit is a resource invariant, and it holds only if every enqueue path, including retries, checks it atomically."
+    },
+    {
+      "source": "invariants",
+      "predicate": "applies-in",
+      "target": "technology-feature-judgment",
+      "class": "associative",
+      "rationale": "policy, permissions and records need invariants enforced by deterministic code or database constraints, which is why the playbook keeps models out of that authority."
+    },
+    {
+      "source": "invariants",
+      "predicate": "complements",
+      "target": "first-principles-thinking",
+      "class": "associative",
+      "rationale": "stating what must always be true of a system is reasoning from its axioms; invariants then make those axioms checkable on every change."
+    },
+    {
+      "source": "opportunity-cost",
+      "predicate": "applies-in",
+      "target": "sleep",
+      "class": "associative",
+      "rationale": "trading sleep for extra work hours has an opportunity cost in next-day attention and health that a simple hours count hides."
+    },
+    {
+      "source": "opportunity-cost",
+      "predicate": "applies-in",
+      "target": "technology-feature-judgment",
+      "class": "associative",
+      "rationale": "a feature's cost includes the evidenced work it displaces, which is why the smallest sufficient alternative is the comparison point."
+    },
+    {
+      "source": "opportunity-cost",
+      "predicate": "applies-in",
+      "target": "working-backwards-prfaq",
+      "class": "associative",
+      "rationale": "before committing to build, compare the proposed product against the best alternative use of the same team and time, not against doing nothing."
+    },
+    {
+      "source": "opportunity-cost",
+      "predicate": "complements",
+      "target": "bounded-flow",
+      "class": "associative",
+      "rationale": "a hard capacity bound makes displacement explicit at system level: admitting one more item means delaying or rejecting another."
+    },
+    {
+      "source": "opportunity-cost",
+      "predicate": "complements",
+      "target": "compounding-real-value",
+      "class": "associative",
+      "rationale": "money spent today forgoes its compounded real growth, so the displaced alternative grows with the time horizon."
+    },
+    {
+      "source": "retrieval-practice",
+      "predicate": "applies-in",
+      "target": "invariants",
+      "class": "associative",
+      "rationale": "reconstructing a design condition from first principles is a retrieval attempt, more durable than memorizing the rule's wording."
+    },
+    {
+      "source": "retrieval-practice",
+      "predicate": "complements",
+      "target": "feedback-loops",
+      "class": "associative",
+      "rationale": "attempt, check and correct is a corrective loop; without the feedback step the loop can amplify errors instead."
+    },
+    {
+      "source": "retrieval-practice",
+      "predicate": "complements",
+      "target": "first-principles-thinking",
+      "class": "associative",
+      "rationale": "rebuilding a mechanism from primitives is effortful retrieval and also exposes gaps that rereading hides."
+    },
+    {
+      "source": "retrieval-practice",
+      "predicate": "complements",
+      "target": "revise-beliefs-with-evidence",
+      "class": "associative",
+      "rationale": "a closed-book attempt replaces the misleading feeling of familiarity with evidence of what is actually known."
+    },
+    {
+      "source": "revise-beliefs-with-evidence",
+      "predicate": "analogous-to",
+      "target": "feedback-loops",
+      "class": "analogy",
+      "rationale": "belief revision works like a balancing loop on prediction error; the analogy breaks because confirmation bias can make the loop reinforcing and evidence is not a physical flow."
+    },
+    {
+      "source": "revise-beliefs-with-evidence",
+      "predicate": "applies-in",
+      "target": "technology-feature-judgment",
+      "class": "associative",
+      "rationale": "a fair held-out comparison against a simple baseline is the evidence that should narrow or revise a belief that a richer tool is better."
+    },
+    {
+      "source": "revise-beliefs-with-evidence",
+      "predicate": "applies-in",
+      "target": "working-backwards-prfaq",
+      "class": "associative",
+      "rationale": "compare evidence against product hypotheses and pre-set kill criteria so a compelling PRFAQ cannot outlive its disconfirming test."
+    },
+    {
+      "source": "revise-beliefs-with-evidence",
+      "predicate": "complements",
+      "target": "base-rates",
+      "class": "associative",
+      "rationale": "incorporate prior evidence and avoid overreacting to one observation; base rates supply the prior that the update starts from."
+    },
+    {
+      "source": "satisficing",
+      "predicate": "applies-in",
+      "target": "technology-feature-judgment",
+      "class": "associative",
+      "rationale": "take the smallest sufficient baseline when the extra features of richer options lack evidence of need."
+    },
+    {
+      "source": "satisficing",
+      "predicate": "complements",
+      "target": "first-principles-thinking",
+      "class": "associative",
+      "rationale": "derive the acceptance constraints from what must actually be true, instead of copying an existing solution's feature list as the threshold."
+    },
+    {
+      "source": "satisficing",
+      "predicate": "complements",
+      "target": "opportunity-cost",
+      "class": "associative",
+      "rationale": "search time itself competes with other uses, so the cost of continuing to search sets where the aspiration threshold should stop the search."
+    },
+    {
+      "source": "satisficing",
+      "predicate": "complements",
+      "target": "revise-beliefs-with-evidence",
+      "class": "associative",
+      "rationale": "the reopening trigger is a belief-revision rule: reopen a settled decision only when a relevant assumption materially changes."
+    },
+    {
+      "source": "sleep",
+      "predicate": "analogous-to",
+      "target": "bounded-flow",
+      "class": "analogy",
+      "rationale": "running above sustainable capacity builds a backlog in both; the analogy breaks because sleep debt is biological, its recovery is not a simple drain rate, and the person cannot see their own queue."
+    },
+    {
+      "source": "sleep",
+      "predicate": "complements",
+      "target": "implementation-intentions",
+      "class": "associative",
+      "rationale": "an if-then cue can support a consistent bedtime routine, but a rigid plan must not override recovery needs."
+    },
+    {
+      "source": "sleep",
+      "predicate": "complements",
+      "target": "opportunity-cost",
+      "class": "associative",
+      "rationale": "counting recovery as a real use of time exposes the hidden cost of trading sleep hours for work hours."
+    },
+    {
+      "source": "sleep",
+      "predicate": "complements",
+      "target": "revise-beliefs-with-evidence",
+      "class": "associative",
+      "rationale": "because felt sleepiness plateaus while performance falls, judge readiness by objective signals such as errors rather than by self-report."
+    },
+    {
+      "source": "sleep",
+      "predicate": "limits",
+      "target": "retrieval-practice",
+      "class": "formal",
+      "rationale": "insufficient sleep reduces attention and memory, so study plans that cut sleep to add practice can undermine the learning they aim for."
+    },
+    {
+      "source": "technology-feature-judgment",
+      "predicate": "complements",
+      "target": "first-principles-thinking",
+      "class": "associative",
+      "rationale": "first principles strips a requirement down to the real need; the ladder then rebuilds the minimal system that meets it."
+    },
+    {
+      "source": "technology-feature-judgment",
+      "predicate": "complements",
+      "target": "revise-beliefs-with-evidence",
+      "class": "associative",
+      "rationale": "the experiment step with pass/fail criteria set in advance is how enthusiasm for a tool gets updated by evidence instead of by fashion."
+    },
+    {
+      "source": "technology-feature-judgment",
+      "predicate": "complements",
+      "target": "working-backwards-prfaq",
+      "class": "associative",
+      "rationale": "working backwards supplies the customer outcome the feature gate starts from, while this playbook decides the smallest technology that delivers it."
+    },
+    {
+      "source": "technology-feature-judgment",
+      "predicate": "requires",
+      "target": "opportunity-cost",
+      "class": "formal",
+      "rationale": "the gate's question about which existing commitment a feature displaces cannot be answered without pricing the forgone alternative."
+    },
+    {
+      "source": "technology-feature-judgment",
+      "predicate": "specializes",
+      "target": "satisficing",
+      "class": "formal",
+      "rationale": "\"choose the first rung that passes\" is an aspiration-level stopping rule applied to architecture, trading optimality for lower search and maintenance cost."
+    },
+    {
+      "source": "working-backwards-prfaq",
+      "predicate": "complements",
+      "target": "com-b",
+      "class": "associative",
+      "rationale": "the adoption questions (discover, trust, try, switch, return) map onto capability, opportunity and motivation barriers, which helps diagnose why a valued product is not adopted."
+    },
+    {
+      "source": "working-backwards-prfaq",
+      "predicate": "complements",
+      "target": "satisficing",
+      "class": "associative",
+      "rationale": "the playbook's stop rule (research until evidence supports the next decision) is a satisficing threshold that prevents endless discovery."
+    },
+    {
+      "source": "working-backwards-prfaq",
+      "predicate": "complements",
+      "target": "technology-feature-judgment",
+      "class": "associative",
+      "rationale": "the product decision comes first and defers architecture; technology selection then chooses the simplest build or reuse that serves the approved outcome."
+    }
+  ]
+}

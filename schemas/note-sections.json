@@ -1,0 +1,16 @@
+{
+  "description": "Required H2 sections per note kind, in required relative order. Extra sections are allowed between them. Headings are matched case-insensitively after removing a trailing parenthetical, so 'Case study (documented)' matches 'case study'. Canonical rationale: knowledge/models/NOTE_STANDARD.md section 3 and ADR 0002.",
+  "min_section_chars": 40,
+  "min_connections": 3,
+  "min_rationale_chars": 25,
+  "profiles": {
+    "knowledge-unit": {
+      "applies_to": ["mental-model", "principle", "concept", "model", "method", "quantitative-method", "framework", "heuristic", "formal-model", "theory", "bias", "empirical-effect", "scientific-concept"],
+      "required": ["essence", "how it works", "case study", "real-world examples", "when to use it", "common mistakes", "try it now", "limits and counterexamples", "evidence and uncertainty", "connections", "sources"]
+    },
+    "playbook": {
+      "applies_to": ["playbook"],
+      "required": ["essence", "when to use it", "common mistakes", "try it now", "limits and counterexamples", "connections", "sources"]
+    }
+  }
+}

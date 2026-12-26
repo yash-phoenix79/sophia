@@ -1,5 +1,7 @@
 # SOPHIA — Typed knowledge relationship graph
 
+> **Note (2026-12-26):** for published notes, the authoritative typed graph is now generated from the notes' Connections sections: see [generated/knowledge-graph.md](../../generated/knowledge-graph.md). The core network below is the earlier hand-drawn view and may differ. The candidate network remains curated here.
+
 **Scope:** a human-readable semantic navigation map alongside the [catalog](README.md); 17 published notes covered. Edges below are selected explicit links or manually typed interpretations of existing starter-note connections. They are not causal assertions, all possible relationships, or a graph retrieval implementation. New v1 notes contain canonical typed links with explanations; older starter notes retain their original text. This graph is a derived/manual view with the catalog and note content as canonical; don't maintain an independent graph database. Open with Markdown/Mermaid or use Obsidian native Graph View for the actual note links. The native graph shows link connectivity, not predicate semantics.
 
 ## Core published-note network

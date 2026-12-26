@@ -1,0 +1,636 @@
+{
+  "schema": "sophia.knowledge-index/1",
+  "unit_count": 17,
+  "units": [
+    {
+      "id": "base-rates",
+      "title": "Base rates and conditional probability",
+      "kind": "mental-model",
+      "domains": [
+        "probability",
+        "decision-making"
+      ],
+      "aliases": [
+        "base-rate neglect",
+        "prior probability",
+        "Bayes theorem",
+        "Bayes' rule",
+        "positive predictive value"
+      ],
+      "level": "foundation",
+      "status": "draft",
+      "evidence": "mathematical identity (Bayes' theorem) plus replicated survey and experimental findings that people neglect base rates; the size of format effects varies by study",
+      "summary": "What a positive signal means depends on how common the event is in the first place, so combine the base rate with the signal's hit and false-alarm rates before trusting an alert, test or anecdote.",
+      "path": "knowledge/decision/base-rates.md",
+      "sections": [
+        "Essence",
+        "Origins and first principles",
+        "How it works",
+        "Case study (documented)",
+        "Real-world examples",
+        "When to use it",
+        "Common mistakes",
+        "Try it now",
+        "Limits and counterexamples",
+        "Evidence and uncertainty",
+        "Connections",
+        "Sources"
+      ],
+      "essence": "A signal's meaning depends on how often the underlying event occurs, as well as on how the signal behaves when the event is present and when it is absent. When the event is rare, even an accurate detector can produce mostly false alarms. The probability of the event given the signal is not, in general, the same as the probability of the signal given the event.",
+      "when_to_use": "- \"The test came back positive. How worried should I be?\"\n- \"This alert is 99% accurate, so why are most of the pages noise?\"\n- \"The model flagged this account as fraud. Should we block it?\"\n- \"A customer story is compelling. Is it typical or a rare outlier?\"\n- \"Our detector caught 9 of 10 known bugs. Does that mean a flag is 90% likely to be a bug?\"\n- \"How likely is this forecast, screening result or piece of evidence to be right, given how rare the thing is?\"\n- Symptoms: someone quotes sensitivity or accuracy but not prevalence; the event is rare; there are many more negatives than positives; a vivid single case is driving a decision.\n- Necessary conditions: you can name a reasonable reference class and get at least rough estimates of the prior, hit rate and false-alarm rate, or you can bound them and run a sensitivity check.\n- **Not when:** you already have direct, well-measured posterior data for this exact population (for example, the measured precision of an alert in production); or the case clearly differs in mechanism from every available reference class. Then a borrowed base rate adds false confidence."
+    },
+    {
+      "id": "bounded-flow",
+      "title": "Bounded flow and backpressure",
+      "kind": "model",
+      "domains": [
+        "engineering",
+        "systems"
+      ],
+      "aliases": [
+        "backpressure",
+        "load shedding",
+        "admission control",
+        "bounded queues",
+        "overload protection"
+      ],
+      "level": "intermediate",
+      "status": "draft",
+      "evidence": "rate-balance arithmetic plus practitioner guidance from Google SRE and AWS Builders' Library; one published AWS incident summary; no controlled comparison",
+      "summary": "When arrivals persistently exceed capacity, backlog grows without limit, so every queue needs an explicit bound and an overflow policy (backpressure, rejection, shedding or degradation) rather than a bigger buffer.",
+      "path": "knowledge/engineering/bounded-flow.md",
+      "sections": [
+        "Essence",
+        "Origins and first principles",
+        "How it works",
+        "Case study",
+        "Real-world examples",
+        "When to use it",
+        "Common mistakes",
+        "Try it now",
+        "Limits and counterexamples",
+        "Evidence and uncertainty",
+        "Connections",
+        "Sources"
+      ],
+      "essence": "When arrivals persistently exceed sustainable processing capacity, unfinished work accumulates. A larger queue can absorb a brief burst, but it cannot fix a sustained rate mismatch. Backpressure is feedback from a constrained receiver toward the upstream producer to limit demand; admission control, bounded queues and load shedding are complementary ways to protect a service so that the work it does accept still finishes in time to be useful.",
+      "when_to_use": "Recognition cues, in the words engineers actually use:\n\n- \"Latency is fine at normal load but p99 goes vertical during peaks.\" \"Memory keeps climbing until the process gets OOM-killed.\"\n- \"The queue depth / consumer lag keeps growing and never drains.\" \"How big should this buffer be?\"\n- \"Our dependency slowed down and now we're timing out and retrying, and it's getting worse.\"\n- \"We recovered from the outage but it took hours to work through the backlog.\"\n- \"Should I add more workers, a bigger queue, or rate limiting?\" \"How many retries should the client do?\"\n- \"One noisy customer is starving everyone else.\" \"Should we put a queue in front of this service?\"\n- Designing producer/consumer pipelines, streaming systems, async job processors, API gateways, connection pools or agent loops that fan out tool calls.\n- Necessary condition: there is a finite resource and a demand rate that can exceed it, at least in bursts. Before adding workers, measure arrival rate, service capacity, queue age, resource limits and the actual bottleneck.\n\n**Not when:**\n\n- Demand is reliably and comfortably below capacity with no burst or dependency risk; a simple buffer suffices.\n- The work must never be dropped and can wait arbitrarily (some batch reconciliation); then the problem is durable storage and recovery time, not shedding.\n- The bottleneck is correctness (duplicates, lost updates), not capacity; see idempotency and invariants instead."
+    },
+    {
+      "id": "com-b",
+      "title": "COM-B model",
+      "kind": "model",
+      "domains": [
+        "behavior",
+        "psychology",
+        "learning"
+      ],
+      "aliases": [
+        "capability opportunity motivation behavior",
+        "behaviour change wheel core"
+      ],
+      "level": "foundation",
+      "status": "draft",
+      "evidence": "published conceptual framework built from a review of 19 earlier frameworks; coding reliability tested on two policy documents; no direct evidence in the source that using it yields more effective interventions",
+      "summary": "Behavior depends on capability, opportunity and motivation together, so diagnose which is plausibly missing before choosing a technique or giving more information.",
+      "path": "knowledge/learning/com-b.md",
+      "sections": [
+        "Essence",
+        "Origins and first principles",
+        "How it works",
+        "Case study",
+        "Real-world examples",
+        "When to use it",
+        "Common mistakes",
+        "Try it now",
+        "Limits and counterexamples",
+        "Evidence and uncertainty",
+        "Connections",
+        "Sources"
+      ],
+      "essence": "A behavioral difficulty may reflect limited capability, limited opportunity, motivation, or their interaction. Identify a plausible barrier before prescribing a technique or more information.",
+      "when_to_use": "Use when a voluntary chosen action repeatedly does not occur despite stated intention, or when the same advice has not helped. Questions people actually ask:\n\n- \"I keep saying I'll do it. Why don't I?\"\n- \"We explained the new process three times and nobody follows it.\"\n- \"Is this a motivation problem or something else?\"\n- \"Reminders aren't working. What should I try instead?\"\n- \"Why does my study plan fall apart every week?\"\n- \"Users say they want the feature but don't use it.\"\n\nSymptoms: the default explanation is laziness or willpower; more information has already been given; the behavior happens in one setting but not another. The person may need skill, capacity, a better opportunity, a different cue or support, or may genuinely prefer another goal. More than one barrier can matter.\n\nNecessary conditions: a concrete, observable behavior; someone who wants the change (or a legitimate, consented reason to design for it); a way to observe whether it happened.\n\n**Not when:**\n\n- The behavior is not defined yet (\"be healthier\"); first make it specific.\n- The person has decided they do not want the goal; respect informed refusal rather than hunting for a \"barrier\".\n- The question is medical or mental-health diagnosis; do not infer diagnoses from text.\n- The aim is to manipulate someone into a behavior against their interests.\n- You need a predicted effect size; COM-B does not supply one."
+    },
+    {
+      "id": "compounding-real-value",
+      "title": "Compounding and real purchasing power",
+      "kind": "quantitative-method",
+      "domains": [
+        "finance",
+        "economics"
+      ],
+      "aliases": [
+        "compound interest",
+        "real return",
+        "inflation-adjusted value",
+        "purchasing power",
+        "nominal vs real"
+      ],
+      "level": "foundation",
+      "status": "draft",
+      "evidence": "arithmetic identity plus official statistical definitions (BLS, ECB, CFPB); no claim about future returns or inflation",
+      "summary": "Growth that is reinvested multiplies as (1+r)^n, but only growth beyond the rise in prices adds purchasing power, so projections must state rate, period, flows, costs and the inflation measure.",
+      "path": "knowledge/finance/compounding-real-value.md",
+      "sections": [
+        "Essence",
+        "Origins and first principles",
+        "How it works",
+        "Case study",
+        "Real-world examples",
+        "When to use it",
+        "Common mistakes",
+        "Try it now",
+        "Limits and counterexamples",
+        "Evidence and uncertainty",
+        "Connections",
+        "Sources"
+      ],
+      "essence": "With reinvested returns at a constant effective rate r per period and no cash flows, an initial amount P becomes P × (1+r)^n after n periods. What that amount can buy depends on how much prices rose over the same time, so a nominal number is only meaningful after it is divided by the change in the price level.",
+      "when_to_use": "- \"If I save this amount for 20 years, what will it actually be worth?\"\n- \"My salary went up 3%. Am I better off?\"\n- \"This calculator says I'll have a million. Is that in today's money?\"\n- \"Should I compare these two options by their nominal totals?\"\n- \"Why does a 1% fee matter so much over a long time?\"\n- \"Is a 5% savings rate good if inflation is 4%?\"\n- \"Two projections use different time units or compounding frequencies. How do I compare them?\"\n- Symptoms: a projection with no stated inflation measure; mixing annual rates with monthly periods; comparing amounts from different years as if they were the same money.\n- Necessary conditions: you can state a rate (or a range), a period, flows, costs and a price measure.\n- **Not when:** you need a forecast of what markets will return (this method does not provide one); the decision is driven by liquidity, safety or debt-repayment needs that the arithmetic does not capture; or you need personal tax, retirement or investment advice. For individual decisions a qualified, regulated professional is preferable; this note is general education, not a recommendation."
+    },
+    {
+      "id": "diversification",
+      "title": "Diversification and shared exposure",
+      "kind": "mental-model",
+      "domains": [
+        "finance",
+        "risk"
+      ],
+      "aliases": [
+        "spreading risk",
+        "concentration risk",
+        "portfolio overlap",
+        "correlation",
+        "do not put all your eggs in one basket"
+      ],
+      "level": "foundation",
+      "status": "draft",
+      "evidence": "investor-education guidance (SEC, FINRA) plus portfolio arithmetic; reduces some risks under stated conditions; no guarantee against loss",
+      "summary": "Spreading money across holdings reduces risk only to the extent they do not share the same underlying drivers, so judge weights and dependence, not the number of names, and expect no protection from system-wide loss.",
+      "path": "knowledge/finance/diversification.md",
+      "sections": [
+        "Essence",
+        "Origins and first principles",
+        "How it works",
+        "Case study",
+        "Real-world examples",
+        "When to use it",
+        "Common mistakes",
+        "Try it now",
+        "Limits and counterexamples",
+        "Evidence and uncertainty",
+        "Connections",
+        "Sources"
+      ],
+      "essence": "Spreading exposure can reduce concentration in a single asset, sector, issuer or shared driver. What matters is the weights and how much the holdings depend on the same causes, not how many holdings there are. Diversification may reduce some risks but does not eliminate loss or system-wide risk.",
+      "when_to_use": "- \"I own five funds. Am I diversified?\"\n- \"Most of my savings is in my employer's stock. Is that a problem?\"\n- \"Do these two ETFs overlap?\"\n- \"Why did everything I own fall at the same time?\"\n- \"Should I add another fund to reduce risk?\"\n- \"My portfolio drifted after a big rally. What changed?\"\n- Outside finance: \"All our critical vendors are in one region\" or \"every backup is in the same building\".\n- Symptoms: the same top holdings appear in several funds; one sector, issuer, country or employer dominates; holdings that \"always\" moved apart all fell together.\n- Necessary conditions: you can see what each holding contains and its weight.\n- **Not when:** the question is which specific product to buy or what allocation suits a person (that depends on goals, horizon, risk tolerance, taxes and local regulation; a qualified professional is preferable); the goal is protection against a system-wide shock that every holding shares; or you lack holdings data and would be guessing."
+    },
+    {
+      "id": "feedback-loops",
+      "title": "Feedback loops",
+      "kind": "model",
+      "domains": [
+        "systems-thinking",
+        "engineering",
+        "behavior"
+      ],
+      "aliases": [
+        "causal feedback",
+        "reinforcing and balancing feedback",
+        "vicious cycle",
+        "virtuous cycle",
+        "retry storm"
+      ],
+      "level": "foundation",
+      "status": "draft",
+      "evidence": "established systems-dynamics concept; one documented regulator case and engineering papers; polarity of any real loop is an empirical question",
+      "summary": "When a change flows through other variables and returns to influence its own cause, the closed loop either amplifies the change (reinforcing) or opposes it (balancing), and delays and limits decide what actually happens.",
+      "path": "knowledge/systems/feedback-loops.md",
+      "sections": [
+        "Essence",
+        "Origins and first principles",
+        "How it works",
+        "Case study",
+        "Real-world examples",
+        "When to use it",
+        "Common mistakes",
+        "Try it now",
+        "Limits and counterexamples",
+        "Evidence and uncertainty",
+        "Connections",
+        "Sources"
+      ],
+      "essence": "A feedback loop exists when a change affects other variables and those effects eventually influence the original variable. The closed chain may amplify a disturbance (reinforcing) or counteract it (balancing); neither kind is good or bad in itself.",
+      "when_to_use": "- \"Why does this keep getting worse the harder we push?\" or \"Why does it swing back and forth?\"\n- \"The outage started from a small blip, so why didn't it recover when the blip ended?\"\n- \"We added retries (or a bonus, or a reminder) and things got worse.\"\n- \"Every fix we make seems to come back as a new problem next quarter.\"\n- Symptoms: oscillation, runaway growth or collapse, a response that feeds back into its own cause, an intervention that produces the opposite of its aim.\n- Ask which variable accumulates and whether the returning effect is delayed.\n- Necessary condition: a plausible *closed* causal path, not just a chain or a correlation.\n- **Not when:** the effect is a one-way chain with no return path; the pattern is explained by a common external cause; you need a quantitative forecast but have no data for gains and delays (build or measure a model instead of reasoning from a sketch); or in a live incident where the first move is containment (cap load, pause, shed), with the loop diagram drawn afterwards."
+    },
+    {
+      "id": "first-principles-thinking",
+      "title": "First-principles thinking",
+      "kind": "framework",
+      "domains": [
+        "reasoning",
+        "engineering",
+        "strategy"
+      ],
+      "aliases": [
+        "reasoning from fundamentals",
+        "first-principles reasoning",
+        "reasoning from first principles rather than by analogy"
+      ],
+      "level": "foundation",
+      "status": "draft",
+      "evidence": "conceptual reasoning framework with philosophical roots; one documented self-reported practitioner case; no controlled evidence that it improves outcomes",
+      "summary": "Separate what must be true (requirements, constraints, mechanisms, measured facts) from what is merely customary, then derive a candidate solution from the essentials and test it against proven alternatives.",
+      "path": "knowledge/decision/first-principles-thinking.md",
+      "sections": [
+        "Essence",
+        "Origins and first principles",
+        "How it works",
+        "Case study (documented)",
+        "Real-world examples",
+        "When to use it",
+        "Common mistakes",
+        "Try it now",
+        "Limits and counterexamples",
+        "Evidence and uncertainty",
+        "Connections",
+        "Sources"
+      ],
+      "essence": "Identify the essential requirements, constraints, mechanisms and justified assumptions behind a problem. Then derive a candidate solution from them, instead of assuming that existing implementations are necessary.",
+      "when_to_use": "- \"Why does this cost so much? Is that price actually necessary?\"\n- \"Everyone does it this way, but does it have to be done this way?\"\n- \"This design feels overcomplicated. What is the minimum that has to be true?\"\n- \"We keep arguing about requirements. Which ones are real constraints?\"\n- \"The usual approach keeps failing for us.\"\n- \"Someone justified this with 'Team X does it' or 'that's best practice'. Does that reason hold here?\"\n- Symptoms: an analogy is being stretched beyond its scope; precedent is the only justification offered; the price or effort is far above any plausible floor; requirements conflict.\n- Necessary conditions: the mechanism is at least partly knowable, and you can test the decisive assumption.\n- **Not when:** the task is routine and a proven method exists; the domain rests on hard-won empirical knowledge you cannot re-derive (medicine, law, safety codes); or the cost of re-deriving is larger than the stakes. Do not re-derive established knowledge unnecessarily."
+    },
+    {
+      "id": "idempotency",
+      "title": "Idempotency and safe retries",
+      "kind": "concept",
+      "domains": [
+        "engineering",
+        "distributed-systems"
+      ],
+      "aliases": [
+        "idempotent API",
+        "idempotency key",
+        "safe retries",
+        "client token",
+        "deduplication"
+      ],
+      "level": "intermediate",
+      "status": "draft",
+      "evidence": "defined in the HTTP standard (RFC 9110); design guidance and documented behaviour from AWS and Stripe; no comparative outcome data",
+      "summary": "An operation is idempotent when repeating the same logical request has the same intended effect as doing it once, which is what makes retrying after a timeout or lost response safe.",
+      "path": "knowledge/engineering/idempotency.md",
+      "sections": [
+        "Essence",
+        "Origins and first principles",
+        "How it works",
+        "Case study",
+        "Real-world examples",
+        "When to use it",
+        "Common mistakes",
+        "Try it now",
+        "Limits and counterexamples",
+        "Evidence and uncertainty",
+        "Connections",
+        "Sources"
+      ],
+      "essence": "The effect of repeating the same logical operation should match performing it once. A client may lose the response even though the server completed a mutation; retrying blindly can then duplicate it. Idempotency is a property of the *intended effect*, not identical response bytes and not exactly-once network delivery.",
+      "when_to_use": "Recognition cues, in an engineer's words:\n\n- \"The client timed out, but did the order go through?\" \"We got a duplicate charge / duplicate booking / two tickets.\"\n- \"Is it safe to turn on retries in the SDK for this call?\" \"Should this endpoint be POST or PUT?\"\n- \"Our queue is at-least-once; how do we avoid processing a message twice?\"\n- \"The job crashed halfway; can we just rerun it?\" \"We're replaying events after an outage.\"\n- \"How long do we keep the dedup table?\" \"What should we return when the same request comes in again?\"\n- Designing payment, provisioning, booking, messaging or workflow APIs; any mutation that crosses a network.\n- Necessary condition: a mutation can be attempted more than once (retries, redelivery, resume, user double-click).\n\n**Not when:**\n\n- The operation is read-only or already naturally idempotent (setting a value, deleting by ID), and you only need to confirm it.\n- You genuinely want each request to be a new effect and duplicates are impossible or harmless (append-only analytics events where counts are approximate).\n- The problem is overload from retries; idempotency makes retries correct, not cheap (see bounded flow)."
+    },
+    {
+      "id": "implementation-intentions",
+      "title": "Implementation intentions",
+      "kind": "method",
+      "domains": [
+        "psychology",
+        "learning",
+        "behavior"
+      ],
+      "aliases": [
+        "if-then plans",
+        "when-where-how plans"
+      ],
+      "level": "foundation",
+      "status": "draft",
+      "evidence": "meta-analytic support (94 independent tests, medium-to-large average effect) plus a field experiment with a small, condition-dependent effect; effects vary and are not guarantees",
+      "summary": "Turn a genuine goal into a specific \"if situation X, then I do Y\" plan so the moment of action is recognized and started without fresh deliberation.",
+      "path": "knowledge/learning/implementation-intentions.md",
+      "sections": [
+        "Essence",
+        "Origins and first principles",
+        "How it works",
+        "Case study",
+        "Real-world examples",
+        "When to use it",
+        "Common mistakes",
+        "Try it now",
+        "Limits and counterexamples",
+        "Evidence and uncertainty",
+        "Connections",
+        "Sources"
+      ],
+      "essence": "Turn a genuine goal into a specific cue and feasible response: \"If situation X occurs, then I will do Y.\" A simple conditional plan can reduce the need to deliberate at the moment a recognizable situation occurs. A plan is not an attempt, and an attempt is not evidence of lasting change.",
+      "when_to_use": "Use when a clear chosen intention repeatedly fails to start in a predictable circumstance. Things people say:\n\n- \"I know what I want to do, I just never get around to starting.\"\n- \"I forget to do it until the day is over.\"\n- \"Every evening I mean to study and end up on my phone.\"\n- \"How do I make a goal actually happen?\"\n- \"I keep missing the moment, then it's too late.\"\n- \"I start well but get distracted halfway.\"\n\nNecessary conditions: the goal is genuinely held; a recognizable cue occurs reliably; the response is small, specific and within the person's control.\n\n**Not when:**\n\n- The person does not actually want the goal, or priorities have shifted; revise the goal instead.\n- The barrier is capability, capacity, distress, structural constraints or conflicting goals; address those instead (see COM-B).\n- The cue rarely happens or is unpredictable.\n- As a treatment for a health condition or a guarantee of habit formation.\n- When it would mean overriding rest or recovery needs through rigid plans."
+    },
+    {
+      "id": "invariants",
+      "title": "Invariants",
+      "kind": "concept",
+      "domains": [
+        "engineering",
+        "software-design"
+      ],
+      "aliases": [
+        "rep invariant",
+        "representation invariant",
+        "domain invariant",
+        "business rule",
+        "consistency constraint",
+        "safety property"
+      ],
+      "level": "foundation",
+      "status": "draft",
+      "evidence": "conceptual foundation from software-construction teaching material and database documentation; one accident investigation read as interpretation; no comparative outcome data",
+      "summary": "An invariant is a property that must hold at every designated boundary of a system's valid state, so correctness means every permitted transition, including concurrent ones, preserves it.",
+      "path": "knowledge/engineering/invariants.md",
+      "sections": [
+        "Essence",
+        "Origins and first principles",
+        "How it works",
+        "Case study",
+        "Real-world examples",
+        "When to use it",
+        "Common mistakes",
+        "Try it now",
+        "Limits and counterexamples",
+        "Evidence and uncertainty",
+        "Connections",
+        "Sources"
+      ],
+      "essence": "An invariant specifies a property that must hold at designated boundaries of a system's valid state. It turns correctness from checking examples into preserving a condition across every permitted transition. A representation invariant concerns an internal data representation; a domain invariant concerns what the business or problem permits (\"at most 10 confirmed seats\", \"account balance never below zero\", \"beam never on unless the hardware is configured for that mode\").",
+      "when_to_use": "Recognition cues, in an engineer's words:\n\n- \"We somehow ended up with 11 bookings for 10 seats.\" \"The balance went negative even though we check it.\"\n- \"This bug only happens under load / when two users click at the same time.\"\n- \"Where should this validation live: the API, the service, or the database?\"\n- \"Several code paths update this object; how do I make sure they don't corrupt it?\"\n- \"What should a property-based test or assertion actually assert?\"\n- \"The data is in a state that 'can't happen'.\" \"How do I review this state machine?\"\n- Designing a domain model, state machine, ledger, inventory, scheduler or any safety interlock; reviewing concurrent code; writing property-based tests.\n- Necessary condition: there is state that multiple operations change, and you can say what valid state means.\n\n**Not when:**\n\n- The system is a stateless transformation; tests of input/output examples may be enough.\n- The \"rule\" is a preference that legitimately varies (ranking quality); then it is an objective to optimise, not an invariant to enforce.\n- You cannot yet define valid state; first clarify requirements rather than freezing a guess into hard constraints."
+    },
+    {
+      "id": "opportunity-cost",
+      "title": "Opportunity cost",
+      "kind": "mental-model",
+      "domains": [
+        "economics",
+        "decision-making"
+      ],
+      "aliases": [
+        "cost of the next-best alternative",
+        "displaced value",
+        "trade-off cost"
+      ],
+      "level": "foundation",
+      "status": "draft",
+      "evidence": "core textbook economic concept; consumer experiments show people often neglect it unless prompted; one documented public-policy application with contested empirical estimates",
+      "summary": "The real cost of any choice is the value of the best feasible alternative you give up with the same scarce time, money, attention or capacity, so compare against that alternative, not against doing nothing.",
+      "path": "knowledge/decision/opportunity-cost.md",
+      "sections": [
+        "Essence",
+        "Origins and first principles",
+        "How it works",
+        "Case study (documented)",
+        "Real-world examples",
+        "When to use it",
+        "Common mistakes",
+        "Try it now",
+        "Limits and counterexamples",
+        "Evidence and uncertainty",
+        "Connections",
+        "Sources"
+      ],
+      "essence": "Choosing one feasible alternative gives up the value of the best feasible alternative not chosen. Scarce time, money, attention and capacity make this comparison unavoidable. An attractive option is not necessarily the best option available.",
+      "when_to_use": "- \"Should I take this project or meeting? It sounds useful.\"\n- \"Is this feature worth building?\" or \"What would we not build if we did this?\"\n- \"This option is free. Why am I hesitating?\"\n- \"We've already spent so much on this. Should we keep going?\" Ignore the sunk part and compare only future costs and benefits.\n- \"Should I study, rest or take on side work this evening?\"\n- \"Is buying this the best use of the money, or just a good one?\"\n- Symptoms: every option is judged against doing nothing; \"yes\" is easy because the cost is invisible (time, attention); a backlog keeps growing; nobody can say what was displaced.\n- Necessary conditions: a resource that is actually scarce, and at least one feasible alternative use of it.\n- **Not when:** the resource is not actually constrained (idle capacity with no alternative use); the choices are tiny and frequent, so tracking them costs more than it saves; or the alternatives cannot be compared on any common scale. In that last case, make the trade-off explicit in words instead of forcing a number."
+    },
+    {
+      "id": "retrieval-practice",
+      "title": "Retrieval practice and transfer",
+      "kind": "method",
+      "domains": [
+        "learning"
+      ],
+      "aliases": [
+        "testing effect",
+        "practice testing",
+        "test-enhanced learning",
+        "active recall"
+      ],
+      "level": "foundation",
+      "status": "draft",
+      "evidence": "replicated experimental findings and two meta-analyses favor testing over restudy for delayed retention; size varies with test format, delay and study features; transfer to new problems is less established",
+      "summary": "Recall or reconstruct knowledge without looking, check and correct it, and repeat after a delay, because effortful retrieval builds durable memory better than rereading.",
+      "path": "knowledge/learning/retrieval-practice.md",
+      "sections": [
+        "Essence",
+        "Origins and first principles",
+        "How it works",
+        "Case study",
+        "Real-world examples",
+        "When to use it",
+        "Common mistakes",
+        "Try it now",
+        "Limits and counterexamples",
+        "Evidence and uncertainty",
+        "Connections",
+        "Sources"
+      ],
+      "essence": "Attempt to recall or reconstruct knowledge without looking at the answer, check the result, repair errors and return after a delay. Familiarity while rereading is not evidence that information can be recalled and transferred.",
+      "when_to_use": "When lengthy reading produces recognition but inability to explain or solve, close the source. Things learners say:\n\n- \"I've read it three times and it makes sense, but I can't explain it.\"\n- \"I blank in the exam even though I studied.\"\n- \"How do I actually remember what I read?\"\n- \"Is rereading my notes a good way to study?\"\n- \"I watched the tutorial, but I can't build it myself.\"\n- \"How do I know if I really understand this?\"\n\nThen: explain the essence, reconstruct the mechanism, solve a new problem and compare against evidence. Use feedback and space attempts over time; adjust difficulty and scaffolding to learner expertise.\n\nNecessary conditions: some initial learning has happened; a trusted source is available to check against; time to come back after a delay.\n\n**Not when:**\n\n- The learner has no initial knowledge to retrieve; start with guided worked examples.\n- No feedback is possible and errors are costly; retrieval may lock in mistakes.\n- The goal is a one-time immediate use (a phone number you need in the next minute); rereading may be enough short-term.\n- Capability, time or capacity are the real barrier (see COM-B).\n- A high-stakes test that causes heavy anxiety is used as the practice; keep practice low-stakes."
+    },
+    {
+      "id": "revise-beliefs-with-evidence",
+      "title": "Revise beliefs when evidence changes",
+      "kind": "principle",
+      "domains": [
+        "epistemology",
+        "decision-making",
+        "learning"
+      ],
+      "aliases": [
+        "evidence-responsive judgment",
+        "reality checking",
+        "belief updating",
+        "changing your mind"
+      ],
+      "level": "foundation",
+      "status": "draft",
+      "evidence": "normative principle with a formal basis (Bayesian conditionalization) and a documented scientific case; no measured outcome for people who adopt it",
+      "summary": "Hold beliefs as revisable, state in advance what evidence would change them, and keep, narrow or revise them in proportion to the quality of new evidence rather than defending a conclusion that no longer fits.",
+      "path": "knowledge/principles/revise-beliefs-with-evidence.md",
+      "sections": [
+        "Essence",
+        "Origins and first principles",
+        "How it works",
+        "Case study",
+        "Real-world examples",
+        "When to use it",
+        "Common mistakes",
+        "Try it now",
+        "Limits and counterexamples",
+        "Evidence and uncertainty",
+        "Connections",
+        "Sources"
+      ],
+      "essence": "Prefer a revisable, clearly stated belief to protecting a conclusion that no longer fits reliable observations. Keep a record of what would change the decision, and move in proportion to the strength of the evidence, not its vividness.",
+      "when_to_use": "- \"The forecast was wrong; do I change the plan or wait for more data?\"\n- \"A better source contradicts what I've been telling people. How much should I back off?\"\n- \"The test came back negative and I was sure it would pass.\"\n- \"We're still executing a plan whose assumptions have quietly changed.\"\n- \"One weird data point, should I throw out the model?\"\n- \"How do I admit I was wrong without looking flaky?\" (record the changed assumption openly).\n- Necessary conditions: a belief stated clearly enough to be wrong, and access to evidence of knowable quality.\n- **Not when:** the disagreement is about ethical values or taste rather than facts (not all differences are errors); an ethical constraint is being tested by an attractive short-term result; the next action is already justified and more data would not change it (stop collecting); or the stakes call for qualified expert judgment rather than personal reweighing."
+    },
+    {
+      "id": "satisficing",
+      "title": "Satisficing",
+      "kind": "mental-model",
+      "domains": [
+        "decision-making",
+        "economics",
+        "psychology"
+      ],
+      "aliases": [
+        "satisficing versus maximizing",
+        "aspiration-threshold search",
+        "good-enough decision rule",
+        "bounded rationality stopping rule"
+      ],
+      "level": "foundation",
+      "status": "draft",
+      "evidence": "foundational conceptual model (Simon, 1955) with a large theoretical and empirical literature; performance relative to optimizing depends on risk versus uncertainty; well-being correlations are observational",
+      "summary": "When search is costly and the future uncertain, set acceptance conditions in advance and take the first option, or a small shortlist, that meets them, instead of searching for the theoretical best.",
+      "path": "knowledge/decision/satisficing.md",
+      "sections": [
+        "Essence",
+        "Origins and first principles",
+        "How it works",
+        "Case study (interpretation)",
+        "Real-world examples",
+        "When to use it",
+        "Common mistakes",
+        "Try it now",
+        "Limits and counterexamples",
+        "Evidence and uncertainty",
+        "Connections",
+        "Sources"
+      ],
+      "essence": "In a search problem with scarce time and information, set the acceptance conditions in advance. Then stop, or compare a bounded shortlist, once a feasible option meets them. The aim is suitable performance after counting the cost of search, not the maximum theoretical score.",
+      "when_to_use": "- \"I've compared ten options and I still can't decide.\"\n- \"How much more research is enough before I pick?\"\n- \"We keep reopening this decision. When do we stop?\"\n- \"Is it OK to just take the first one that works?\"\n- \"Waiting for better information is getting expensive. Do we go now?\"\n- \"I'm stuck choosing a library, vendor, apartment or laptop.\"\n- Symptoms: delay is getting costly; options are many and comparable; new information is changing little; the decision is reversible or repeats.\n- Necessary conditions: you can state the acceptance criteria before seeing the options; there is genuine choice; you can say what evidence would reopen the decision.\n- **Not when:** serious or irreversible harm is plausible and more checking is cheap compared with the stakes; the requirements are poorly understood; the options cannot be compared; switching later is very costly; or probabilities and payoffs are well known and computable. Under known risk, optimisation usually does better (Artinger et al., 2022). Never use a threshold as a shortcut to dismiss material risks."
+    },
+    {
+      "id": "sleep",
+      "title": "Sleep, capacity and recovery",
+      "kind": "principle",
+      "domains": [
+        "health",
+        "learning"
+      ],
+      "aliases": [
+        "sleep debt",
+        "sleep restriction",
+        "sleep deprivation",
+        "rest and recovery",
+        "pulling all-nighters"
+      ],
+      "level": "foundation",
+      "status": "draft",
+      "evidence": "public-health guidance (CDC) and professional consensus (AASM/SRS 2015) plus one controlled lab experiment; individual needs vary; not diagnostic",
+      "summary": "Sleep is a biological constraint on attention, memory and health, not spare time to trade for work; most adults need seven or more hours, and chronic shortfalls impair performance more than people tend to notice.",
+      "path": "knowledge/health/sleep.md",
+      "sections": [
+        "Essence",
+        "Origins and first principles",
+        "How it works",
+        "Case study",
+        "Real-world examples",
+        "When to use it",
+        "Common mistakes",
+        "Try it now",
+        "Limits and counterexamples",
+        "Evidence and uncertainty",
+        "Connections",
+        "Sources"
+      ],
+      "essence": "Sleep duration and quality support attention, functioning and health. Sleep is a biological constraint, not simply spare time available for more work. Individual needs and circumstances vary, and feeling tired alone cannot diagnose the cause.",
+      "when_to_use": "- \"Can I just sleep five hours during crunch week?\"\n- \"I feel fine on six hours. Is that enough?\"\n- \"Should I pull an all-nighter before the exam or interview?\"\n- \"Why do I keep making silly mistakes at the end of a long sprint?\"\n- \"Is it worth cutting sleep to fit in more study or training?\"\n- \"How much sleep does my teenager actually need?\"\n- \"My plan only works if I sleep less. Is the plan wrong?\"\n- Symptoms: a schedule that repeatedly limits sleep opportunity; fatigue interfering with attention and daily activities; rising errors; relying on how rested you feel as the gauge.\n- **Not when:** someone regularly has trouble sleeping, wakes repeatedly, feels sleepy or tired even after enough sleep, or shows signs of a sleep disorder (CDC names insomnia, restless legs syndrome, narcolepsy and sleep apnea); that calls for a healthcare professional, not a planning heuristic. Also not for changing prescribed treatment, for diagnosing anyone, or for urgent symptoms."
+    },
+    {
+      "id": "technology-feature-judgment",
+      "title": "Technology and Feature Judgment — When to Use What",
+      "kind": "playbook",
+      "domains": [
+        "engineering",
+        "ai-engineering",
+        "product",
+        "decision-making"
+      ],
+      "aliases": [
+        "Technology selection",
+        "Architecture decision",
+        "Feature prioritization",
+        "build vs buy",
+        "should we use RAG",
+        "choose boring technology"
+      ],
+      "level": "intermediate",
+      "status": "draft",
+      "evidence": "original decision guidance synthesised from practitioner essays and vendor engineering guidance; no controlled study that the procedure improves outcomes",
+      "summary": "Choose features and technologies by starting from the evidenced customer outcome and bottleneck, comparing the smallest sufficient alternative, and adding complexity only when a fair test shows observable, sustainable benefit.",
+      "path": "knowledge/engineering/technology-selection.md",
+      "sections": [
+        "Essence",
+        "When to use it",
+        "Feature gate: should this exist?",
+        "Architecture choice ladder (choose the first that passes)",
+        "Specific technology decisions",
+        "Example: a knowledge library",
+        "Agent's decision contract",
+        "Common mistakes",
+        "Try it now",
+        "Limits and counterexamples",
+        "Evidence and uncertainty",
+        "Connections",
+        "Sources"
+      ],
+      "essence": "Do not choose technologies by fashion or feature lists. Start with the customer outcome and bottleneck; compare the smallest sufficient alternative; add complexity only when the benefit is observable, relevant and sustainable. Deterministic code validates policy, data and calculations. A model handles meaning and uncertainty where it can improve an evaluated outcome. Models never become the authority for permissions, records or consequential actions.\n\nTwo practitioner ideas anchor this. Dan McKinley's \"Choose Boring Technology\" argues each new technology spends one of a small number of \"innovation tokens\" (he suggests roughly three), carries more unknown unknowns than well-understood tools, and adds ongoing operational burden to the whole team, so the existing stack should be tried first ([McKinley, 2015](https://mcfunley.com/choose-boring-technology)). Anthropic's \"Building effective agents\" recommends the simplest solution that works, often a single well-prompted model call with retrieval and examples, and adding agentic complexity only when it demonstrably improves outcomes ([Anthropic, 2024](https://www.anthropic.com/engineering/building-effective-agents)).",
+      "when_to_use": "Recognition cues, in the words of an engineer or product owner facing the choice:\n\n- \"Should we use RAG / a vector database / embeddings for this?\" \"Do we need an agent, or would a script do?\"\n- \"Should we build this ourselves, use a library, or buy a service?\" \"Is it worth adding Kafka / a queue / a new database?\"\n- \"The team wants to try framework X; is that a good idea?\" \"Should we fine-tune a model?\"\n- \"A stakeholder asked for feature Y; should it exist at all?\" \"What is the smallest version we could ship?\"\n- \"Should we add MCP / multi-agent orchestration / GraphRAG?\" \"Is this over-engineered?\"\n- Writing a design doc, architecture decision record or reviewing someone else's technology proposal; scoping an MVP; reacting to a new tool announcement.\n- Necessary condition: there is a real choice with costs (time, money, risk, maintenance) and some way to observe whether it helps.\n\n**Not when:**\n\n- The choice is trivially reversible and cheap (a local script, a throwaway prototype); just try it.\n- A mandated platform or compliance requirement already decides it; spend the effort on using it well.\n- The decision is a live incident; restore service first, then revisit the design.\n- The question is really about correctness of a specific mechanism (retries, concurrency, overload); use the engineering models linked below."
+    },
+    {
+      "id": "working-backwards-prfaq",
+      "title": "Working Backwards — First-Principles Product Discovery and PRFAQ",
+      "kind": "playbook",
+      "domains": [
+        "product",
+        "entrepreneurship",
+        "engineering",
+        "decision-making"
+      ],
+      "aliases": [
+        "Product discovery",
+        "Working Backwards",
+        "PRFAQ",
+        "PR/FAQ",
+        "press release FAQ"
+      ],
+      "level": "intermediate",
+      "status": "draft",
+      "evidence": "practitioner documentation and company accounts of the method; no controlled evidence that PRFAQs improve product outcomes",
+      "summary": "Before building, write a short future press release and skeptical FAQs from the customer outcome backward, expose the assumptions that must hold, and decide to proceed, test, revise or stop, where building nothing is a valid result.",
+      "path": "knowledge/product/working-backwards.md",
+      "sections": [
+        "Essence",
+        "When to use it",
+        "1. Derive the problem before proposing the solution",
+        "2. Research from complementary perspectives",
+        "3. Research standard: evidence before conviction",
+        "4. Write a concise, original PRFAQ",
+        "5. Prove value in reality",
+        "6. Stage gates and transfer of learning",
+        "7. Agent steering: use this playbook on a real request",
+        "Common mistakes",
+        "Try it now",
+        "Limits and counterexamples",
+        "Connections",
+        "Sources"
+      ],
+      "essence": "A PRFAQ is a decision instrument, not a sales pitch, requirements inventory, or authorization to implement. Work backward from a meaningful customer outcome, expose the assumptions that must be true, compare the cheapest viable alternatives, and decide whether to proceed, experiment, revise or stop. Product discovery precedes technical architecture. A good decision can be to build nothing.",
+      "when_to_use": "**Recognition cue:** a proposed product, feature, investment or major engineering initiative is exciting but the actual customer's pain, differentiated value, adoption, risk or evidence is unclear. The technique is also useful for internal tools, open-source projects and personal workflows; a commercial business model is not mandatory. Scale depth to risk and reversibility; use a short brief for low-risk reversible improvements.\n\nWhat it sounds like from inside the problem:\n\n- \"Everyone is excited about this idea, but I can't say who actually has the problem.\"\n- \"Leadership asked for a design doc. Should I start with the architecture?\"\n- \"We could build this with an LLM / a new service, but would anyone switch from what they do today?\"\n- \"How do I pitch this feature so it gets funded?\" (reframe: how do I find out whether it should be funded).\n- \"We have a long requirements list and no shared answer to what success looks like.\"\n- \"Is this worth a quarter of the team's time compared with finishing what we already committed to?\"\n- Symptoms: the solution is named before the customer; success is defined as shipping; no one can say what result would stop the project.\n\n**Not when:** the change is small, reversible and cheap to try (just try it and measure); the problem is a well-understood defect or an operational incident; the work is a mandated compliance or safety fix where the \"whether\" is settled (use requirements and design docs directly); or the goal is open-ended research where no customer outcome can yet be stated (frame a learning question instead of a press release)."
+    }
+  ]
+}
