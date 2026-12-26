@@ -1,0 +1,345 @@
+{
+  "description": "Held-out retrieval probes written before the notes for batches 2-4 exist. Not scored. When a batch's notes land, move its cases into retrieval-benchmark.json. Note writers must not read this file.",
+  "cases": [
+    {
+      "question": "I thought there was a 30 percent chance of rain, then saw dark clouds; how much should my estimate change?",
+      "expected": [
+        "bayesian-updating"
+      ],
+      "batch": 2
+    },
+    {
+      "question": "When I say I am 90 percent sure, how often am I actually right?",
+      "expected": [
+        "calibration"
+      ],
+      "batch": 2
+    },
+    {
+      "question": "Why would anyone pay for insurance if it loses money on average?",
+      "expected": [
+        "expected-utility"
+      ],
+      "batch": 2
+    },
+    {
+      "question": "Our project estimate depends on five uncertain inputs; how do I get a range instead of a single number?",
+      "expected": [
+        "monte-carlo"
+      ],
+      "batch": 2
+    },
+    {
+      "question": "How do I stop thinking in yes-or-no certainties and reason in odds instead?",
+      "expected": [
+        "probabilistic-thinking"
+      ],
+      "batch": 2
+    },
+    {
+      "question": "Our team thinks the migration will take three months; how long do projects like this usually take?",
+      "expected": [
+        "reference-class-forecasting"
+      ],
+      "batch": 2
+    },
+    {
+      "question": "Sales dropped 4 percent this week; is that a real trend or just random fluctuation?",
+      "expected": [
+        "signal-noise"
+      ],
+      "batch": 2
+    },
+    {
+      "question": "What kind of system gets stronger from shocks and stress instead of just surviving them?",
+      "expected": [
+        "antifragility"
+      ],
+      "batch": 2
+    },
+    {
+      "question": "This investment can lose at most 1x but could return 20x; how should I think about it?",
+      "expected": [
+        "asymmetric-outcomes"
+      ],
+      "batch": 2
+    },
+    {
+      "question": "This book has been in print for 200 years; will it still be read in 50?",
+      "expected": [
+        "lindy-effect"
+      ],
+      "batch": 2
+    },
+    {
+      "question": "Should I sign a five-year contract now or keep my choices open until I know more?",
+      "expected": [
+        "optionality",
+        "reversibility"
+      ],
+      "batch": 2
+    },
+    {
+      "question": "Before we launch, how do we imagine the project has already failed and find out why?",
+      "expected": [
+        "premortem",
+        "inversion"
+      ],
+      "batch": 2
+    },
+    {
+      "question": "We have two backup servers in the same data centre; are we really protected?",
+      "expected": [
+        "redundancy"
+      ],
+      "batch": 2
+    },
+    {
+      "question": "Some decisions can be undone cheaply and some cannot; how fast should I decide each kind?",
+      "expected": [
+        "reversibility"
+      ],
+      "batch": 2
+    },
+    {
+      "question": "A few customers generate most of the revenue and averages are misleading; what kind of distribution is this?",
+      "expected": [
+        "power-laws"
+      ],
+      "batch": 2
+    },
+    {
+      "question": "We keep making small improvements to our design but may be stuck on the wrong hill entirely.",
+      "expected": [
+        "local-global-optima"
+      ],
+      "batch": 2
+    },
+    {
+      "question": "Why do only the riskiest people buy this insurance when we charge everyone the same price?",
+      "expected": [
+        "adverse-selection"
+      ],
+      "batch": 3
+    },
+    {
+      "question": "She is better than me at both coding and writing docs; should she still do both?",
+      "expected": [
+        "comparative-advantage"
+      ],
+      "batch": 3
+    },
+    {
+      "question": "Each extra hour of studying helps less than the one before; when should I stop?",
+      "expected": [
+        "diminishing-returns"
+      ],
+      "batch": 3
+    },
+    {
+      "question": "Should we cut prices if we know our competitor will react to whatever we do?",
+      "expected": [
+        "game-theory"
+      ],
+      "batch": 3
+    },
+    {
+      "question": "Borrowing to invest doubled my gains last year; what happens in a bad year?",
+      "expected": [
+        "leverage"
+      ],
+      "batch": 3
+    },
+    {
+      "question": "Since the rental car is fully insured, people drive it more carelessly.",
+      "expected": [
+        "moral-hazard"
+      ],
+      "batch": 3
+    },
+    {
+      "question": "Our app becomes more valuable to each user as more people join it.",
+      "expected": [
+        "network-effects"
+      ],
+      "batch": 3
+    },
+    {
+      "question": "The contractor is paid by the hour; how do I make sure they work in my interest?",
+      "expected": [
+        "principal-agent",
+        "incentives"
+      ],
+      "batch": 3
+    },
+    {
+      "question": "Should I trust advice from someone who loses nothing if they are wrong?",
+      "expected": [
+        "skin-in-the-game"
+      ],
+      "batch": 3
+    },
+    {
+      "question": "Everyone in the neighbourhood wants a cleaner park but nobody volunteers to clean it.",
+      "expected": [
+        "collective-action",
+        "tragedy-of-commons"
+      ],
+      "batch": 3
+    },
+    {
+      "question": "Why do some countries with similar resources end up far richer than others?",
+      "expected": [
+        "institutions"
+      ],
+      "batch": 3
+    },
+    {
+      "question": "Why would a company spend money on an expensive warranty just to show its product is good?",
+      "expected": [
+        "signaling"
+      ],
+      "batch": 3
+    },
+    {
+      "question": "Nobody wrote the rule down but everyone on the team replies to emails within an hour.",
+      "expected": [
+        "social-norms"
+      ],
+      "batch": 3
+    },
+    {
+      "question": "Fishermen keep overfishing the shared lake even though they know stocks are collapsing.",
+      "expected": [
+        "tragedy-of-commons"
+      ],
+      "batch": 3
+    },
+    {
+      "question": "Why does my room get messy on its own but never tidy itself?",
+      "expected": [
+        "entropy"
+      ],
+      "batch": 3
+    },
+    {
+      "question": "No single ant knows the plan, yet the colony builds complex nests; how?",
+      "expected": [
+        "emergence"
+      ],
+      "batch": 3
+    },
+    {
+      "question": "A good idea from biology might solve my software caching problem; how do I borrow it safely?",
+      "expected": [
+        "analogical-transfer"
+      ],
+      "batch": 4
+    },
+    {
+      "question": "The seller opened at a high price and now every counteroffer feels cheap; what is happening?",
+      "expected": [
+        "anchoring"
+      ],
+      "batch": 4
+    },
+    {
+      "question": "After seeing plane crash news I think flying is more dangerous than driving; why?",
+      "expected": [
+        "availability-heuristic"
+      ],
+      "batch": 4
+    },
+    {
+      "question": "People who paid a lot to join a group defend it even more fiercely after it disappoints them; why?",
+      "expected": [
+        "cognitive-dissonance"
+      ],
+      "batch": 4
+    },
+    {
+      "question": "My onboarding doc overwhelms new hires with too many new ideas at once; what limit am I hitting?",
+      "expected": [
+        "cognitive-load"
+      ],
+      "batch": 4
+    },
+    {
+      "question": "How can I draw how ideas in a course connect to each other to study better?",
+      "expected": [
+        "concept-map"
+      ],
+      "batch": 4
+    },
+    {
+      "question": "I only search for articles that agree with my view; what trap is this?",
+      "expected": [
+        "confirmation-bias"
+      ],
+      "batch": 4
+    },
+    {
+      "question": "I have played guitar for ten years but stopped improving; how should I practice differently?",
+      "expected": [
+        "deliberate-practice"
+      ],
+      "batch": 4
+    },
+    {
+      "question": "Should I cram the night before or study a little over several weeks to remember longer?",
+      "expected": [
+        "spaced-practice"
+      ],
+      "batch": 4
+    },
+    {
+      "question": "How do I stay motivated on a craft for years without burning out?",
+      "expected": [
+        "mastery-and-motivation"
+      ],
+      "batch": 4
+    },
+    {
+      "question": "Experts see the answer instantly in situations novices find confusing; how, and when does it fail?",
+      "expected": [
+        "pattern-recognition"
+      ],
+      "batch": 4
+    },
+    {
+      "question": "I want to exercise more; how do I write a when-where-how plan so it actually happens?",
+      "expected": [
+        "action-planning-bct"
+      ],
+      "batch": 4
+    },
+    {
+      "question": "What is the difference between setting a target weight and setting a goal to walk daily?",
+      "expected": [
+        "behavior-goal-setting-bct"
+      ],
+      "batch": 4
+    },
+    {
+      "question": "How do I track whether my habit change is working and adjust it?",
+      "expected": [
+        "progress-monitoring"
+      ],
+      "batch": 4
+    },
+    {
+      "question": "Why do people stay engaged when they feel autonomy, competence and belonging?",
+      "expected": [
+        "self-determination"
+      ],
+      "batch": 4
+    },
+    {
+      "question": "Can adult brains really rewire after injury or learning a new skill?",
+      "expected": [
+        "neuroplasticity"
+      ],
+      "batch": 4
+    }
+  ]
+}

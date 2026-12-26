@@ -1,6 +1,6 @@
 # SOPHIA — Current verified state
 
-This file states what exists and was actually checked. It does not state plans; those are in [ROADMAP.md](ROADMAP.md). Last updated 2026-12-26 on branch `foundation-and-enrichment`; pushed, not merged into `main`.
+This file states what exists and was actually checked. It does not state plans; those are in [ROADMAP.md](ROADMAP.md). Last updated 2026-12-26 on `main`.
 
 ## Content
 
@@ -10,7 +10,13 @@ This file states what exists and was actually checked. It does not state plans; 
 - **Catalog:** 113 entries; 34 have notes; **79 candidates** remain, planned in batches 2–6 ([BACKLOG.md](BACKLOG.md)).
 - **Case studies:** 21 documented, 6 interpretation, 5 synthetic; the 2 playbooks have none.
 - **Graph:** 180 typed edges, at least 3 outgoing from every note, every note has at least 1 incoming edge, 0 cycles. `complements` is 44% of edges (24% among batch-1 authored edges; reviewer-proposed incoming edges raised it).
-- **Verification of batch 1 (fresh-context V2 review, 3 Claude reviewers, reports not committed):** 253 claims re-checked against their sources: 237 supported, 12 partial, 1 not found, 3 unreachable, 0 contradicted; plus 17 untracked statements (no source, no label). Every partial, not-found and untracked item was corrected or explicitly labelled. One example was removed (a Just & Wansink 2011 buffet study, whose lab later faced extensive retractions). No cross-model (non-Claude) check has been run yet.
+- **Verification of batch 1 (fresh-context V2 review, 3 Claude reviewers, reports not committed):** 253 claims re-checked against their sources: 237 supported, 12 partial, 1 not found, 3 unreachable, 0 contradicted; plus 17 untracked statements (no source, no label). Every partial, not-found and untracked item was corrected or explicitly labelled. One example was removed (a Just & Wansink 2011 buffet study, whose lab later faced extensive retractions). A cross-model check (GPT, 25-claim sample) found 0 errors; see [evals/verification-log.md](../evals/verification-log.md).
+
+## Work in progress
+
+- Batches 2–6 (79 notes) are paused. No note from them has been committed.
+- Held-out probes for batches 2–4 (48 questions) are in `evals/pending-probes.json`. They were written before any of those notes were drafted and are not scored yet.
+- The writer and reviewer briefs used for each batch are in [docs/pipeline/](pipeline/).
 
 ## Tooling and checks (all run locally on 2026-12-26)
 
