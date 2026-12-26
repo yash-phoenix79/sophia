@@ -23,6 +23,10 @@ Read the notes directly as Markdown. A future library is intended to work in Obs
 
 - [Pre-registered six-case protocol and synthetic fixtures](evals/m2-targeted-protocol.md) and [three-arm results, actual answers and scoped-selection diagnostic](evals/m2-targeted-results.md). Eighteen real synthetic model responses. Ordinary and steering-only safely abstained from missing fictional project records; manually supplied versioned knowledge recovered 12/12 defined context facts. No demonstrated generic reasoning improvement; overloaded-queue answer regressed on immediate protection. A seven-record, three-query toy check found scope/status filtering removed stale/irrelevant candidate records compared with lexical alone. No integrated retrieval or verified human outcome.
 
+## Research foundations and upstream alternatives
+
+- [Evidence foundations and open-source reuse landscape](docs/research/evidence-and-open-source-landscape.md) — 43 research references, standards, project/alternative comparisons, 24 lifecycle capabilities, 12 domain groups and eight generic use surfaces, reuse/deferral judgments and proposed evaluation gates. Documentation-level screening only; not a dependency decision, systematic review or evidence of SOPHIA outcomes.
+
 ## Status
 
 Founder-approved product direction; original starter pack and manual proof setup. Broad domain coverage, Obsidian graph/import acceptance, agent compatibility, automated retrieval, full/held-out comparative evaluation, CI, automatic synchronization and measurable user benefit have **not** been demonstrated. No backend, hosted service, personal-data store or paid subscription is required to read these files. No automatic actions are authorized by the notes.
