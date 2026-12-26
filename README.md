@@ -12,9 +12,15 @@ SOPHIA is a public, human-readable knowledge project with an intended agent-read
 
 Read the notes directly as Markdown. A future library is intended to work in Obsidian and through a documented reading contract for compatible AI agents. For a manual trial, point an authorized agent to a relevant note and ask it to explain the applicable principle, limits, evidence and a feasible next step, or read it yourself. Compare with an ordinary answer on the same task. Do not upload personal context to this repository.
 
+## M1 starter pack
+
+- [12-note knowledge map](knowledge/README.md) — bounded original material with mechanisms, recognition cues, worked examples, counterexamples, practice and sources.
+- [Manual AI steering](STEERING.md) — a human-invoked, minimal-context reading contract; no integration claimed.
+- [20 fixed synthetic comparison prompts](evals/m1-cases.md), [evaluation protocol and key](evals/m1-protocol.md), [author manual source-application smoke review](evals/m1-manual-smoke.md). Independent A/B, blind scoring, actual Obsidian/client acceptance and human benefit remain pending; do not confuse authored cases or file checks with evidence of improved AI.
+
 ## Status
 
-Founder-approved product discovery; initial original public documentation only. Broad domain coverage, Obsidian graph/import acceptance, agent compatibility, retrieval, evaluations, CI, automatic synchronization and measurable user benefit have **not** been demonstrated. No backend, hosted service, personal-data store or paid subscription is required to read these files. No automatic actions are authorized by the notes.
+Founder-approved product direction; original starter pack and manual proof setup. Broad domain coverage, Obsidian graph/import acceptance, agent compatibility, retrieval, evaluations, CI, automatic synchronization and measurable user benefit have **not** been demonstrated. No backend, hosted service, personal-data store or paid subscription is required to read these files. No automatic actions are authorized by the notes.
 
 Public visibility is not by itself an open-source or open-content license. A redistribution/reuse license and contribution process are pending owner approval; follow applicable rights for third-party links and do not assume a license has been granted. A clean public release begins with original, non-personal synthesis, not a copied private archive.
 
