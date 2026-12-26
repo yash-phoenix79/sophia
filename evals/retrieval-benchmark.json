@@ -1,29 +1,297 @@
 {
-  "description": "Situation-phrased retrieval probes for `python3 -m tools.sophia bench`. Written before the 2026-12-26 note enrichment and deliberately avoid note titles, so they test recognition cues rather than keyword echo. Synthetic, in-distribution and author-written: a regression signal, not evidence of real user benefit. A case passes when any expected id appears in the top 3.",
+  "description": "Situation-phrased retrieval probes for `python3 -m tools.sophia bench`. Written before the 2026-12-26 note enrichment and deliberately avoid note titles, so they test recognition cues rather than keyword echo. Synthetic, in-distribution and author-written: a regression signal, not evidence of real user benefit. A case passes when any expected id appears in the top 3. Later batches append cases tagged with their batch number, written before those notes were drafted.",
   "cases": [
-    {"question": "A medical test is 99% accurate and came back positive for a rare disease. How worried should I be?", "expected": ["base-rates"]},
-    {"question": "Most startups fail but my plan feels special; how should I estimate my chance of success?", "expected": ["base-rates"]},
-    {"question": "Everyone builds rockets this way and it is expensive; how do I find out what it really has to cost?", "expected": ["first-principles-thinking"]},
-    {"question": "If I spend my Saturday on this side project, what am I really giving up?", "expected": ["opportunity-cost"]},
-    {"question": "I have looked at forty apartments and cannot stop searching for the perfect one.", "expected": ["satisficing"]},
-    {"question": "When is a good-enough choice better than finding the best option?", "expected": ["satisficing"]},
-    {"question": "Our queue keeps growing during traffic spikes until the service runs out of memory.", "expected": ["bounded-flow"]},
-    {"question": "A client retried after a timeout and the customer was charged twice.", "expected": ["idempotency"]},
-    {"question": "How do I make a message consumer safe when the broker delivers the same message more than once?", "expected": ["idempotency"]},
-    {"question": "What condition must always stay true in my account balance code, no matter which operation runs?", "expected": ["invariants"]},
-    {"question": "Should we adopt a vector database and an agent framework for this feature or keep it simple?", "expected": ["technology-feature-judgment"]},
-    {"question": "My savings earn 4% a year but prices rise 5%; am I getting richer?", "expected": ["compounding-real-value"]},
-    {"question": "I own ten different funds; am I really spread out if they all hold the same big companies?", "expected": ["diversification"]},
-    {"question": "I keep cutting sleep to study more but my exam scores are getting worse.", "expected": ["sleep"]},
-    {"question": "People know they should wash their hands but do not; is it capability, opportunity or motivation?", "expected": ["com-b"]},
-    {"question": "I always intend to go to the gym but never actually start; how do I plan when and where?", "expected": ["implementation-intentions"]},
-    {"question": "Rereading my notes feels productive but I forget everything a week later.", "expected": ["retrieval-practice"]},
-    {"question": "New data contradicts what I told my team last month; should I change my position?", "expected": ["revise-beliefs-with-evidence"]},
-    {"question": "Before building the product, how do we write the press release and FAQ to test the idea with customers?", "expected": ["working-backwards-prfaq"]},
-    {"question": "Adding more support staff made the backlog worse because new hires slowed down the experts.", "expected": ["feedback-loops"]},
-    {"question": "Why do small advantages snowball over time into large gaps?", "expected": ["feedback-loops", "compounding-real-value"]},
-    {"question": "How do I decide when to stop gathering information and just decide?", "expected": ["satisficing", "opportunity-cost"]},
-    {"question": "The system retries failed jobs automatically; what could go wrong and how do I keep it safe?", "expected": ["idempotency", "bounded-flow"]},
-    {"question": "How should I study so I can apply ideas to new problems, not just recognise them?", "expected": ["retrieval-practice"]}
+    {
+      "question": "A medical test is 99% accurate and came back positive for a rare disease. How worried should I be?",
+      "expected": [
+        "base-rates"
+      ],
+      "batch": 0
+    },
+    {
+      "question": "Most startups fail but my plan feels special; how should I estimate my chance of success?",
+      "expected": [
+        "base-rates"
+      ],
+      "batch": 0
+    },
+    {
+      "question": "Everyone builds rockets this way and it is expensive; how do I find out what it really has to cost?",
+      "expected": [
+        "first-principles-thinking"
+      ],
+      "batch": 0
+    },
+    {
+      "question": "If I spend my Saturday on this side project, what am I really giving up?",
+      "expected": [
+        "opportunity-cost"
+      ],
+      "batch": 0
+    },
+    {
+      "question": "I have looked at forty apartments and cannot stop searching for the perfect one.",
+      "expected": [
+        "satisficing"
+      ],
+      "batch": 0
+    },
+    {
+      "question": "When is a good-enough choice better than finding the best option?",
+      "expected": [
+        "satisficing"
+      ],
+      "batch": 0
+    },
+    {
+      "question": "Our queue keeps growing during traffic spikes until the service runs out of memory.",
+      "expected": [
+        "bounded-flow"
+      ],
+      "batch": 0
+    },
+    {
+      "question": "A client retried after a timeout and the customer was charged twice.",
+      "expected": [
+        "idempotency"
+      ],
+      "batch": 0
+    },
+    {
+      "question": "How do I make a message consumer safe when the broker delivers the same message more than once?",
+      "expected": [
+        "idempotency"
+      ],
+      "batch": 0
+    },
+    {
+      "question": "What condition must always stay true in my account balance code, no matter which operation runs?",
+      "expected": [
+        "invariants"
+      ],
+      "batch": 0
+    },
+    {
+      "question": "Should we adopt a vector database and an agent framework for this feature or keep it simple?",
+      "expected": [
+        "technology-feature-judgment"
+      ],
+      "batch": 0
+    },
+    {
+      "question": "My savings earn 4% a year but prices rise 5%; am I getting richer?",
+      "expected": [
+        "compounding-real-value"
+      ],
+      "batch": 0
+    },
+    {
+      "question": "I own ten different funds; am I really spread out if they all hold the same big companies?",
+      "expected": [
+        "diversification"
+      ],
+      "batch": 0
+    },
+    {
+      "question": "I keep cutting sleep to study more but my exam scores are getting worse.",
+      "expected": [
+        "sleep"
+      ],
+      "batch": 0
+    },
+    {
+      "question": "People know they should wash their hands but do not; is it capability, opportunity or motivation?",
+      "expected": [
+        "com-b"
+      ],
+      "batch": 0
+    },
+    {
+      "question": "I always intend to go to the gym but never actually start; how do I plan when and where?",
+      "expected": [
+        "implementation-intentions"
+      ],
+      "batch": 0
+    },
+    {
+      "question": "Rereading my notes feels productive but I forget everything a week later.",
+      "expected": [
+        "retrieval-practice"
+      ],
+      "batch": 0
+    },
+    {
+      "question": "New data contradicts what I told my team last month; should I change my position?",
+      "expected": [
+        "revise-beliefs-with-evidence"
+      ],
+      "batch": 0
+    },
+    {
+      "question": "Before building the product, how do we write the press release and FAQ to test the idea with customers?",
+      "expected": [
+        "working-backwards-prfaq"
+      ],
+      "batch": 0
+    },
+    {
+      "question": "Adding more support staff made the backlog worse because new hires slowed down the experts.",
+      "expected": [
+        "feedback-loops"
+      ],
+      "batch": 0
+    },
+    {
+      "question": "Why do small advantages snowball over time into large gaps?",
+      "expected": [
+        "feedback-loops",
+        "compounding-real-value"
+      ],
+      "batch": 0
+    },
+    {
+      "question": "How do I decide when to stop gathering information and just decide?",
+      "expected": [
+        "satisficing",
+        "opportunity-cost"
+      ],
+      "batch": 0
+    },
+    {
+      "question": "The system retries failed jobs automatically; what could go wrong and how do I keep it safe?",
+      "expected": [
+        "idempotency",
+        "bounded-flow"
+      ],
+      "batch": 0
+    },
+    {
+      "question": "How should I study so I can apply ideas to new problems, not just recognise them?",
+      "expected": [
+        "retrieval-practice"
+      ],
+      "batch": 0
+    },
+    {
+      "question": "Instead of asking how to make this launch succeed, how do I find the ways it could fail?",
+      "expected": [
+        "inversion"
+      ],
+      "batch": 1
+    },
+    {
+      "question": "We cut prices to win customers, but what happens after competitors respond?",
+      "expected": [
+        "second-order-thinking"
+      ],
+      "batch": 1
+    },
+    {
+      "question": "The dashboard says everything is green but customers are complaining.",
+      "expected": [
+        "map-vs-territory",
+        "goodhart-law"
+      ],
+      "batch": 1
+    },
+    {
+      "question": "Should I trust my own judgment on a biotech stock when I work in software?",
+      "expected": [
+        "circle-of-competence"
+      ],
+      "batch": 1
+    },
+    {
+      "question": "Two explanations fit the outage logs; which one should I investigate first?",
+      "expected": [
+        "occams-razor"
+      ],
+      "batch": 1
+    },
+    {
+      "question": "My colleague broke the build again; are they sabotaging me?",
+      "expected": [
+        "hanlons-razor"
+      ],
+      "batch": 1
+    },
+    {
+      "question": "We paid support staff per ticket closed and now they close tickets without fixing anything.",
+      "expected": [
+        "incentives",
+        "goodhart-law"
+      ],
+      "batch": 1
+    },
+    {
+      "question": "Ever since we made test coverage a target, the tests have become useless.",
+      "expected": [
+        "goodhart-law"
+      ],
+      "batch": 1
+    },
+    {
+      "question": "We added more developers but releases are no faster because everything waits on one reviewer.",
+      "expected": [
+        "bottlenecks"
+      ],
+      "batch": 1
+    },
+    {
+      "question": "The bridge is rated for 10 tons; should I plan for trucks of exactly 10 tons?",
+      "expected": [
+        "margin-of-safety"
+      ],
+      "batch": 1
+    },
+    {
+      "question": "We process 50 orders per minute and each takes 6 minutes; how many are in progress at once?",
+      "expected": [
+        "littles-law"
+      ],
+      "batch": 1
+    },
+    {
+      "question": "This bet pays 3 to 1 with a 30 percent chance of winning; is it worth taking?",
+      "expected": [
+        "expected-value"
+      ],
+      "batch": 1
+    },
+    {
+      "question": "The worst-performing team improved after we criticised them; did the criticism work?",
+      "expected": [
+        "regression-to-mean"
+      ],
+      "batch": 1
+    },
+    {
+      "question": "Every successful founder I read about dropped out of college; should I drop out?",
+      "expected": [
+        "survivorship-bias"
+      ],
+      "batch": 1
+    },
+    {
+      "question": "We have already spent two years on this project, so we have to finish it, right?",
+      "expected": [
+        "sunk-cost-fallacy"
+      ],
+      "batch": 1
+    },
+    {
+      "question": "A headline says this drug cuts heart attack risk by 50 percent; how much does it help me?",
+      "expected": [
+        "absolute-vs-relative-risk"
+      ],
+      "batch": 1
+    },
+    {
+      "question": "Is a little alcohol good for you if a lot is harmful?",
+      "expected": [
+        "dose-response"
+      ],
+      "batch": 1
+    }
   ]
 }

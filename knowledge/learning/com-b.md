@@ -149,6 +149,7 @@ COM-B is a research-developed conceptual framework, not a diagnosis or causal ef
 - **complements** [Feedback loops](../systems/feedback-loops.md) — COM-B claims behavior feeds back on its own components; loop thinking shows how that can reinforce or dampen change, subject to observation.
 - **complements** [Sleep, capacity and recovery](../health/sleep.md) — sleep and recovery shape physical and psychological capability, so an apparent motivation gap may be a capacity limit that must be respected.
 - **complements** [Revise beliefs when evidence changes](../principles/revise-beliefs-with-evidence.md) — the chosen barrier is a hypothesis; observed attempts after a small test are the evidence that should update it.
+- **complements** [Second-order thinking](../decision/second-order-thinking.md) — when a rule changes, asking which capability, opportunity or motivation it alters for each actor gives a structured way to predict how people will adapt.
 
 ## Sources
 

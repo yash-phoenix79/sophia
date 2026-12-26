@@ -1,8 +1,21 @@
 {
   "schema": "sophia.knowledge-graph/1",
-  "node_count": 17,
-  "edge_count": 70,
+  "node_count": 34,
+  "edge_count": 180,
   "nodes": [
+    {
+      "id": "absolute-vs-relative-risk",
+      "title": "Absolute versus relative risk",
+      "kind": "scientific-concept",
+      "domains": [
+        "health",
+        "decision-making",
+        "probability",
+        "finance",
+        "engineering"
+      ],
+      "path": "knowledge/health/absolute-vs-relative-risk.md"
+    },
     {
       "id": "base-rates",
       "title": "Base rates and conditional probability",
@@ -14,6 +27,19 @@
       "path": "knowledge/decision/base-rates.md"
     },
     {
+      "id": "bottlenecks",
+      "title": "Bottlenecks and constraints",
+      "kind": "model",
+      "domains": [
+        "systems-thinking",
+        "engineering",
+        "operations",
+        "health",
+        "finance"
+      ],
+      "path": "knowledge/systems/bottlenecks.md"
+    },
+    {
       "id": "bounded-flow",
       "title": "Bounded flow and backpressure",
       "kind": "model",
@@ -22,6 +48,21 @@
         "systems"
       ],
       "path": "knowledge/engineering/bounded-flow.md"
+    },
+    {
+      "id": "circle-of-competence",
+      "title": "Circle of competence",
+      "kind": "heuristic",
+      "domains": [
+        "decision-making",
+        "finance",
+        "investing",
+        "engineering",
+        "health",
+        "careers",
+        "learning"
+      ],
+      "path": "knowledge/decision/circle-of-competence.md"
     },
     {
       "id": "com-b",
@@ -55,6 +96,32 @@
       "path": "knowledge/finance/diversification.md"
     },
     {
+      "id": "dose-response",
+      "title": "Dose-response",
+      "kind": "scientific-concept",
+      "domains": [
+        "health",
+        "toxicology",
+        "epidemiology",
+        "engineering",
+        "finance"
+      ],
+      "path": "knowledge/health/dose-response.md"
+    },
+    {
+      "id": "expected-value",
+      "title": "Expected value",
+      "kind": "formal-model",
+      "domains": [
+        "probability",
+        "decision-making",
+        "finance",
+        "engineering",
+        "health"
+      ],
+      "path": "knowledge/probability/expected-value.md"
+    },
+    {
       "id": "feedback-loops",
       "title": "Feedback loops",
       "kind": "model",
@@ -75,6 +142,36 @@
         "strategy"
       ],
       "path": "knowledge/decision/first-principles-thinking.md"
+    },
+    {
+      "id": "goodhart-law",
+      "title": "Goodhart's law",
+      "kind": "heuristic",
+      "domains": [
+        "systems",
+        "economics",
+        "management",
+        "engineering",
+        "health",
+        "finance",
+        "education",
+        "machine-learning"
+      ],
+      "path": "knowledge/systems/goodhart-law.md"
+    },
+    {
+      "id": "hanlons-razor",
+      "title": "Hanlon's razor",
+      "kind": "heuristic",
+      "domains": [
+        "reasoning",
+        "engineering",
+        "management",
+        "communication",
+        "health",
+        "finance"
+      ],
+      "path": "knowledge/reasoning/hanlons-razor.md"
     },
     {
       "id": "idempotency",
@@ -98,6 +195,21 @@
       "path": "knowledge/learning/implementation-intentions.md"
     },
     {
+      "id": "incentives",
+      "title": "Incentives",
+      "kind": "mental-model",
+      "domains": [
+        "economics",
+        "management",
+        "engineering",
+        "finance",
+        "health",
+        "product",
+        "decision-making"
+      ],
+      "path": "knowledge/economics/incentives.md"
+    },
+    {
       "id": "invariants",
       "title": "Invariants",
       "kind": "concept",
@@ -108,6 +220,75 @@
       "path": "knowledge/engineering/invariants.md"
     },
     {
+      "id": "inversion",
+      "title": "Inversion",
+      "kind": "method",
+      "domains": [
+        "reasoning",
+        "decision-making",
+        "engineering",
+        "finance",
+        "health",
+        "risk"
+      ],
+      "path": "knowledge/reasoning/inversion.md"
+    },
+    {
+      "id": "littles-law",
+      "title": "Little's Law",
+      "kind": "formal-model",
+      "domains": [
+        "engineering",
+        "operations",
+        "queueing",
+        "health",
+        "product"
+      ],
+      "path": "knowledge/engineering/littles-law.md"
+    },
+    {
+      "id": "map-vs-territory",
+      "title": "Map versus territory",
+      "kind": "mental-model",
+      "domains": [
+        "reasoning",
+        "epistemology",
+        "engineering",
+        "finance",
+        "health",
+        "data-science"
+      ],
+      "path": "knowledge/reasoning/map-vs-territory.md"
+    },
+    {
+      "id": "margin-of-safety",
+      "title": "Margin of safety",
+      "kind": "heuristic",
+      "domains": [
+        "risk",
+        "engineering",
+        "finance",
+        "health",
+        "decision-making"
+      ],
+      "path": "knowledge/risk/margin-of-safety.md"
+    },
+    {
+      "id": "occams-razor",
+      "title": "Occam's razor",
+      "kind": "heuristic",
+      "domains": [
+        "reasoning",
+        "science",
+        "statistics",
+        "engineering",
+        "health",
+        "finance",
+        "decision-making"
+      ],
+      "path": "knowledge/reasoning/occams-razor.md"
+    },
+    {
       "id": "opportunity-cost",
       "title": "Opportunity cost",
       "kind": "mental-model",
@@ -116,6 +297,20 @@
         "decision-making"
       ],
       "path": "knowledge/decision/opportunity-cost.md"
+    },
+    {
+      "id": "regression-to-mean",
+      "title": "Regression to the mean",
+      "kind": "formal-model",
+      "domains": [
+        "probability",
+        "statistics",
+        "health",
+        "engineering",
+        "finance",
+        "management"
+      ],
+      "path": "knowledge/probability/regression-to-mean.md"
     },
     {
       "id": "retrieval-practice",
@@ -149,6 +344,21 @@
       "path": "knowledge/decision/satisficing.md"
     },
     {
+      "id": "second-order-thinking",
+      "title": "Second-order thinking",
+      "kind": "method",
+      "domains": [
+        "decision-making",
+        "systems",
+        "economics",
+        "policy",
+        "engineering",
+        "finance",
+        "health"
+      ],
+      "path": "knowledge/decision/second-order-thinking.md"
+    },
+    {
       "id": "sleep",
       "title": "Sleep, capacity and recovery",
       "kind": "principle",
@@ -157,6 +367,34 @@
         "learning"
       ],
       "path": "knowledge/health/sleep.md"
+    },
+    {
+      "id": "sunk-cost-fallacy",
+      "title": "Sunk-cost fallacy",
+      "kind": "empirical-effect",
+      "domains": [
+        "decision-making",
+        "learning",
+        "engineering",
+        "finance",
+        "health",
+        "management"
+      ],
+      "path": "knowledge/learning/sunk-cost-fallacy.md"
+    },
+    {
+      "id": "survivorship-bias",
+      "title": "Survivorship bias",
+      "kind": "bias",
+      "domains": [
+        "probability",
+        "statistics",
+        "finance",
+        "engineering",
+        "health",
+        "product"
+      ],
+      "path": "knowledge/probability/survivorship-bias.md"
     },
     {
       "id": "technology-feature-judgment",
@@ -185,11 +423,53 @@
   ],
   "edges": [
     {
+      "source": "absolute-vs-relative-risk",
+      "predicate": "applies-in",
+      "target": "revise-beliefs-with-evidence",
+      "class": "associative",
+      "rationale": "the size of a belief update from a new study should follow the absolute change in one's own reference class, not the headline ratio."
+    },
+    {
+      "source": "absolute-vs-relative-risk",
+      "predicate": "complements",
+      "target": "expected-value",
+      "class": "associative",
+      "rationale": "absolute risk differences, not ratios, are the probabilities to multiply by outcome severity and cost when weighing benefits against harms."
+    },
+    {
+      "source": "absolute-vs-relative-risk",
+      "predicate": "not-equivalent-to",
+      "target": "dose-response",
+      "class": "formal",
+      "rationale": "a single risk ratio compares two groups at two exposure levels; it says nothing about the shape of risk across amounts, so \"raises risk 20%\" is not evidence of a graded relationship."
+    },
+    {
+      "source": "absolute-vs-relative-risk",
+      "predicate": "requires",
+      "target": "base-rates",
+      "class": "formal",
+      "rationale": "converting any relative effect into a count of people affected needs the baseline risk of a comparable reference class over the same period."
+    },
+    {
+      "source": "base-rates",
+      "predicate": "applies-in",
+      "target": "sunk-cost-fallacy",
+      "class": "associative",
+      "rationale": "reference-class data on how far similar projects overran give a better estimate of the remaining cost than the team's own optimistic forecast, so spending to date is used only as information about forecasts."
+    },
+    {
       "source": "base-rates",
       "predicate": "applies-in",
       "target": "working-backwards-prfaq",
       "class": "associative",
       "rationale": "check compelling customer anecdotes and demand claims against how often similar requests or launches actually turned into usage."
+    },
+    {
+      "source": "base-rates",
+      "predicate": "complements",
+      "target": "circle-of-competence",
+      "class": "associative",
+      "rationale": "outside your circle, case-specific judgment is unreliable, so falling back on the reference-class base rate is the safer default until feedback is available."
     },
     {
       "source": "base-rates",
@@ -211,6 +491,41 @@
       "target": "first-principles-thinking",
       "class": "associative",
       "rationale": "base rates reason from how often similar cases turned out (outside view), whereas first principles derive from mechanism; use the reference class when mechanisms are poorly known, and derivation when the case really differs."
+    },
+    {
+      "source": "bottlenecks",
+      "predicate": "applies-in",
+      "target": "technology-feature-judgment",
+      "class": "associative",
+      "rationale": "choosing a technology should start from the measured bottleneck; a tool that speeds a non-constraint adds cost without adding output."
+    },
+    {
+      "source": "bottlenecks",
+      "predicate": "complements",
+      "target": "bounded-flow",
+      "class": "associative",
+      "rationale": "bounded flow protects a fixed-capacity stage by limiting what it admits, while constraint thinking raises output by exploiting and then elevating that stage; you usually need the bound now and the elevation later."
+    },
+    {
+      "source": "bottlenecks",
+      "predicate": "complements",
+      "target": "opportunity-cost",
+      "class": "associative",
+      "rationale": "time at the constraint has an opportunity cost equal to lost system output, whereas spare time at a non-constraint is nearly free, which changes where effort is worth spending."
+    },
+    {
+      "source": "bottlenecks",
+      "predicate": "complements",
+      "target": "second-order-thinking",
+      "class": "associative",
+      "rationale": "elevating a constraint moves it, so the downstream question \"what limits us next?\" is the step-5 check against inertia."
+    },
+    {
+      "source": "bottlenecks",
+      "predicate": "limits",
+      "target": "feedback-loops",
+      "class": "formal",
+      "rationale": "near a saturated constraint, queues can degrade service and retries add load, so a balancing loop that worked at low load can turn reinforcing once the constraint is hit."
     },
     {
       "source": "bounded-flow",
@@ -241,6 +556,41 @@
       "rationale": "backpressure is a balancing loop from receiver to producer; unbudgeted retries turn overload into a reinforcing loop, as in the AWS 2021 congestion."
     },
     {
+      "source": "circle-of-competence",
+      "predicate": "applies-in",
+      "target": "diversification",
+      "class": "associative",
+      "rationale": "the trade-off between concentrating where you understand and spreading where you do not depends on where your circle ends and how correlated your holdings are."
+    },
+    {
+      "source": "circle-of-competence",
+      "predicate": "applies-in",
+      "target": "technology-feature-judgment",
+      "class": "associative",
+      "rationale": "choosing a technology the team cannot yet operate under failure puts production outside the team's circle; a pilot or managed option keeps the risk near the edge."
+    },
+    {
+      "source": "circle-of-competence",
+      "predicate": "complements",
+      "target": "margin-of-safety",
+      "class": "associative",
+      "rationale": "near the edge of your circle your estimates are less reliable, so the buffer you demand should grow as your competence shrinks."
+    },
+    {
+      "source": "circle-of-competence",
+      "predicate": "contrasts",
+      "target": "first-principles-thinking",
+      "class": "associative",
+      "rationale": "first principles invites reasoning from fundamentals into unfamiliar problems, while the circle of competence warns that such reasoning is least reliable where you lack feedback; use derivation inside or near your circle, and defer or test small outside it."
+    },
+    {
+      "source": "circle-of-competence",
+      "predicate": "limits",
+      "target": "expected-value",
+      "class": "formal",
+      "rationale": "an expected-value calculation is only as good as its probabilities, and outside your circle you cannot estimate them well enough for the number to guide a decision."
+    },
+    {
       "source": "com-b",
       "predicate": "complements",
       "target": "feedback-loops",
@@ -260,6 +610,13 @@
       "target": "revise-beliefs-with-evidence",
       "class": "associative",
       "rationale": "the chosen barrier is a hypothesis; observed attempts after a small test are the evidence that should update it."
+    },
+    {
+      "source": "com-b",
+      "predicate": "complements",
+      "target": "second-order-thinking",
+      "class": "associative",
+      "rationale": "when a rule changes, asking which capability, opportunity or motivation it alters for each actor gives a structured way to predict how people will adapt."
     },
     {
       "source": "com-b",
@@ -325,6 +682,76 @@
       "rationale": "uncertain and shared exposures mean a single assumed compounding rate hides the range of outcomes a portfolio can actually produce."
     },
     {
+      "source": "dose-response",
+      "predicate": "analogous-to",
+      "target": "bounded-flow",
+      "class": "analogy",
+      "rationale": "service latency against load is a threshold-and-knee curve like many toxic responses; the analogy breaks because queueing curves follow from modelled mechanics while biological curves vary by person and are often confounded."
+    },
+    {
+      "source": "dose-response",
+      "predicate": "applies-in",
+      "target": "margin-of-safety",
+      "class": "associative",
+      "rationale": "the therapeutic index is a safety margin in dose space; when effective and toxic levels sit close together, a small error or individual variation crosses the line, so monitoring replaces fixed buffers."
+    },
+    {
+      "source": "dose-response",
+      "predicate": "applies-in",
+      "target": "sleep",
+      "class": "associative",
+      "rationale": "\"how much sleep is enough\" is a dose question; reading the seven-hour guidance as a threshold, not a \"more is always better\" rule, needs the shape of the curve."
+    },
+    {
+      "source": "dose-response",
+      "predicate": "complements",
+      "target": "revise-beliefs-with-evidence",
+      "class": "associative",
+      "rationale": "a gradient across several exposure levels should strengthen a causal belief more than a single two-group difference, but only after reference-group bias is ruled out."
+    },
+    {
+      "source": "expected-value",
+      "predicate": "applies-in",
+      "target": "absolute-vs-relative-risk",
+      "class": "associative",
+      "rationale": "an expected benefit needs the absolute change in risk times the outcome's value; a relative reduction cannot enter the sum without the baseline."
+    },
+    {
+      "source": "expected-value",
+      "predicate": "complements",
+      "target": "base-rates",
+      "class": "associative",
+      "rationale": "an expected value is only as good as its probabilities, and the defensible source for them is usually a reference-class base rate updated by evidence."
+    },
+    {
+      "source": "expected-value",
+      "predicate": "contrasts",
+      "target": "margin-of-safety",
+      "class": "associative",
+      "rationale": "EV ranks options by their weighted average, while a margin of safety caps exposure so that estimation error or a tail event cannot ruin you; use the buffer first when ruin is possible."
+    },
+    {
+      "source": "expected-value",
+      "predicate": "contrasts",
+      "target": "satisficing",
+      "class": "associative",
+      "rationale": "maximizing EV needs a full list of outcomes and probabilities, whereas satisficing sets an acceptance threshold when that search is too costly or the probabilities are unknowable."
+    },
+    {
+      "source": "expected-value",
+      "predicate": "limits",
+      "target": "diversification",
+      "class": "formal",
+      "rationale": "spreading holdings leaves the expected return of the mix a weighted average but changes the spread of outcomes, showing why the mean alone cannot settle a risk decision."
+    },
+    {
+      "source": "expected-value",
+      "predicate": "not-equivalent-to",
+      "target": "compounding-real-value",
+      "class": "formal",
+      "rationale": "the arithmetic expected return is not the compounded growth an investor experiences; volatility pulls the geometric rate below the mean."
+    },
+    {
       "source": "feedback-loops",
       "predicate": "applies-in",
       "target": "retrieval-practice",
@@ -355,6 +782,13 @@
     {
       "source": "first-principles-thinking",
       "predicate": "applies-in",
+      "target": "bottlenecks",
+      "class": "associative",
+      "rationale": "computing the throughput floor as the minimum stage capacity is a first-principles bound that shows which \"obvious\" speed-ups cannot raise output."
+    },
+    {
+      "source": "first-principles-thinking",
+      "predicate": "applies-in",
       "target": "idempotency",
       "class": "associative",
       "rationale": "derive replay behaviour from the invariant and the failure window between applying and acknowledging, instead of starting from a framework."
@@ -369,9 +803,30 @@
     {
       "source": "first-principles-thinking",
       "predicate": "complements",
+      "target": "littles-law",
+      "class": "associative",
+      "rationale": "an exact identity between work in progress, throughput and time is a ground truth to reason up from, and it exposes requirements or metrics that cannot all be true at once."
+    },
+    {
+      "source": "first-principles-thinking",
+      "predicate": "complements",
+      "target": "margin-of-safety",
+      "class": "associative",
+      "rationale": "first principles derives the floor or limit from measured facts, and a margin covers the estimation error that remains in those measurements, so the two together give a bound that survives being slightly wrong."
+    },
+    {
+      "source": "first-principles-thinking",
+      "predicate": "complements",
       "target": "revise-beliefs-with-evidence",
       "class": "associative",
       "rationale": "tests of the decisive assumption can overturn a derivation, so the loop needs a rule for updating."
+    },
+    {
+      "source": "first-principles-thinking",
+      "predicate": "complements",
+      "target": "sunk-cost-fallacy",
+      "class": "associative",
+      "rationale": "restating a decision from what must be true today, not from the inherited plan, is the same move as excluding sunk spending and comparing only forward costs and value."
     },
     {
       "source": "first-principles-thinking",
@@ -386,6 +841,76 @@
       "target": "working-backwards-prfaq",
       "class": "associative",
       "rationale": "Working Backwards establishes the customer problem and observable value; first principles then derives a minimal mechanism to deliver it."
+    },
+    {
+      "source": "first-principles-thinking",
+      "predicate": "limits",
+      "target": "survivorship-bias",
+      "class": "formal",
+      "rationale": "celebrated re-derivations are visible because they succeeded, so judging the method by famous wins needs the failed attempts that rediscovered why the convention existed.` Better reading: survivorship limits first-principles, so the predicate could be swapped to `complements`. The source note's own \"Survivorship\" limit bullet supports the link."
+    },
+    {
+      "source": "goodhart-law",
+      "predicate": "analogous-to",
+      "target": "feedback-loops",
+      "class": "analogy",
+      "rationale": "targeting a metric sets up a balancing loop that closes the gap between metric and target, but the analogy breaks because loop analysis assumes the measured variable is the one being controlled, whereas Goodhart's point is that the measure can drift away from the goal."
+    },
+    {
+      "source": "goodhart-law",
+      "predicate": "complements",
+      "target": "inversion",
+      "class": "associative",
+      "rationale": "asking \"how would I make this number rise without the goal improving?\" is inversion applied to a metric, and it surfaces gaming and over-optimisation routes before the target is set."
+    },
+    {
+      "source": "goodhart-law",
+      "predicate": "limits",
+      "target": "base-rates",
+      "class": "formal",
+      "rationale": "hit rates and correlations measured before a metric became a target may not hold after, so a reference class built from pre-target data can overstate what a targeted signal means."
+    },
+    {
+      "source": "goodhart-law",
+      "predicate": "not-equivalent-to",
+      "target": "regression-to-mean",
+      "class": "formal",
+      "rationale": "when a targeted metric improves for units that started worst, regression to the mean is a rival explanation to real gains or gaming; a comparison group is needed to tell them apart."
+    },
+    {
+      "source": "goodhart-law",
+      "predicate": "specializes",
+      "target": "map-vs-territory",
+      "class": "formal",
+      "rationale": "a metric is a map of the goal; Goodhart's law is the special case where using the map to steer changes how well it matches the territory, because effort flows into the map itself."
+    },
+    {
+      "source": "hanlons-razor",
+      "predicate": "analogous-to",
+      "target": "occams-razor",
+      "class": "analogy",
+      "rationale": "both prefer the explanation that assumes less, but the analogy breaks because Hanlon's preference rests on how often error occurs compared with intent, and on the cost of false accusation, rather than on counting entities."
+    },
+    {
+      "source": "hanlons-razor",
+      "predicate": "applies-in",
+      "target": "revise-beliefs-with-evidence",
+      "class": "associative",
+      "rationale": "the charitable reading is a prior, and concealment, personal gain or repetition after warnings are the evidence that should move it."
+    },
+    {
+      "source": "hanlons-razor",
+      "predicate": "complements",
+      "target": "com-b",
+      "class": "associative",
+      "rationale": "once deliberate harm is set aside, COM-B gives a structured way to ask whether capability, opportunity or motivation was missing, which turns \"it was a mistake\" into a fix."
+    },
+    {
+      "source": "hanlons-razor",
+      "predicate": "requires",
+      "target": "base-rates",
+      "class": "formal",
+      "rationale": "applying the razor responsibly needs a rough base rate of error versus deliberate action in this setting; in fraud or security that base rate shifts and the default flips."
     },
     {
       "source": "idempotency",
@@ -425,6 +950,13 @@
     {
       "source": "implementation-intentions",
       "predicate": "complements",
+      "target": "inversion",
+      "class": "associative",
+      "rationale": "inversion names the specific obstacle or failure moment, and an if-then plan scripts the response to it so the guard actually fires when that moment arrives."
+    },
+    {
+      "source": "implementation-intentions",
+      "predicate": "complements",
       "target": "opportunity-cost",
       "class": "associative",
       "rationale": "each plan claims a time slot, so reserve capacity for the actual chosen goal rather than stacking plans."
@@ -437,11 +969,74 @@
       "rationale": "the cue/attempt/result record is the evidence for revising a plan instead of blaming the person."
     },
     {
+      "source": "implementation-intentions",
+      "predicate": "contrasts",
+      "target": "incentives",
+      "class": "associative",
+      "rationale": "an if-then plan changes behaviour by pre-deciding the response to a cue, whereas incentive design changes the external payoffs; when the payoff structure rewards the wrong act, a personal plan fights the incentive rather than removing it."
+    },
+    {
+      "source": "incentives",
+      "predicate": "complements",
+      "target": "first-principles-thinking",
+      "class": "associative",
+      "rationale": "first principles asks what must be true about the problem; the incentive lens asks what the people involved are paid to believe and do, which often explains why an inherited constraint persists."
+    },
+    {
+      "source": "incentives",
+      "predicate": "complements",
+      "target": "inversion",
+      "class": "associative",
+      "rationale": "asking \"how could someone collect this reward while harming the real goal?\" inverts incentive design and surfaces gaming routes before launch."
+    },
+    {
+      "source": "incentives",
+      "predicate": "complements",
+      "target": "second-order-thinking",
+      "class": "associative",
+      "rationale": "the first-order effect of a reward is more of the rewarded act; second-order thinking asks what people will stop doing, and how they will game it, once that payoff exists."
+    },
+    {
+      "source": "incentives",
+      "predicate": "explains",
+      "target": "goodhart-law",
+      "class": "formal",
+      "rationale": "when a reward is tied to a measure, agents shift effort toward moving the measure itself, which is the causal route by which a proxy stops tracking the goal it once indicated."
+    },
+    {
+      "source": "incentives",
+      "predicate": "limits",
+      "target": "com-b",
+      "class": "formal",
+      "rationale": "incentives act only on motivation; COM-B warns that if capability or opportunity is missing, paying more changes nothing, so diagnose which component is absent before redesigning rewards."
+    },
+    {
+      "source": "incentives",
+      "predicate": "limits",
+      "target": "hanlons-razor",
+      "class": "formal",
+      "rationale": "the malice-or-stupidity choice leaves out people acting wrongly on purpose because the reward system makes it locally rational; there, fix the payoff rather than judge the person."
+    },
+    {
+      "source": "incentives",
+      "predicate": "limits",
+      "target": "working-backwards-prfaq",
+      "class": "formal",
+      "rationale": "a customer-outcome document is undermined if the team is still rewarded for launches or feature counts; the payoffs, not the press release, decide where effort goes."
+    },
+    {
       "source": "invariants",
       "predicate": "analogous-to",
       "target": "feedback-loops",
       "class": "analogy",
       "rationale": "a balancing loop pulls a system back toward a set point after drift; the analogy breaks because an invariant forbids the violating transition instead of correcting it afterwards."
+    },
+    {
+      "source": "invariants",
+      "predicate": "analogous-to",
+      "target": "littles-law",
+      "class": "analogy",
+      "rationale": "both are relations that must hold at a defined boundary, and a violation signals an error; the analogy breaks because an invariant is a design rule the system must enforce, while Little's Law holds automatically and a mismatch points to bad measurement, not a broken system."
     },
     {
       "source": "invariants",
@@ -463,6 +1058,202 @@
       "target": "first-principles-thinking",
       "class": "associative",
       "rationale": "stating what must always be true of a system is reasoning from its axioms; invariants then make those axioms checkable on every change."
+    },
+    {
+      "source": "invariants",
+      "predicate": "complements",
+      "target": "map-vs-territory",
+      "class": "associative",
+      "rationale": "an invariant check is a scheduled comparison of the system's actual state against what the design assumes, the direct territory check that a diagram or spec cannot give."
+    },
+    {
+      "source": "invariants",
+      "predicate": "contrasts",
+      "target": "goodhart-law",
+      "class": "associative",
+      "rationale": "an invariant is checked directly against the property that must hold, so there is no proxy to drift, whereas Goodhart's law bites when a target is set on an indirect measure; prefer an invariant check where the goal itself is observable."
+    },
+    {
+      "source": "inversion",
+      "predicate": "applies-in",
+      "target": "idempotency",
+      "class": "associative",
+      "rationale": "the inverted question \"what if this request arrives twice?\" is how duplicate-effect bugs are found before they reach production."
+    },
+    {
+      "source": "inversion",
+      "predicate": "applies-in",
+      "target": "invariants",
+      "class": "associative",
+      "rationale": "asking \"what state must never occur?\" is inversion applied to system design, and the answers become invariants checked at every boundary."
+    },
+    {
+      "source": "inversion",
+      "predicate": "applies-in",
+      "target": "working-backwards-prfaq",
+      "class": "associative",
+      "rationale": "the skeptical FAQ in a PRFAQ is an inversion step: list the reasons a customer would reject the product before building it."
+    },
+    {
+      "source": "inversion",
+      "predicate": "complements",
+      "target": "margin-of-safety",
+      "class": "associative",
+      "rationale": "inversion names the failure modes you can imagine and guards each one, while a margin of safety buffers against the ones you could not list."
+    },
+    {
+      "source": "inversion",
+      "predicate": "complements",
+      "target": "second-order-thinking",
+      "class": "associative",
+      "rationale": "inversion lists ways a plan fails directly, and second-order thinking traces how a plan that works at first triggers later reactions; together they cover immediate and delayed failure paths."
+    },
+    {
+      "source": "inversion",
+      "predicate": "contrasts",
+      "target": "first-principles-thinking",
+      "class": "associative",
+      "rationale": "first principles rebuilds a solution forward from what must be true, while inversion works backward from what must not happen; the first generates designs, the second prunes them by finding failure causes."
+    },
+    {
+      "source": "littles-law",
+      "predicate": "applies-in",
+      "target": "bottlenecks",
+      "class": "associative",
+      "rationale": "throughput is set by the constraint, so extra work in progress in front of it raises cycle time without raising output; WIP limits are how you subordinate release to the constraint."
+    },
+    {
+      "source": "littles-law",
+      "predicate": "applies-in",
+      "target": "goodhart-law",
+      "class": "associative",
+      "rationale": "because the three measures are locked together, a cycle-time target can be met by quietly cutting throughput or rejecting arrivals, so check all three before claiming improvement."
+    },
+    {
+      "source": "littles-law",
+      "predicate": "complements",
+      "target": "feedback-loops",
+      "class": "associative",
+      "rationale": "Little's Law relates current averages but cannot predict dynamics; loop analysis explains how growing queues slow service and raise wait time further near saturation."
+    },
+    {
+      "source": "littles-law",
+      "predicate": "explains",
+      "target": "bounded-flow",
+      "class": "formal",
+      "rationale": "with throughput fixed by capacity, bounding the number of items admitted (L) directly bounds average time in system (W), which is why bounded queues keep latency bounded."
+    },
+    {
+      "source": "map-vs-territory",
+      "predicate": "applies-in",
+      "target": "base-rates",
+      "class": "associative",
+      "rationale": "a reference class is a map of the case at hand, and rates measured in one population can mislead when the new case differs."
+    },
+    {
+      "source": "map-vs-territory",
+      "predicate": "applies-in",
+      "target": "feedback-loops",
+      "class": "associative",
+      "rationale": "when acting on a map changes the territory, the map becomes part of a loop and its accuracy decays, as with forecasts that change the behavior they forecast."
+    },
+    {
+      "source": "map-vs-territory",
+      "predicate": "complements",
+      "target": "revise-beliefs-with-evidence",
+      "class": "associative",
+      "rationale": "map-versus-territory says where to look for errors in a belief, and belief revision says how much to change it once the territory disagrees."
+    },
+    {
+      "source": "map-vs-territory",
+      "predicate": "explains",
+      "target": "goodhart-law",
+      "class": "formal",
+      "rationale": "a target is a map of the goal; once people optimize the map directly, the gap between metric and reality grows, which is one mechanism behind Goodhart's law (conceptual explanation, not a measured law)."
+    },
+    {
+      "source": "map-vs-territory",
+      "predicate": "limits",
+      "target": "first-principles-thinking",
+      "class": "formal",
+      "rationale": "the \"fundamental truths\" in a first-principles derivation are themselves representations, so a derivation is only as good as the measurement behind each axiom."
+    },
+    {
+      "source": "margin-of-safety",
+      "predicate": "applies-in",
+      "target": "bounded-flow",
+      "class": "associative",
+      "rationale": "capacity headroom below saturation is a margin of safety for services, and admission limits stop that headroom from being consumed by a burst."
+    },
+    {
+      "source": "margin-of-safety",
+      "predicate": "complements",
+      "target": "base-rates",
+      "class": "associative",
+      "rationale": "reference-class data on how far estimates usually miss give a principled size for the margin instead of a habitual number."
+    },
+    {
+      "source": "margin-of-safety",
+      "predicate": "complements",
+      "target": "circle-of-competence",
+      "class": "associative",
+      "rationale": "staying within what you understand narrows estimation error, and the margin covers the error that remains; Buffett's letters discuss both ideas, though the 1992 letter does not use the phrase \"circle of competence\"."
+    },
+    {
+      "source": "margin-of-safety",
+      "predicate": "limits",
+      "target": "expected-value",
+      "class": "formal",
+      "rationale": "maximising expected value with a thin margin ignores ruin, so when losses are irreversible the size of the buffer, not the average outcome, should constrain the choice."
+    },
+    {
+      "source": "margin-of-safety",
+      "predicate": "not-equivalent-to",
+      "target": "diversification",
+      "class": "formal",
+      "rationale": "a margin protects a single position against valuation or estimation error, while diversification spreads exposure across positions; neither substitutes for the other, and both fail against a shared driver."
+    },
+    {
+      "source": "margin-of-safety",
+      "predicate": "not-equivalent-to",
+      "target": "invariants",
+      "class": "formal",
+      "rationale": "an invariant is a property that must hold exactly at every boundary, while a margin is a deliberate distance kept from a failure boundary to absorb error; one defines correctness, the other protects it under uncertainty."
+    },
+    {
+      "source": "occams-razor",
+      "predicate": "applies-in",
+      "target": "revise-beliefs-with-evidence",
+      "class": "associative",
+      "rationale": "the razor picks the provisional favourite, and the stated refutation test is the evidence that should make you drop it instead of adding epicycles."
+    },
+    {
+      "source": "occams-razor",
+      "predicate": "complements",
+      "target": "base-rates",
+      "class": "associative",
+      "rationale": "simplicity orders hypotheses by added assumptions, while base rates order them by how often each cause actually occurs in this reference class; when the two disagree, the base rate usually deserves more weight."
+    },
+    {
+      "source": "occams-razor",
+      "predicate": "complements",
+      "target": "map-vs-territory",
+      "class": "associative",
+      "rationale": "a parsimonious model is a deliberately sparse map; it is useful when it predicts held-out data, and its sparseness is a reason to check where it departs from the territory."
+    },
+    {
+      "source": "occams-razor",
+      "predicate": "contrasts",
+      "target": "feedback-loops",
+      "class": "associative",
+      "rationale": "in looped systems the parsimonious single-cause story is often wrong, because the effect feeds back on its own cause; loop analysis gives up some parsimony to explain the dynamics."
+    },
+    {
+      "source": "occams-razor",
+      "predicate": "not-equivalent-to",
+      "target": "first-principles-thinking",
+      "class": "formal",
+      "rationale": "first principles rebuilds an answer from verified constraints and may end with a more complex model, whereas the razor only chooses among explanations that already fit; fewer assumptions is not the same as more fundamental."
     },
     {
       "source": "opportunity-cost",
@@ -500,6 +1291,48 @@
       "rationale": "money spent today forgoes its compounded real growth, so the displaced alternative grows with the time horizon."
     },
     {
+      "source": "opportunity-cost",
+      "predicate": "complements",
+      "target": "second-order-thinking",
+      "class": "associative",
+      "rationale": "opportunity cost widens the frame across the alternatives given up now, while second-order thinking widens it across later reactions and time; both counter fixation on the visible first effect."
+    },
+    {
+      "source": "regression-to-mean",
+      "predicate": "applies-in",
+      "target": "incentives",
+      "class": "associative",
+      "rationale": "rewards and penalties triggered by extreme results will appear to work backwards, which can mislead the design of performance pay and feedback systems."
+    },
+    {
+      "source": "regression-to-mean",
+      "predicate": "complements",
+      "target": "base-rates",
+      "class": "associative",
+      "rationale": "shrinking an extreme observation toward the group mean is the same move as weighting a noisy signal by its prior; the less reliable the signal, the more the base rate should dominate."
+    },
+    {
+      "source": "regression-to-mean",
+      "predicate": "limits",
+      "target": "revise-beliefs-with-evidence",
+      "class": "formal",
+      "rationale": "one extreme reading is weaker evidence of a changed level than it looks, so the size of a belief update should be discounted for expected regression."
+    },
+    {
+      "source": "regression-to-mean",
+      "predicate": "not-equivalent-to",
+      "target": "feedback-loops",
+      "class": "formal",
+      "rationale": "a return toward normal after an extreme is not evidence of a balancing loop; regression arises from selection plus noise with no corrective mechanism at all."
+    },
+    {
+      "source": "regression-to-mean",
+      "predicate": "not-equivalent-to",
+      "target": "survivorship-bias",
+      "class": "formal",
+      "rationale": "regression follows cases selected for an extreme first measurement and watches them drift back on re-measurement; survivorship bias removes cases from view based on the outcome itself, so the missing failures never appear at all."
+    },
+    {
       "source": "retrieval-practice",
       "predicate": "applies-in",
       "target": "invariants",
@@ -523,6 +1356,13 @@
     {
       "source": "retrieval-practice",
       "predicate": "complements",
+      "target": "map-vs-territory",
+      "class": "associative",
+      "rationale": "recalling without notes and then checking exposes the gap between the felt map of what you know and the territory of what you can actually reproduce."
+    },
+    {
+      "source": "retrieval-practice",
+      "predicate": "complements",
       "target": "revise-beliefs-with-evidence",
       "class": "associative",
       "rationale": "a closed-book attempt replaces the misleading feeling of familiarity with evidence of what is actually known."
@@ -533,6 +1373,13 @@
       "target": "feedback-loops",
       "class": "analogy",
       "rationale": "belief revision works like a balancing loop on prediction error; the analogy breaks because confirmation bias can make the loop reinforcing and evidence is not a physical flow."
+    },
+    {
+      "source": "revise-beliefs-with-evidence",
+      "predicate": "applies-in",
+      "target": "goodhart-law",
+      "class": "associative",
+      "rationale": "deciding in advance which independent signal would show that a targeted metric has decoupled from its goal is belief revision applied to metrics."
     },
     {
       "source": "revise-beliefs-with-evidence",
@@ -556,6 +1403,13 @@
       "rationale": "incorporate prior evidence and avoid overreacting to one observation; base rates supply the prior that the update starts from."
     },
     {
+      "source": "revise-beliefs-with-evidence",
+      "predicate": "complements",
+      "target": "circle-of-competence",
+      "class": "associative",
+      "rationale": "a written record of predictions and how they turned out is the evidence that shows where your circle really ends, rather than where confidence says it ends."
+    },
+    {
       "source": "satisficing",
       "predicate": "applies-in",
       "target": "technology-feature-judgment",
@@ -572,6 +1426,20 @@
     {
       "source": "satisficing",
       "predicate": "complements",
+      "target": "margin-of-safety",
+      "class": "associative",
+      "rationale": "an acceptance threshold set in advance can include a required buffer (e.g. price below estimated value by a set fraction), so the first option that passes also survives estimation error."
+    },
+    {
+      "source": "satisficing",
+      "predicate": "complements",
+      "target": "occams-razor",
+      "class": "associative",
+      "rationale": "when diagnosing under time pressure, the razor orders which hypothesis to test first, and a satisficing stop rule says when one that survives its test is good enough to act on."
+    },
+    {
+      "source": "satisficing",
+      "predicate": "complements",
       "target": "opportunity-cost",
       "class": "associative",
       "rationale": "search time itself competes with other uses, so the cost of continuing to search sets where the aspiration threshold should stop the search."
@@ -584,11 +1452,53 @@
       "rationale": "the reopening trigger is a belief-revision rule: reopen a settled decision only when a relevant assumption materially changes."
     },
     {
+      "source": "second-order-thinking",
+      "predicate": "applies-in",
+      "target": "bounded-flow",
+      "class": "associative",
+      "rationale": "raising limits, adding retries or removing a queue bound helps the first caller but shifts load downstream, the classic second-order failure in distributed systems."
+    },
+    {
+      "source": "second-order-thinking",
+      "predicate": "complements",
+      "target": "feedback-loops",
+      "class": "associative",
+      "rationale": "loop analysis supplies the mechanism when a later effect returns to change its own cause, while second-order thinking is the habit of asking about later effects at all, including one-way shifts that never loop back."
+    },
+    {
+      "source": "second-order-thinking",
+      "predicate": "complements",
+      "target": "incentives",
+      "class": "associative",
+      "rationale": "the most common second-order effect is people adapting to the new payoffs a decision creates, as when a driving ban made a second car worth buying."
+    },
+    {
+      "source": "second-order-thinking",
+      "predicate": "contrasts",
+      "target": "satisficing",
+      "class": "associative",
+      "rationale": "tracing consequences further costs time and grows less reliable at each step, so for cheap and reversible actions a good-enough choice plus measurement beats deeper prediction."
+    },
+    {
+      "source": "second-order-thinking",
+      "predicate": "not-equivalent-to",
+      "target": "goodhart-law",
+      "class": "formal",
+      "rationale": "Goodhart's law describes one specific second-order effect, a measure losing meaning once it becomes a target, whereas second-order thinking covers every downstream reaction, good or bad."
+    },
+    {
       "source": "sleep",
       "predicate": "analogous-to",
       "target": "bounded-flow",
       "class": "analogy",
       "rationale": "running above sustainable capacity builds a backlog in both; the analogy breaks because sleep debt is biological, its recovery is not a simple drain rate, and the person cannot see their own queue."
+    },
+    {
+      "source": "sleep",
+      "predicate": "complements",
+      "target": "hanlons-razor",
+      "class": "associative",
+      "rationale": "fatigue from short or disrupted sleep is a concrete situational cause of lapses, worth checking before an error is read as carelessness or bad intent."
     },
     {
       "source": "sleep",
@@ -619,11 +1529,95 @@
       "rationale": "insufficient sleep reduces attention and memory, so study plans that cut sleep to add practice can undermine the learning they aim for."
     },
     {
+      "source": "sunk-cost-fallacy",
+      "predicate": "complements",
+      "target": "implementation-intentions",
+      "class": "associative",
+      "rationale": "pre-committed \"if milestone X is missed by date Y, then we stop or re-decide\" rules make the kill decision before self-justification and waste aversion are triggered."
+    },
+    {
+      "source": "sunk-cost-fallacy",
+      "predicate": "complements",
+      "target": "second-order-thinking",
+      "class": "associative",
+      "rationale": "the legitimate reasons to honour a past commitment (reputation, credibility, relationships) are downstream consequences of quitting, and they belong in the forward comparison rather than being dismissed."
+    },
+    {
+      "source": "sunk-cost-fallacy",
+      "predicate": "contrasts",
+      "target": "expected-value",
+      "class": "associative",
+      "rationale": "a forward-looking expected-value comparison excludes the sunk amount by construction, whereas the fallacy weights options by what has already been spent on them."
+    },
+    {
+      "source": "sunk-cost-fallacy",
+      "predicate": "contrasts",
+      "target": "revise-beliefs-with-evidence",
+      "class": "associative",
+      "rationale": "escalation keeps the original plan after evidence has turned against it; using past overruns to update forecasts is the corrective alternative to treating them as reasons to continue."
+    },
+    {
+      "source": "sunk-cost-fallacy",
+      "predicate": "not-equivalent-to",
+      "target": "satisficing",
+      "class": "formal",
+      "rationale": "sticking with an option because it still meets a pre-set acceptance threshold is a deliberate stopping rule, not the sunk-cost fallacy; the difference is whether the forward value or the past spend justifies staying."
+    },
+    {
+      "source": "sunk-cost-fallacy",
+      "predicate": "requires",
+      "target": "opportunity-cost",
+      "class": "formal",
+      "rationale": "avoiding the fallacy means comparing continuing with the best alternative use of the same future resources, which is exactly the opportunity-cost comparison."
+    },
+    {
+      "source": "survivorship-bias",
+      "predicate": "applies-in",
+      "target": "working-backwards-prfaq",
+      "class": "associative",
+      "rationale": "customer evidence gathered only from current users omits churned and never-adopting customers, who often hold the strongest objections."
+    },
+    {
+      "source": "survivorship-bias",
+      "predicate": "complements",
+      "target": "inversion",
+      "class": "associative",
+      "rationale": "asking what happened to the cases that failed is an inversion move, and it is the step that exposes a survivor-only sample."
+    },
+    {
+      "source": "survivorship-bias",
+      "predicate": "limits",
+      "target": "base-rates",
+      "class": "formal",
+      "rationale": "a base rate computed only from surviving or reported cases uses the wrong reference class, so the prior itself is biased before any updating starts."
+    },
+    {
+      "source": "survivorship-bias",
+      "predicate": "limits",
+      "target": "compounding-real-value",
+      "class": "formal",
+      "rationale": "historical average returns drawn from funds or markets that survived overstate the rate you can expect to compound."
+    },
+    {
+      "source": "survivorship-bias",
+      "predicate": "limits",
+      "target": "revise-beliefs-with-evidence",
+      "class": "formal",
+      "rationale": "evidence that passed through a filter must have that filter modelled before it can move a belief; otherwise the update follows the filter, not the world."
+    },
+    {
       "source": "technology-feature-judgment",
       "predicate": "complements",
       "target": "first-principles-thinking",
       "class": "associative",
       "rationale": "first principles strips a requirement down to the real need; the ladder then rebuilds the minimal system that meets it."
+    },
+    {
+      "source": "technology-feature-judgment",
+      "predicate": "complements",
+      "target": "inversion",
+      "class": "associative",
+      "rationale": "after a technology is chosen on evidence, asking how it would fail under real load or a real outage finds the operational risks that a feature comparison misses."
     },
     {
       "source": "technology-feature-judgment",
@@ -635,9 +1629,23 @@
     {
       "source": "technology-feature-judgment",
       "predicate": "complements",
+      "target": "survivorship-bias",
+      "class": "associative",
+      "rationale": "adopter success stories for a technology omit teams that tried it and abandoned it, so evidence for a choice needs the denominator of all adopters."
+    },
+    {
+      "source": "technology-feature-judgment",
+      "predicate": "complements",
       "target": "working-backwards-prfaq",
       "class": "associative",
       "rationale": "working backwards supplies the customer outcome the feature gate starts from, while this playbook decides the smallest technology that delivers it."
+    },
+    {
+      "source": "technology-feature-judgment",
+      "predicate": "not-equivalent-to",
+      "target": "occams-razor",
+      "class": "formal",
+      "rationale": "preferring the simplest design that meets the bottleneck is a design rule about components, while the razor orders explanations by added assumptions; one does not justify the other."
     },
     {
       "source": "technology-feature-judgment",

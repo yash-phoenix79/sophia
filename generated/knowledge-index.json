@@ -1,7 +1,54 @@
 {
   "schema": "sophia.knowledge-index/1",
-  "unit_count": 17,
+  "unit_count": 34,
   "units": [
+    {
+      "id": "absolute-vs-relative-risk",
+      "title": "Absolute versus relative risk",
+      "kind": "scientific-concept",
+      "domains": [
+        "health",
+        "decision-making",
+        "probability",
+        "finance",
+        "engineering"
+      ],
+      "aliases": [
+        "relative risk reduction",
+        "absolute risk reduction",
+        "number needed to treat",
+        "NNT",
+        "number needed to harm",
+        "NNH",
+        "NNTB",
+        "NNTH",
+        "risk difference",
+        "risk ratio",
+        "percentage points versus percent",
+        "halves your risk"
+      ],
+      "level": "foundation",
+      "status": "draft",
+      "evidence": "arithmetic definitions from evidence-based-medicine handbooks (Cochrane Handbook ch. 15; Bell et al. 2018) plus experiments and surveys, reviewed by Gigerenzer et al. 2007, showing that relative-risk framing makes the same effect look larger; framing effect sizes vary by study",
+      "summary": "A relative risk says how much an outcome changes compared with a baseline, an absolute risk says how many people out of a fixed group are affected, so always ask for the baseline, the absolute difference and the time frame before judging how big a benefit or harm is.",
+      "path": "knowledge/health/absolute-vs-relative-risk.md",
+      "sections": [
+        "Essence",
+        "Origins and first principles",
+        "How it works",
+        "Case study",
+        "Real-world examples",
+        "When to use it",
+        "Common mistakes",
+        "Try it now",
+        "Limits and counterexamples",
+        "Evidence and uncertainty",
+        "Connections",
+        "Sources"
+      ],
+      "essence": "\"Halves your risk\" and \"1 fewer case per 1,000 people over 10 years\" can describe the same effect. A relative measure compares two risks as a ratio. An absolute measure counts the difference in people affected. Without the baseline risk and the time frame, a relative number cannot tell you whether an effect is large or tiny. This is true for benefits, and equally for harms.",
+      "when_to_use": "- \"A study says this drug cuts my risk by half. Is that a lot?\"\n- \"The headline says eating X raises cancer risk by 20%. Should I stop?\"\n- \"The side-effect risk triples. How scared should I be?\"\n- \"Our error rate doubled after the deploy. Is that an incident?\"\n- \"Why does the pamphlet say 25% fewer deaths but my doctor says the benefit is small?\"\n- \"What does number needed to treat mean? How many people actually benefit?\"\n- \"The fees went down 50%. How much do I save?\"\n- Symptoms: only a percentage change is quoted; the baseline risk or time frame is missing; benefits are given as relative numbers but harms as absolute ones (or the reverse); \"percent\" and \"percentage points\" are mixed up.\n- Necessary conditions: you can find or estimate both risks (R0 and R1) for a comparable group over a stated period.\n- **Not when:** the question is about mechanism or causation rather than size (first ask whether the association is causal); or the outcome is continuous, such as blood pressure in mmHg, where mean differences are the natural measure. For your own medical decision, use these numbers to prepare questions for a qualified clinician, not to replace their judgment."
+    },
     {
       "id": "base-rates",
       "title": "Base rates and conditional probability",
@@ -40,6 +87,49 @@
       "when_to_use": "- \"The test came back positive. How worried should I be?\"\n- \"This alert is 99% accurate, so why are most of the pages noise?\"\n- \"The model flagged this account as fraud. Should we block it?\"\n- \"A customer story is compelling. Is it typical or a rare outlier?\"\n- \"Our detector caught 9 of 10 known bugs. Does that mean a flag is 90% likely to be a bug?\"\n- \"How likely is this forecast, screening result or piece of evidence to be right, given how rare the thing is?\"\n- Symptoms: someone quotes sensitivity or accuracy but not prevalence; the event is rare; there are many more negatives than positives; a vivid single case is driving a decision.\n- Necessary conditions: you can name a reasonable reference class and get at least rough estimates of the prior, hit rate and false-alarm rate, or you can bound them and run a sensitivity check.\n- **Not when:** you already have direct, well-measured posterior data for this exact population (for example, the measured precision of an alert in production); or the case clearly differs in mechanism from every available reference class. Then a borrowed base rate adds false confidence."
     },
     {
+      "id": "bottlenecks",
+      "title": "Bottlenecks and constraints",
+      "kind": "model",
+      "domains": [
+        "systems-thinking",
+        "engineering",
+        "operations",
+        "health",
+        "finance"
+      ],
+      "aliases": [
+        "theory of constraints",
+        "TOC",
+        "constraint",
+        "limiting factor",
+        "weakest link",
+        "five focusing steps",
+        "Amdahl's law",
+        "drum-buffer-rope"
+      ],
+      "level": "foundation",
+      "status": "draft",
+      "evidence": "throughput arithmetic and Amdahl's bound are mathematical; TOC practice rests on practitioner accounts and case reports, with academic critics noting weak controlled evidence",
+      "summary": "The output of a flow system is set by its tightest constraint, so find that constraint, keep it busy on the right work, subordinate everything else to it, and only then add capacity, expecting the constraint to move.",
+      "path": "knowledge/systems/bottlenecks.md",
+      "sections": [
+        "Essence",
+        "Origins and first principles",
+        "How it works",
+        "Case study",
+        "Real-world examples",
+        "When to use it",
+        "Common mistakes",
+        "Try it now",
+        "Limits and counterexamples",
+        "Evidence and uncertainty",
+        "Connections",
+        "Sources"
+      ],
+      "essence": "Work that must pass through several steps in sequence can leave the system no faster than its slowest step. Improving any other step adds inventory, waiting or idle time, not output. So the first question for any \"make it faster\" problem is: where is the constraint right now, and is this change aimed at it?",
+      "when_to_use": "- \"We added more people (servers, tools) and it didn't get faster.\"\n- \"Everyone is busy but nothing ships.\" \"Work piles up in front of one team or one approver.\"\n- \"Which part should we optimise first?\" \"Is it worth parallelising this?\"\n- \"The queue keeps growing at the same step every week.\"\n- \"After we fixed X, the slowdown moved to Y.\"\n- Symptoms: long waits at one stage, idle time downstream of it, high utilisation at one resource while others have slack, local efficiency metrics improving while end-to-end lead time does not.\n- Necessary condition: work flows through dependent steps and you can measure each step's rate or waiting time.\n- **Not when:** the system is limited by demand, not capacity (nobody wants more output); work items are fully independent with no shared stage; quality or safety, not speed, is the problem; or the constraint is a deliberate control whose removal would add unacceptable risk. In a live outage, contain first (shed load, roll back) and analyse the constraint afterwards."
+    },
+    {
       "id": "bounded-flow",
       "title": "Bounded flow and backpressure",
       "kind": "model",
@@ -75,6 +165,48 @@
       ],
       "essence": "When arrivals persistently exceed sustainable processing capacity, unfinished work accumulates. A larger queue can absorb a brief burst, but it cannot fix a sustained rate mismatch. Backpressure is feedback from a constrained receiver toward the upstream producer to limit demand; admission control, bounded queues and load shedding are complementary ways to protect a service so that the work it does accept still finishes in time to be useful.",
       "when_to_use": "Recognition cues, in the words engineers actually use:\n\n- \"Latency is fine at normal load but p99 goes vertical during peaks.\" \"Memory keeps climbing until the process gets OOM-killed.\"\n- \"The queue depth / consumer lag keeps growing and never drains.\" \"How big should this buffer be?\"\n- \"Our dependency slowed down and now we're timing out and retrying, and it's getting worse.\"\n- \"We recovered from the outage but it took hours to work through the backlog.\"\n- \"Should I add more workers, a bigger queue, or rate limiting?\" \"How many retries should the client do?\"\n- \"One noisy customer is starving everyone else.\" \"Should we put a queue in front of this service?\"\n- Designing producer/consumer pipelines, streaming systems, async job processors, API gateways, connection pools or agent loops that fan out tool calls.\n- Necessary condition: there is a finite resource and a demand rate that can exceed it, at least in bursts. Before adding workers, measure arrival rate, service capacity, queue age, resource limits and the actual bottleneck.\n\n**Not when:**\n\n- Demand is reliably and comfortably below capacity with no burst or dependency risk; a simple buffer suffices.\n- The work must never be dropped and can wait arbitrarily (some batch reconciliation); then the problem is durable storage and recovery time, not shedding.\n- The bottleneck is correctness (duplicates, lost updates), not capacity; see idempotency and invariants instead."
+    },
+    {
+      "id": "circle-of-competence",
+      "title": "Circle of competence",
+      "kind": "heuristic",
+      "domains": [
+        "decision-making",
+        "finance",
+        "investing",
+        "engineering",
+        "health",
+        "careers",
+        "learning"
+      ],
+      "aliases": [
+        "know what you know",
+        "stay within your competence",
+        "competence boundary",
+        "know your limits",
+        "stick with what you understand"
+      ],
+      "level": "foundation",
+      "status": "draft",
+      "evidence": "practitioner heuristic documented in Buffett's Berkshire Hathaway letters; supported indirectly by research on overconfidence and on the conditions under which expert intuition is reliable, but no study tests the heuristic directly",
+      "summary": "Act with confidence only where you have tested knowledge of how things work and real feedback on your past judgments, know where that zone ends, and near or beyond the edge slow down, seek expertise or decline.",
+      "path": "knowledge/decision/circle-of-competence.md",
+      "sections": [
+        "Essence",
+        "Origins and first principles",
+        "How it works",
+        "Case study (documented)",
+        "Real-world examples",
+        "When to use it",
+        "Common mistakes",
+        "Try it now",
+        "Limits and counterexamples",
+        "Evidence and uncertainty",
+        "Connections",
+        "Sources"
+      ],
+      "essence": "Your circle of competence is the set of questions on which your judgment has been tested and found reliable. Its size matters less than knowing where it ends. Inside the circle, act with confidence. Near the edge, slow down and add checks. Outside it, learn first, rely on someone whose circle covers it, or pass.",
+      "when_to_use": "- \"Am I the right person to make this call?\"\n- \"I feel sure about this, but have I ever been tested on it?\"\n- \"Everyone is making money on this and I do not understand why.\"\n- \"Should we build this ourselves or bring in someone who has done it before?\"\n- \"My advice is good in my field. Does it transfer to this one?\"\n- \"How do I know when to say 'I don't know'?\"\n- Symptoms: a decision in a new domain; confidence based on a story rather than a track record; a fast-changing field; social pressure to have an opinion; a person who is expert in one field giving confident opinions in another.\n- Necessary conditions: you can describe what reliable judgment in this domain would require, and you have some record (even informal) of your past calls.\n- **Not when:** the decision is cheap, reversible and a good way to learn (try it and get feedback, which is how circles grow); or you are the only person available in an emergency and must act with the best judgment you have."
     },
     {
       "id": "com-b",
@@ -186,6 +318,94 @@
       "when_to_use": "- \"I own five funds. Am I diversified?\"\n- \"Most of my savings is in my employer's stock. Is that a problem?\"\n- \"Do these two ETFs overlap?\"\n- \"Why did everything I own fall at the same time?\"\n- \"Should I add another fund to reduce risk?\"\n- \"My portfolio drifted after a big rally. What changed?\"\n- Outside finance: \"All our critical vendors are in one region\" or \"every backup is in the same building\".\n- Symptoms: the same top holdings appear in several funds; one sector, issuer, country or employer dominates; holdings that \"always\" moved apart all fell together.\n- Necessary conditions: you can see what each holding contains and its weight.\n- **Not when:** the question is which specific product to buy or what allocation suits a person (that depends on goals, horizon, risk tolerance, taxes and local regulation; a qualified professional is preferable); the goal is protection against a system-wide shock that every holding shares; or you lack holdings data and would be guessing."
     },
     {
+      "id": "dose-response",
+      "title": "Dose-response",
+      "kind": "scientific-concept",
+      "domains": [
+        "health",
+        "toxicology",
+        "epidemiology",
+        "engineering",
+        "finance"
+      ],
+      "aliases": [
+        "dose-response relationship",
+        "dose-response curve",
+        "exposure-response",
+        "biological gradient",
+        "the dose makes the poison",
+        "therapeutic index",
+        "therapeutic window",
+        "threshold dose",
+        "J-shaped curve",
+        "U-shaped curve",
+        "hormesis",
+        "how much is too much"
+      ],
+      "level": "intermediate",
+      "status": "draft",
+      "evidence": "core pharmacology and toxicology concept with regulatory definitions; human dose-response shapes mostly from observational cohorts and meta-analyses open to confounding; hormesis and protective low-dose alcohol effects are contested",
+      "summary": "Effects depend on how much exposure and how it is timed, and the curve can be linear, have a threshold or bend back on itself, so ask for the shape across amounts, the gap between helpful and harmful doses, and whether an apparent curve is confounded.",
+      "path": "knowledge/health/dose-response.md",
+      "sections": [
+        "Essence",
+        "Origins and first principles",
+        "How it works",
+        "Case study",
+        "Real-world examples",
+        "When to use it",
+        "Common mistakes",
+        "Try it now",
+        "Limits and counterexamples",
+        "Evidence and uncertainty",
+        "Connections",
+        "Sources"
+      ],
+      "essence": "\"Is X good or bad?\" is usually the wrong question. The better question is: how much, for how long, at what point in life, and for whom? The same substance or activity can do nothing, help or harm depending on the amount. The shape of the relationship between amount and effect often matters more than its direction.",
+      "when_to_use": "- \"Is coffee, alcohol, salt or sunlight good or bad for you?\" Reframe it as: at what amount, and compared with what?\n- \"How much exercise is enough? Can I overdo it?\"\n- \"If a little of this supplement helps, will more help more?\"\n- \"This chemical is toxic at high doses. Is the trace amount in food a problem?\"\n- \"The study found moderate drinkers live longer. Should I drink?\"\n- \"Why does my doctor check blood levels for this drug but not that one?\"\n- \"Our load test passed at half capacity. Are we safe at peak?\"\n- Symptoms: a yes/no verdict about something whose amount varies; extrapolation from high doses to low doses, or the reverse; a curve that dips below baseline at low exposure in observational data; a narrow gap between helpful and harmful amounts.\n- Necessary conditions: you can name the exposure measure (amount, duration, timing) and the response, and find data across more than two exposure levels.\n- **Not when:** the exposure is truly all-or-nothing, for example a one-time event with no meaningful amount; or the data cover only two levels, in which case use a two-group comparison and do not imply a curve. For decisions about your own medicine doses, supplements or alcohol, see a qualified clinician or pharmacist. A population curve is not your individual curve."
+    },
+    {
+      "id": "expected-value",
+      "title": "Expected value",
+      "kind": "formal-model",
+      "domains": [
+        "probability",
+        "decision-making",
+        "finance",
+        "engineering",
+        "health"
+      ],
+      "aliases": [
+        "expectation",
+        "mathematical expectation",
+        "expected return",
+        "probability-weighted average",
+        "EV",
+        "St Petersburg paradox"
+      ],
+      "level": "foundation",
+      "status": "draft",
+      "evidence": "mathematical definition (textbook); classic paradox and its utility-based responses documented in the history of probability; ergodicity critique is newer and partly preprint-stage",
+      "summary": "Expected value is the probability-weighted average of a quantity's possible outcomes; it is the right yardstick for many small, repeatable, independent bets, but not for one-shot decisions, ruin-prone choices or compounding wealth, where utility, tails and the time path matter.",
+      "path": "knowledge/probability/expected-value.md",
+      "sections": [
+        "Essence",
+        "Origins and first principles",
+        "How it works",
+        "Case study (documented)",
+        "Real-world examples",
+        "When to use it",
+        "Common mistakes",
+        "Try it now",
+        "Limits and counterexamples",
+        "Evidence and uncertainty",
+        "Connections",
+        "Sources"
+      ],
+      "essence": "Multiply each possible outcome by its probability and add them up. The result, the expected value, is the long-run average per trial if the same situation could be repeated many times under the same conditions. It is not the outcome you should expect on any single trial, and it is not the same as how much the result is worth to you.",
+      "when_to_use": "- \"Which of these options is better on average?\" You face many similar, independent choices, each small relative to your budget, such as pricing tests, bug-fix triage or routine insurance claims.\n- \"Is this bet worth taking at this price?\" There is a known or estimable set of outcomes and probabilities.\n- \"How do I compare a likely small gain to an unlikely large loss?\" Use EV to put them in the same unit, then check the tail separately.\n- Necessary conditions: outcomes in a common unit, probabilities you can defend (usually from base rates), and either repetition or a utility function that reflects your attitude to risk.\n- **Not when:** one outcome can ruin you or cannot be reversed. Not when wealth compounds and you are betting a fraction of it each round (use growth rate or expected log). Not when the probabilities are guesses dressed as data. Not when a heavy tail dominates (the mean may be undefined or unstable)."
+    },
+    {
       "id": "feedback-loops",
       "title": "Feedback loops",
       "kind": "model",
@@ -260,6 +480,93 @@
       "when_to_use": "- \"Why does this cost so much? Is that price actually necessary?\"\n- \"Everyone does it this way, but does it have to be done this way?\"\n- \"This design feels overcomplicated. What is the minimum that has to be true?\"\n- \"We keep arguing about requirements. Which ones are real constraints?\"\n- \"The usual approach keeps failing for us.\"\n- \"Someone justified this with 'Team X does it' or 'that's best practice'. Does that reason hold here?\"\n- Symptoms: an analogy is being stretched beyond its scope; precedent is the only justification offered; the price or effort is far above any plausible floor; requirements conflict.\n- Necessary conditions: the mechanism is at least partly knowable, and you can test the decisive assumption.\n- **Not when:** the task is routine and a proven method exists; the domain rests on hard-won empirical knowledge you cannot re-derive (medicine, law, safety codes); or the cost of re-deriving is larger than the stakes. Do not re-derive established knowledge unnecessarily."
     },
     {
+      "id": "goodhart-law",
+      "title": "Goodhart's law",
+      "kind": "heuristic",
+      "domains": [
+        "systems",
+        "economics",
+        "management",
+        "engineering",
+        "health",
+        "finance",
+        "education",
+        "machine-learning"
+      ],
+      "aliases": [
+        "Goodhart's law",
+        "when a measure becomes a target it ceases to be a good measure",
+        "Campbell's law",
+        "metric gaming",
+        "teaching to the test",
+        "surrogate endpoint problem",
+        "proxy gaming",
+        "specification gaming"
+      ],
+      "level": "intermediate",
+      "status": "draft",
+      "evidence": "observational regularity with many documented cases in policy, education, health and industry; original statements are informal; no general quantitative law of how fast or how far a proxy degrades",
+      "summary": "A measure that tracks a goal well while nobody is steering by it tends to track it worse once rewards, punishments or control efforts are tied to it, because people and systems find ways to move the number that do not move the goal.",
+      "path": "knowledge/systems/goodhart-law.md",
+      "sections": [
+        "Essence",
+        "Origins and first principles",
+        "How it works",
+        "Case study",
+        "Real-world examples",
+        "When to use it",
+        "Common mistakes",
+        "Try it now",
+        "Limits and counterexamples",
+        "Evidence and uncertainty",
+        "Connections",
+        "Sources"
+      ],
+      "essence": "A number that was a good sign of something you care about can stop being a good sign once you start pushing on it. Pressure goes to whatever moves the number most cheaply, and that is often not the thing the number used to indicate. Before making a metric a target, ask how it could rise while the real goal stays flat or gets worse.",
+      "when_to_use": "- \"We hit every target this quarter but customers are angrier than ever.\"\n- \"Should we put this metric in people's performance goals?\"\n- \"Our test coverage is 95%, so why do bugs still ship?\"\n- \"The marker improved but the patient didn't. How can that be?\"\n- \"Scores went up after we tied bonuses to them. Is that real improvement?\"\n- Symptoms: a metric jumps soon after rewards are attached; the metric and other independent signals start to disagree; people talk about \"making the number\"; definitions and classifications quietly change; hard cases get avoided.\n- Necessary conditions: the measure is a proxy rather than the goal itself, there are cheaper ways to move it than improving the goal, and someone is applying pressure to it.\n- **Not when:** the measure is the goal, or so close that moving it necessarily moves the goal; or the metric is used only for learning and nobody is rewarded or punished by it (pressure is lower, though it is rarely zero)."
+    },
+    {
+      "id": "hanlons-razor",
+      "title": "Hanlon's razor",
+      "kind": "heuristic",
+      "domains": [
+        "reasoning",
+        "engineering",
+        "management",
+        "communication",
+        "health",
+        "finance"
+      ],
+      "aliases": [
+        "Hanlon's law",
+        "never attribute to malice",
+        "assume good intent",
+        "charitable interpretation",
+        "blameless postmortem mindset"
+      ],
+      "level": "foundation",
+      "status": "draft",
+      "evidence": "folk heuristic of documented but modest origin; supported indirectly by replicated research on correspondence bias and by industry postmortem practice; no direct test of the razor itself",
+      "summary": "Before concluding that someone acted with bad intent, check whether error, missing information, a bad process or a poor incentive explains the outcome just as well, because people tend to over-read intent and blame suppresses the facts needed to fix things.",
+      "path": "knowledge/reasoning/hanlons-razor.md",
+      "sections": [
+        "Essence",
+        "Origins and first principles",
+        "How it works",
+        "Case study",
+        "Real-world examples",
+        "When to use it",
+        "Common mistakes",
+        "Try it now",
+        "Limits and counterexamples",
+        "Evidence and uncertainty",
+        "Connections",
+        "Sources"
+      ],
+      "essence": "When something goes wrong and a person seems to be at fault, first check whether a mistake, missing information, a confusing tool or a bad process explains it just as well as deliberate harm. Treat \"they meant it\" as a claim that needs its own evidence.",
+      "when_to_use": "- \"Did they do this on purpose?\"\n- \"Who broke production, and how do we stop them doing it again?\"\n- \"This vendor keeps getting our invoices wrong. Are they trying to cheat us?\"\n- \"My manager ignored my message. Are they freezing me out?\"\n- \"We need to write the postmortem and people are already pointing fingers.\"\n- Symptoms: anger arrives before facts; a single bad outcome is being read as a character trait; the explanation ends at a person's name and does not touch the tool, process or incentive.\n- Necessary conditions: you do not yet have evidence of intent, and mistakes of this kind are plausible here.\n- **Not when:** there is direct evidence of intent such as concealment, gain or repetition after warnings; or you are in an adversarial setting such as security monitoring, fraud detection or negotiation, where deliberate actors are part of the base rate. There, investigate both explanations in parallel."
+    },
+    {
       "id": "idempotency",
       "title": "Idempotency and safe retries",
       "kind": "concept",
@@ -332,6 +639,50 @@
       "when_to_use": "Use when a clear chosen intention repeatedly fails to start in a predictable circumstance. Things people say:\n\n- \"I know what I want to do, I just never get around to starting.\"\n- \"I forget to do it until the day is over.\"\n- \"Every evening I mean to study and end up on my phone.\"\n- \"How do I make a goal actually happen?\"\n- \"I keep missing the moment, then it's too late.\"\n- \"I start well but get distracted halfway.\"\n\nNecessary conditions: the goal is genuinely held; a recognizable cue occurs reliably; the response is small, specific and within the person's control.\n\n**Not when:**\n\n- The person does not actually want the goal, or priorities have shifted; revise the goal instead.\n- The barrier is capability, capacity, distress, structural constraints or conflicting goals; address those instead (see COM-B).\n- The cue rarely happens or is unpredictable.\n- As a treatment for a health condition or a guarantee of habit formation.\n- When it would mean overriding rest or recovery needs through rigid plans."
     },
     {
+      "id": "incentives",
+      "title": "Incentives",
+      "kind": "mental-model",
+      "domains": [
+        "economics",
+        "management",
+        "engineering",
+        "finance",
+        "health",
+        "product",
+        "decision-making"
+      ],
+      "aliases": [
+        "incentive design",
+        "reward systems",
+        "principal-agent problem",
+        "agency problem",
+        "perverse incentives",
+        "folly of rewarding A while hoping for B",
+        "show me the incentive"
+      ],
+      "level": "foundation",
+      "status": "draft",
+      "evidence": "core economic and organizational theory supported by many documented cases and field studies; effect sizes and side effects depend strongly on design, monitoring and context",
+      "summary": "People, teams and organizations tend to do what is actually rewarded and what avoids punishment, not what is hoped for or announced, so to predict or change behavior, trace the real payoffs, including the ones nobody designed.",
+      "path": "knowledge/economics/incentives.md",
+      "sections": [
+        "Essence",
+        "Origins and first principles",
+        "How it works",
+        "Case study",
+        "Real-world examples",
+        "When to use it",
+        "Common mistakes",
+        "Try it now",
+        "Limits and counterexamples",
+        "Evidence and uncertainty",
+        "Connections",
+        "Sources"
+      ],
+      "essence": "Behavior follows the payoffs people actually face: pay, promotion, praise, avoided punishment, saved effort. When an organization rewards one thing while hoping for another, it usually gets what it rewards. To understand surprising behavior, find out what is really being rewarded before you blame character.",
+      "when_to_use": "- \"Why do smart people on my team keep doing something obviously counterproductive?\"\n- \"We told everyone quality matters, so why does everyone ship fast and broken?\"\n- \"Will this bonus scheme actually get us what we want?\"\n- \"Why does this vendor, adviser or doctor recommend this option?\"\n- \"We set a target and the number went up, but nothing seems better.\"\n- Symptoms: the stated goal and the measured goal differ; behavior changed sharply right after a new target, bonus or rule; people explain their choices with \"that's how we're evaluated\"; good work that is hard to see goes unrewarded.\n- Necessary conditions: the actors have some discretion over their effort or choices, and they know, at least roughly, how they are rewarded.\n- **Not when:** behavior is mainly limited by capability or opportunity (people cannot do the right thing however they are paid); or strong intrinsic motivation and professional norms already align behavior, and adding external rewards may crowd them out (a claim this note has not verified; treat it as a hypothesis to check)."
+    },
+    {
       "id": "invariants",
       "title": "Invariants",
       "kind": "concept",
@@ -370,6 +721,219 @@
       "when_to_use": "Recognition cues, in an engineer's words:\n\n- \"We somehow ended up with 11 bookings for 10 seats.\" \"The balance went negative even though we check it.\"\n- \"This bug only happens under load / when two users click at the same time.\"\n- \"Where should this validation live: the API, the service, or the database?\"\n- \"Several code paths update this object; how do I make sure they don't corrupt it?\"\n- \"What should a property-based test or assertion actually assert?\"\n- \"The data is in a state that 'can't happen'.\" \"How do I review this state machine?\"\n- Designing a domain model, state machine, ledger, inventory, scheduler or any safety interlock; reviewing concurrent code; writing property-based tests.\n- Necessary condition: there is state that multiple operations change, and you can say what valid state means.\n\n**Not when:**\n\n- The system is a stateless transformation; tests of input/output examples may be enough.\n- The \"rule\" is a preference that legitimately varies (ranking quality); then it is an objective to optimise, not an invariant to enforce.\n- You cannot yet define valid state; first clarify requirements rather than freezing a guess into hard constraints."
     },
     {
+      "id": "inversion",
+      "title": "Inversion",
+      "kind": "method",
+      "domains": [
+        "reasoning",
+        "decision-making",
+        "engineering",
+        "finance",
+        "health",
+        "risk"
+      ],
+      "aliases": [
+        "invert always invert",
+        "think backwards",
+        "pre-mortem",
+        "premortem",
+        "prospective hindsight",
+        "what would guarantee failure",
+        "avoid stupidity",
+        "failure-first thinking"
+      ],
+      "level": "foundation",
+      "status": "draft",
+      "evidence": "conceptual method with a long practitioner tradition; the pre-mortem variant has small experimental support for prospective hindsight, and the original 1989 study found that certainty of the outcome, not past-tense framing, drove the change in explanations",
+      "summary": "Instead of only asking how to succeed, ask what would guarantee failure or what must never happen, then remove or guard against those causes, because failure paths are often easier to list than success recipes.",
+      "path": "knowledge/reasoning/inversion.md",
+      "sections": [
+        "Essence",
+        "Origins and first principles",
+        "How it works",
+        "Case study (synthetic)",
+        "Real-world examples",
+        "When to use it",
+        "Common mistakes",
+        "Try it now",
+        "Limits and counterexamples",
+        "Evidence and uncertainty",
+        "Connections",
+        "Sources"
+      ],
+      "essence": "Turn the question around. Instead of asking only \"How do I make this work?\", ask \"What would make this fail for certain?\" or \"What must never happen?\". Then avoid, block or monitor each answer. Failure causes are often concrete and few, while success recipes are vague and many, so the inverted question can find risks that the forward question hides.",
+      "when_to_use": "- \"We have a plan. What are we missing?\"\n- \"Everyone in the room agrees and that worries me.\"\n- \"How could this launch, migration or deal go wrong?\"\n- \"I keep failing at this habit and I do not know why.\"\n- \"What should we never do here, whatever else we choose?\"\n- \"Before we sign off the design, what would make it fail in production?\"\n- Symptoms: a plan written only in terms of success; no stop rules or rollback; a team under deadline or optimism pressure; a past failure that \"came out of nowhere\".\n- Necessary conditions: you can name the goal clearly enough to state its opposite, and someone can act on the failure causes you find.\n- **Not when:** the main problem is finding a new, better option (inversion prunes options, it does not generate many good ones); or the situation is an emergency that needs action now, where a long failure list costs time you do not have."
+    },
+    {
+      "id": "littles-law",
+      "title": "Little's Law",
+      "kind": "formal-model",
+      "domains": [
+        "engineering",
+        "operations",
+        "queueing",
+        "health",
+        "product"
+      ],
+      "aliases": [
+        "L = λW",
+        "L equals lambda W",
+        "WIP = throughput × cycle time",
+        "Littles law",
+        "queue length formula",
+        "work in progress law"
+      ],
+      "level": "intermediate",
+      "status": "draft",
+      "evidence": "proven theorem (Little 1961; sample-path proofs); exact over any finite window with consistent counting; practical value shown in field cases reported by Little 2011",
+      "summary": "Average number of items in a system equals their average arrival (or throughput) rate times their average time in the system, so knowing any two of work in progress, throughput and wait time fixes the third.",
+      "path": "knowledge/engineering/littles-law.md",
+      "sections": [
+        "Essence",
+        "Origins and first principles",
+        "How it works",
+        "Case study",
+        "Real-world examples",
+        "When to use it",
+        "Common mistakes",
+        "Try it now",
+        "Limits and counterexamples",
+        "Evidence and uncertainty",
+        "Connections",
+        "Sources"
+      ],
+      "essence": "L = λW. The average number of items inside a system (L) equals the average rate at which they arrive (λ) multiplied by the average time each spends inside (W). It holds for queues, warehouses, hospital wards, thread pools and to-do lists alike, and it does not care how arrivals are distributed or in what order items are served.",
+      "when_to_use": "- \"How many connections (threads, workers, beds, desks) do we need?\"\n- \"Our lead time is long but the team seems productive; why?\" \"Will a WIP limit actually help?\"\n- \"The queue depth, throughput and latency numbers on this dashboard don't seem to agree.\"\n- \"Latency doubled at the same traffic; how many requests are in flight now?\"\n- \"We can measure two of these easily but not the third.\"\n- Symptoms: a resource pool exhausted at constant traffic (hold time grew), long cycle times with many items started, metrics that contradict each other.\n- Necessary conditions: a clear system boundary, consistent definitions of when an item enters and leaves, and the same observation window for all three averages.\n- **Not when:** you need a forecast of how wait time will change with load (use a queueing model, simulation or load test); you care about tail latency or peak occupancy rather than averages; the boundary is fuzzy (items re-enter, split or merge without consistent counting); or a short window catches a transient (a backlog draining) and you read it as steady state."
+    },
+    {
+      "id": "map-vs-territory",
+      "title": "Map versus territory",
+      "kind": "mental-model",
+      "domains": [
+        "reasoning",
+        "epistemology",
+        "engineering",
+        "finance",
+        "health",
+        "data-science"
+      ],
+      "aliases": [
+        "the map is not the territory",
+        "map is not the territory",
+        "all models are wrong",
+        "model versus reality",
+        "representation versus reality",
+        "general semantics",
+        "model risk"
+      ],
+      "level": "foundation",
+      "status": "draft",
+      "evidence": "conceptual principle with a documented lineage (Korzybski's general semantics, Box on statistical models); documented cases show models and proxies drifting from what they represent, but the principle itself is not an empirical finding",
+      "summary": "Every model, metric, plan, dashboard or description is a simplified representation that leaves things out and can drift from reality, so check what your map omits and test it against the thing itself before relying on it.",
+      "path": "knowledge/reasoning/map-vs-territory.md",
+      "sections": [
+        "Essence",
+        "Origins and first principles",
+        "How it works",
+        "Case study (interpretation)",
+        "Real-world examples",
+        "When to use it",
+        "Common mistakes",
+        "Try it now",
+        "Limits and counterexamples",
+        "Evidence and uncertainty",
+        "Connections",
+        "Sources"
+      ],
+      "essence": "A map is useful because it leaves things out. The same omissions mean it can be wrong exactly where you need it. Every model, metric, diagram, plan, budget or test result is a map of something more complex. Use maps, but keep asking what they omit, when they were last checked against reality, and whether reality has changed since.",
+      "when_to_use": "- \"The dashboard is green but customers are complaining.\"\n- \"The model says this is safe. How sure are we?\"\n- \"The numbers look great. Why does it feel wrong?\"\n- \"This diagram or runbook is from last year. Is it still true?\"\n- \"We hit the metric, but did we get the outcome?\"\n- \"The test passed in staging. Will it pass in production?\"\n- Symptoms: decisions made from reports without anyone looking at raw data; a model that has not been checked against outcomes for a long time; a conflict between a measured number and direct observation; a proxy that people are rewarded for moving.\n- Necessary conditions: there is some way, even a costly one, to observe the territory more directly than the map does.\n- **Not when:** the map is the thing itself (a contract's text is the territory for \"what did we sign?\"); or the map has been validated recently for exactly this purpose and checking again costs more than the decision is worth."
+    },
+    {
+      "id": "margin-of-safety",
+      "title": "Margin of safety",
+      "kind": "heuristic",
+      "domains": [
+        "risk",
+        "engineering",
+        "finance",
+        "health",
+        "decision-making"
+      ],
+      "aliases": [
+        "factor of safety",
+        "safety factor",
+        "safety margin",
+        "buffer",
+        "headroom",
+        "uncertainty factor",
+        "design margin"
+      ],
+      "level": "foundation",
+      "status": "draft",
+      "evidence": "codified in engineering specifications and regulatory risk assessment; supported by documented failures where margins were missing; investing usage rests on practitioner doctrine, not controlled tests",
+      "summary": "Because estimates of loads, values and effects are uncertain, leave a deliberate gap between what you expect to need and the point where things fail, size it to the uncertainty and the cost of failure, and never spend it as spare capacity.",
+      "path": "knowledge/risk/margin-of-safety.md",
+      "sections": [
+        "Essence",
+        "Origins and first principles",
+        "How it works",
+        "Case study",
+        "Real-world examples",
+        "When to use it",
+        "Common mistakes",
+        "Try it now",
+        "Limits and counterexamples",
+        "Evidence and uncertainty",
+        "Connections",
+        "Sources"
+      ],
+      "essence": "Design, buy or plan so that the system still works even if your estimate is wrong by a plausible amount. The margin is the distance between the expected demand and the failure point. It exists to absorb what you did not know, so it is not a resource to use up when things go well.",
+      "when_to_use": "- \"How much extra should we build in?\" \"What if our estimate is wrong?\"\n- \"It worked in testing, so can we run it closer to the limit?\"\n- \"We swapped a component (supplier, rod, library); does the old sign-off still hold?\"\n- \"The price looks fair; is it cheap enough given what I might be wrong about?\"\n- \"We've had small failures that didn't hurt anyone; are we safe?\"\n- Symptoms: decisions where the downside is severe or irreversible, estimates with wide or unknown error, systems that have drifted from their original design, leverage or tight coupling.\n- Necessary condition: you can name a failure point and some estimate of demand or value, even roughly.\n- **Not when:** failure is cheap and reversible and speed of learning matters more (a prototype, an experiment designed to fail fast); the margin's cost is itself a large risk (an over-heavy aircraft, an over-dosed drug, idle capital that guarantees missing a necessary goal); or the uncertainty is so large that no finite margin covers it, in which case avoid the exposure or change the design."
+    },
+    {
+      "id": "occams-razor",
+      "title": "Occam's razor",
+      "kind": "heuristic",
+      "domains": [
+        "reasoning",
+        "science",
+        "statistics",
+        "engineering",
+        "health",
+        "finance",
+        "decision-making"
+      ],
+      "aliases": [
+        "Ockham's razor",
+        "law of parsimony",
+        "principle of parsimony",
+        "simplest explanation",
+        "entities should not be multiplied beyond necessity",
+        "overfitting"
+      ],
+      "level": "foundation",
+      "status": "draft",
+      "evidence": "methodological heuristic with philosophical defences and a formal analogue in statistical model selection (AIC, BIC); no proof that simpler explanations are more often true in every domain",
+      "summary": "Among explanations that fit the evidence about equally well, prefer the one that assumes the fewest extra entities, causes or adjustable parameters, and treat that preference as a starting bet to be tested, not as proof.",
+      "path": "knowledge/reasoning/occams-razor.md",
+      "sections": [
+        "Essence",
+        "Origins and first principles",
+        "How it works",
+        "Case study",
+        "Real-world examples",
+        "When to use it",
+        "Common mistakes",
+        "Try it now",
+        "Limits and counterexamples",
+        "Evidence and uncertainty",
+        "Connections",
+        "Sources"
+      ],
+      "essence": "When two or more explanations account for the same evidence about equally well, start with the one that needs fewer extra assumptions. The razor ranks hypotheses for testing. It does not say the world is simple, and it never overrides evidence that the simpler explanation fails.",
+      "when_to_use": "- \"We have three theories for why the build broke. Which do we check first?\"\n- \"This explanation needs five things to all go wrong at once. Is there something simpler?\"\n- \"My model fits the training data perfectly but does badly on new data.\"\n- \"Someone has a complicated story for this result. Does a plainer one fit just as well?\"\n- \"How do I choose between a model with 3 parameters and one with 30?\"\n- Symptoms: stacking coincidences or special exceptions to save an explanation; adding parameters until the fit is perfect; arguing for a dramatic cause when a mundane one is already in the logs.\n- Necessary conditions: two or more explanations fit the current evidence about equally well, and you can test them.\n- **Not when:** one explanation fits clearly better (use the evidence, not the razor); the system is known to be multi-causal, such as a complex outage or a patient with several conditions; or the cost of missing the rarer explanation is severe, such as a security breach. Then test the dangerous option in parallel even if it is less parsimonious."
+    },
+    {
       "id": "opportunity-cost",
       "title": "Opportunity cost",
       "kind": "mental-model",
@@ -403,6 +967,47 @@
       ],
       "essence": "Choosing one feasible alternative gives up the value of the best feasible alternative not chosen. Scarce time, money, attention and capacity make this comparison unavoidable. An attractive option is not necessarily the best option available.",
       "when_to_use": "- \"Should I take this project or meeting? It sounds useful.\"\n- \"Is this feature worth building?\" or \"What would we not build if we did this?\"\n- \"This option is free. Why am I hesitating?\"\n- \"We've already spent so much on this. Should we keep going?\" Ignore the sunk part and compare only future costs and benefits.\n- \"Should I study, rest or take on side work this evening?\"\n- \"Is buying this the best use of the money, or just a good one?\"\n- Symptoms: every option is judged against doing nothing; \"yes\" is easy because the cost is invisible (time, attention); a backlog keeps growing; nobody can say what was displaced.\n- Necessary conditions: a resource that is actually scarce, and at least one feasible alternative use of it.\n- **Not when:** the resource is not actually constrained (idle capacity with no alternative use); the choices are tiny and frequent, so tracking them costs more than it saves; or the alternatives cannot be compared on any common scale. In that last case, make the trade-off explicit in words instead of forcing a number."
+    },
+    {
+      "id": "regression-to-mean",
+      "title": "Regression to the mean",
+      "kind": "formal-model",
+      "domains": [
+        "probability",
+        "statistics",
+        "health",
+        "engineering",
+        "finance",
+        "management"
+      ],
+      "aliases": [
+        "regression toward the mean",
+        "regression to mediocrity",
+        "reversion to the mean",
+        "mean reversion",
+        "RTM"
+      ],
+      "level": "foundation",
+      "status": "draft",
+      "evidence": "statistical consequence of imperfect correlation between repeated measures; first described with data by Galton (1886); well established in epidemiology; the flight-instructor story is a first-person anecdote, not a study",
+      "summary": "When two measurements are imperfectly correlated, cases picked because the first one was extreme will on average be less extreme on the second, even if nothing was done to them, so an observed improvement or decline after an extreme needs a comparison group before it is credited to a cause.",
+      "path": "knowledge/probability/regression-to-mean.md",
+      "sections": [
+        "Essence",
+        "Origins and first principles",
+        "How it works",
+        "Case study (documented)",
+        "Real-world examples",
+        "When to use it",
+        "Common mistakes",
+        "Try it now",
+        "Limits and counterexamples",
+        "Evidence and uncertainty",
+        "Connections",
+        "Sources"
+      ],
+      "essence": "An unusually high or low measurement is partly signal and partly luck. If you measure again, the luck does not repeat on average, so the second value tends to fall back toward the average. Anything you did in between, such as praise, a fix or a treatment, will look effective or harmful even when it did nothing.",
+      "when_to_use": "- \"We fixed it and the numbers got better. Did the fix work?\" when the fix was triggered by an unusually bad reading.\n- \"Why did last year's star performer have an average year?\" or \"Why does the follow-up never live up to the first hit?\"\n- \"Patients enrolled with high readings improved on placebo; is the drug any better?\"\n- \"Should we copy what the top-ranked teams, funds or schools did?\" when the ranking came from one noisy period.\n- Necessary conditions: the measure has noise or transient variation, and cases were selected or acted on because they were extreme.\n- **Not when:** the measurement is essentially exact and stable (a part's physical dimension measured twice). Not when there is a persistent trend or real change in the underlying level. Regression does not deny change, it only gives the null expectation. And not when cases were selected at random rather than on the extreme."
     },
     {
       "id": "retrieval-practice",
@@ -514,6 +1119,51 @@
       "when_to_use": "- \"I've compared ten options and I still can't decide.\"\n- \"How much more research is enough before I pick?\"\n- \"We keep reopening this decision. When do we stop?\"\n- \"Is it OK to just take the first one that works?\"\n- \"Waiting for better information is getting expensive. Do we go now?\"\n- \"I'm stuck choosing a library, vendor, apartment or laptop.\"\n- Symptoms: delay is getting costly; options are many and comparable; new information is changing little; the decision is reversible or repeats.\n- Necessary conditions: you can state the acceptance criteria before seeing the options; there is genuine choice; you can say what evidence would reopen the decision.\n- **Not when:** serious or irreversible harm is plausible and more checking is cheap compared with the stakes; the requirements are poorly understood; the options cannot be compared; switching later is very costly; or probabilities and payoffs are well known and computable. Under known risk, optimisation usually does better (Artinger et al., 2022). Never use a threshold as a shortcut to dismiss material risks."
     },
     {
+      "id": "second-order-thinking",
+      "title": "Second-order thinking",
+      "kind": "method",
+      "domains": [
+        "decision-making",
+        "systems",
+        "economics",
+        "policy",
+        "engineering",
+        "finance",
+        "health"
+      ],
+      "aliases": [
+        "and then what",
+        "consequences of consequences",
+        "unintended consequences",
+        "unanticipated consequences",
+        "downstream effects",
+        "knock-on effects",
+        "ripple effects",
+        "behavioral response"
+      ],
+      "level": "foundation",
+      "status": "draft",
+      "evidence": "conceptual method grounded in Merton's 1936 analysis of unanticipated consequences; documented policy evaluations show behavioral responses cancelling intended effects, but no study measures whether the habit itself improves decisions",
+      "summary": "Before acting, ask \"and then what?\" by tracing how people, systems and markets will react to the first effect over time, because those later reactions can outweigh or reverse the result you intended.",
+      "path": "knowledge/decision/second-order-thinking.md",
+      "sections": [
+        "Essence",
+        "Origins and first principles",
+        "How it works",
+        "Case study (interpretation)",
+        "Real-world examples",
+        "When to use it",
+        "Common mistakes",
+        "Try it now",
+        "Limits and counterexamples",
+        "Evidence and uncertainty",
+        "Connections",
+        "Sources"
+      ],
+      "essence": "A first-order effect is the direct, intended result of an action. Second-order effects are what happens next: how people, systems and prices react to the first effect, and what those reactions cause in turn. Second-order thinking asks \"and then what?\" several times, over a longer time horizon, before deciding.",
+      "when_to_use": "- \"This fix is obvious. Why has nobody done it already?\"\n- \"If we change this rule, how will people work around it?\"\n- \"It worked in the pilot. Will it still work when everyone does it?\"\n- \"The metric improved, so why do things feel worse?\"\n- \"What happens next quarter, not just next week?\"\n- \"Who pays for this change, even if it is not us?\"\n- Symptoms: a decision that affects people who can adapt; a change that shifts load or cost to another team, system or market; a fix with an immediate visible benefit and diffuse, delayed costs; a policy that depends on people not changing their behavior.\n- Necessary conditions: you have some knowledge of how the affected actors or systems respond, and enough time to think one or two steps ahead.\n- **Not when:** the action is small, cheap and easy to reverse, so testing beats predicting; or you are in an emergency that needs the first-order effect now (stop the bleeding, roll back the deploy). Then think about second-order effects afterwards."
+    },
+    {
       "id": "sleep",
       "title": "Sleep, capacity and recovery",
       "kind": "principle",
@@ -549,6 +1199,89 @@
       ],
       "essence": "Sleep duration and quality support attention, functioning and health. Sleep is a biological constraint, not simply spare time available for more work. Individual needs and circumstances vary, and feeling tired alone cannot diagnose the cause.",
       "when_to_use": "- \"Can I just sleep five hours during crunch week?\"\n- \"I feel fine on six hours. Is that enough?\"\n- \"Should I pull an all-nighter before the exam or interview?\"\n- \"Why do I keep making silly mistakes at the end of a long sprint?\"\n- \"Is it worth cutting sleep to fit in more study or training?\"\n- \"How much sleep does my teenager actually need?\"\n- \"My plan only works if I sleep less. Is the plan wrong?\"\n- Symptoms: a schedule that repeatedly limits sleep opportunity; fatigue interfering with attention and daily activities; rising errors; relying on how rested you feel as the gauge.\n- **Not when:** someone regularly has trouble sleeping, wakes repeatedly, feels sleepy or tired even after enough sleep, or shows signs of a sleep disorder (CDC names insomnia, restless legs syndrome, narcolepsy and sleep apnea); that calls for a healthcare professional, not a planning heuristic. Also not for changing prescribed treatment, for diagnosing anyone, or for urgent symptoms."
+    },
+    {
+      "id": "sunk-cost-fallacy",
+      "title": "Sunk-cost fallacy",
+      "kind": "empirical-effect",
+      "domains": [
+        "decision-making",
+        "learning",
+        "engineering",
+        "finance",
+        "health",
+        "management"
+      ],
+      "aliases": [
+        "sunk cost effect",
+        "sunk cost bias",
+        "escalation of commitment",
+        "Concorde fallacy",
+        "throwing good money after bad",
+        "too much invested to quit"
+      ],
+      "level": "foundation",
+      "status": "draft",
+      "evidence": "replicated experimental and field findings summarized in a 2015 meta-analysis (98 effect sizes); some well-cited field studies find no effect; vignette measures show low reliability; the normative rule is standard economics",
+      "summary": "People tend to keep going with a project, purchase or plan because of the money, time or effort already spent, even though only future costs and benefits can change the outcome; decide by comparing what continuing will cost and yield against the best alternative from here.",
+      "path": "knowledge/learning/sunk-cost-fallacy.md",
+      "sections": [
+        "Essence",
+        "Origins and first principles",
+        "How it works",
+        "Case study (synthetic)",
+        "Real-world examples",
+        "When to use it",
+        "Common mistakes",
+        "Try it now",
+        "Limits and counterexamples",
+        "Evidence and uncertainty",
+        "Connections",
+        "Sources"
+      ],
+      "essence": "Money, time and effort already spent and not recoverable are sunk. They are gone whichever way you choose now. The fallacy is letting them push you to continue (\"we've put too much in to stop\") when the forward-looking comparison favours stopping or switching. The clean question is: *starting from today, with what we now know, would we choose this?*",
+      "when_to_use": "- \"We've already spent so much on this, we can't stop now.\"\n- \"I'll finish the book, course or film because I've started.\" \"I paid for the gym, so I have to go even though I'm injured.\"\n- \"Let's give the project one more quarter\" after several missed milestones, when the main argument is the past spend.\n- \"I'll sell when it gets back to break-even.\"\n- You or your team made the original decision and feel responsible for vindicating it.\n- Necessary conditions: some cost is truly unrecoverable, and the choice now is between continuing and an alternative.\n- **Not when:** the \"sunk\" cost is actually recoverable (refundable, resaleable, reusable). Not when the past investment has created real future advantages (skills learned, assets built), which count as future value. Not when quitting has real future costs, such as reputation, contracts or the credibility of commitments. Those are forward-looking and belong in the comparison."
+    },
+    {
+      "id": "survivorship-bias",
+      "title": "Survivorship bias",
+      "kind": "bias",
+      "domains": [
+        "probability",
+        "statistics",
+        "finance",
+        "engineering",
+        "health",
+        "product"
+      ],
+      "aliases": [
+        "survivor bias",
+        "survivorship effect",
+        "missing failures",
+        "Wald's bullet holes",
+        "selection on survival"
+      ],
+      "level": "foundation",
+      "status": "draft",
+      "evidence": "well-established selection effect; documented in Wald's wartime missing-data analysis and in mutual-fund performance research; the popular bullet-hole story is a simplified retelling",
+      "summary": "When the cases you can see are only those that passed some filter (survived, stayed, succeeded), conclusions drawn from them describe the filter as much as the population, so ask what happened to the ones that did not make it before generalizing.",
+      "path": "knowledge/probability/survivorship-bias.md",
+      "sections": [
+        "Essence",
+        "Origins and first principles",
+        "How it works",
+        "Case study (documented)",
+        "Real-world examples",
+        "When to use it",
+        "Common mistakes",
+        "Try it now",
+        "Limits and counterexamples",
+        "Evidence and uncertainty",
+        "Connections",
+        "Sources"
+      ],
+      "essence": "You can only study what is still around to be studied. If failures drop out of the data before you look, through crashes, closures, deaths or churn, the remaining sample will look better, safer or more uniform than reality. The missing cases are often where the answer is.",
+      "when_to_use": "- \"All the successful companies I studied did X; should we do X?\"\n- \"Our survey of current users says they love feature Y.\" \"Our oldest servers never fail, so the hardware is reliable.\"\n- \"Historical returns of this asset class (or this index) look great.\" \"These patients who completed the programme all improved.\"\n- \"Why are vintage things built so much better than new ones?\" (The badly built old things are gone.)\n- Necessary conditions: some process removed cases before observation, and that process plausibly relates to the outcome.\n- **Not when:** you have a complete census or a cohort followed from the start. Not when the drop-out is random relative to the outcome. And not as a reflex to dismiss every success study: some survivors' traits are causal, and the bias only says the sample cannot show it alone."
     },
     {
       "id": "technology-feature-judgment",

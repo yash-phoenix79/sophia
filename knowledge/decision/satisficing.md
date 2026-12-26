@@ -133,6 +133,8 @@ The visual, examples and procedure are original applications. They are not evide
 - **complements** [First-principles thinking](first-principles-thinking.md) — derive the acceptance constraints from what must actually be true, instead of copying an existing solution's feature list as the threshold.
 - **applies-in** [Technology and feature judgment](../engineering/technology-selection.md) — take the smallest sufficient baseline when the extra features of richer options lack evidence of need.
 - **complements** [Revise beliefs when evidence changes](../principles/revise-beliefs-with-evidence.md) — the reopening trigger is a belief-revision rule: reopen a settled decision only when a relevant assumption materially changes.
+- **complements** [Occam's razor](../reasoning/occams-razor.md) — when diagnosing under time pressure, the razor orders which hypothesis to test first, and a satisficing stop rule says when one that survives its test is good enough to act on.
+- **complements** [Margin of safety](../risk/margin-of-safety.md) — an acceptance threshold set in advance can include a required buffer (e.g. price below estimated value by a set fraction), so the first option that passes also survives estimation error.
 
 ## Sources
 

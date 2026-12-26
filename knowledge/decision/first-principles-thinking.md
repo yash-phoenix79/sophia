@@ -122,6 +122,11 @@ Under 15 minutes.
 - **complements** [Working Backwards](../product/working-backwards.md) — Working Backwards establishes the customer problem and observable value; first principles then derives a minimal mechanism to deliver it.
 - **complements** [Technology and feature judgment](../engineering/technology-selection.md) — deriving from fundamentals must be checked against the smallest proven baseline before building something new.
 - **complements** [Revise beliefs when evidence changes](../principles/revise-beliefs-with-evidence.md) — tests of the decisive assumption can overturn a derivation, so the loop needs a rule for updating.
+- **applies-in** [Bottlenecks and constraints](../systems/bottlenecks.md) — computing the throughput floor as the minimum stage capacity is a first-principles bound that shows which "obvious" speed-ups cannot raise output.
+- **limits** [Survivorship bias](../probability/survivorship-bias.md) — celebrated re-derivations are visible because they succeeded, so judging the method by famous wins needs the failed attempts that rediscovered why the convention existed.` Better reading: survivorship limits first-principles, so the predicate could be swapped to `complements`. The source note's own "Survivorship" limit bullet supports the link.
+- **complements** [Margin of safety](../risk/margin-of-safety.md) — first principles derives the floor or limit from measured facts, and a margin covers the estimation error that remains in those measurements, so the two together give a bound that survives being slightly wrong.
+- **complements** [Little's Law](../engineering/littles-law.md) — an exact identity between work in progress, throughput and time is a ground truth to reason up from, and it exposes requirements or metrics that cannot all be true at once.
+- **complements** [Sunk-cost fallacy](../learning/sunk-cost-fallacy.md) — restating a decision from what must be true today, not from the inherited plan, is the same move as excluding sunk spending and comparing only forward costs and value.
 
 ## Sources
 

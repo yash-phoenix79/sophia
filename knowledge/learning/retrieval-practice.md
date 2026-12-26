@@ -144,6 +144,7 @@ Unverified here: pooled effect sizes from Rowland 2014 and Adesope et al. 2017; 
 - **complements** [Feedback loops](../systems/feedback-loops.md) — attempt, check and correct is a corrective loop; without the feedback step the loop can amplify errors instead.
 - **complements** [Revise beliefs when evidence changes](../principles/revise-beliefs-with-evidence.md) — a closed-book attempt replaces the misleading feeling of familiarity with evidence of what is actually known.
 - **complements** [First-principles thinking](../decision/first-principles-thinking.md) — rebuilding a mechanism from primitives is effortful retrieval and also exposes gaps that rereading hides.
+- **complements** [Map versus territory](../reasoning/map-vs-territory.md) — recalling without notes and then checking exposes the gap between the felt map of what you know and the territory of what you can actually reproduce.
 
 ## Sources
 

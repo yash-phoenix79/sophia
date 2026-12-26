@@ -191,6 +191,42 @@ def check_secrets(root: Path) -> list[Issue]:
     return issues
 
 
+CATALOG = "knowledge/models/README.md"
+CATALOG_ROW_RE = re.compile(r"^\| `(?P<id>[a-z0-9-]+)` \| (?P<title>[^|]+) \| (?P<kind>[^|]+) \| [^|]* \| (?P<status>[^|]+) \|")
+
+
+def check_catalog(root: Path, notes: list[Note]) -> list[Issue]:
+    """Catalog and notes must agree: every unit is listed; every non-candidate row links to the unit with that id."""
+    path = root / CATALOG
+    if not path.exists():
+        return []
+    issues, rows = [], {}
+    for line in path.read_text(encoding="utf-8").split("\n"):
+        m = CATALOG_ROW_RE.match(line)
+        if not m:
+            continue
+        rid = m["id"]
+        if rid in rows:
+            issues.append(Issue(CATALOG, "catalog-duplicate", f"id '{rid}' listed twice"))
+        rows[rid] = m
+    by_id = {n.id: n for n in notes}
+    for n in notes:
+        if n.id not in rows:
+            issues.append(Issue(n.rel, "catalog-missing", f"id '{n.id}' is not listed in {CATALOG}"))
+    for rid, m in sorted(rows.items()):
+        status = m["status"].strip()
+        if status == "Candidate":
+            if rid in by_id:
+                issues.append(Issue(CATALOG, "catalog-status", f"'{rid}' has a note but is still marked Candidate"))
+            continue
+        links = local_links(m["title"])
+        target = (path.parent / links[0]).resolve() if links else None
+        note = by_id.get(rid)
+        if note is None or target != note.path.resolve():
+            issues.append(Issue(CATALOG, "catalog-link", f"'{rid}' is marked '{status}' but does not link to its note"))
+    return issues
+
+
 def run_all(root: Path) -> tuple[list[Issue], list[Note], list[dict]]:
     schema, vocab, sections_cfg = load_config(root)
     notes, issues = load_units(root)
@@ -207,6 +243,7 @@ def run_all(root: Path) -> tuple[list[Issue], list[Note], list[dict]]:
     issues += conn_issues
     for cyc in find_cycles(edges, vocab):
         issues.append(Issue("(graph)", "cycle", f"{cyc[0]} cycle: {' -> '.join(cyc[1:])}"))
+    issues += check_catalog(root, notes)
     issues += check_links(root)
     issues += check_secrets(root)
     return sorted(set(issues)), notes, edges

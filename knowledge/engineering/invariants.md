@@ -123,6 +123,9 @@ Recognition cues, in an engineer's words:
 - **applies-in** [Technology and Feature Judgment](technology-selection.md) — policy, permissions and records need invariants enforced by deterministic code or database constraints, which is why the playbook keeps models out of that authority.
 - **analogous-to** [Feedback loops](../systems/feedback-loops.md) — a balancing loop pulls a system back toward a set point after drift; the analogy breaks because an invariant forbids the violating transition instead of correcting it afterwards.
 - **complements** [First-principles thinking](../decision/first-principles-thinking.md) — stating what must always be true of a system is reasoning from its axioms; invariants then make those axioms checkable on every change.
+- **contrasts** [Goodhart's law](../systems/goodhart-law.md) — an invariant is checked directly against the property that must hold, so there is no proxy to drift, whereas Goodhart's law bites when a target is set on an indirect measure; prefer an invariant check where the goal itself is observable.
+- **analogous-to** [Little's Law](../engineering/littles-law.md) — both are relations that must hold at a defined boundary, and a violation signals an error; the analogy breaks because an invariant is a design rule the system must enforce, while Little's Law holds automatically and a mismatch points to bad measurement, not a broken system.
+- **complements** [Map versus territory](../reasoning/map-vs-territory.md) — an invariant check is a scheduled comparison of the system's actual state against what the design assumes, the direct territory check that a diagram or spec cannot give.
 
 ## Sources
 

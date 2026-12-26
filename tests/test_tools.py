@@ -171,6 +171,16 @@ class ValidatorTests(unittest.TestCase):
         self.assertIn("broken-link", codes)
         self.assertIn("private-data", codes)
 
+    def test_catalog_must_match_notes(self):
+        models = self.repo.root / "knowledge" / "models"
+        models.mkdir()
+        rows = ["| `a` | [Alpha](../x/a.md) | mental-model | cue | Draft v2 | R |", "| `b` | Beta | mental-model | cue | Candidate | R |"]
+        (models / "README.md").write_text("\n".join(rows) + "\n", encoding="utf-8")
+        codes = self.repo.codes()
+        self.assertIn("catalog-status", codes)   # b has a note but is Candidate
+        self.assertIn("catalog-missing", codes)  # c is not listed
+        self.assertNotIn("catalog-link", codes)
+
     def test_build_is_deterministic(self):
         _, notes, edges = self.repo.issues()
         first = build.render(notes, edges)

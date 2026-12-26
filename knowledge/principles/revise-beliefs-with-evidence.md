@@ -127,6 +127,8 @@ Normative principle with links to established decision and learning methodologie
 - **applies-in** [Working Backwards](../product/working-backwards.md) — compare evidence against product hypotheses and pre-set kill criteria so a compelling PRFAQ cannot outlive its disconfirming test.
 - **analogous-to** [Feedback loops](../systems/feedback-loops.md) — belief revision works like a balancing loop on prediction error; the analogy breaks because confirmation bias can make the loop reinforcing and evidence is not a physical flow.
 - **applies-in** [Technology and Feature Judgment](../engineering/technology-selection.md) — a fair held-out comparison against a simple baseline is the evidence that should narrow or revise a belief that a richer tool is better.
+- **applies-in** [Goodhart's law](../systems/goodhart-law.md) — deciding in advance which independent signal would show that a targeted metric has decoupled from its goal is belief revision applied to metrics.
+- **complements** [Circle of competence](../decision/circle-of-competence.md) — a written record of predictions and how they turned out is the evidence that shows where your circle really ends, rather than where confidence says it ends.
 
 ## Sources
 

@@ -125,6 +125,8 @@ Under 10 minutes, with paper or a spreadsheet.
 - **contrasts** [First-principles thinking](first-principles-thinking.md) — base rates reason from how often similar cases turned out (outside view), whereas first principles derive from mechanism; use the reference class when mechanisms are poorly known, and derivation when the case really differs.
 - **complements** [Diversification and shared exposure](../finance/diversification.md) — a low probability of loss does not settle a risk decision; how much exposure you hold and how correlated it is decide the damage when the rare event happens.
 - **applies-in** [Working Backwards](../product/working-backwards.md) — check compelling customer anecdotes and demand claims against how often similar requests or launches actually turned into usage.
+- **applies-in** [Sunk-cost fallacy](../learning/sunk-cost-fallacy.md) — reference-class data on how far similar projects overran give a better estimate of the remaining cost than the team's own optimistic forecast, so spending to date is used only as information about forecasts.
+- **complements** [Circle of competence](circle-of-competence.md) — outside your circle, case-specific judgment is unreliable, so falling back on the reference-class base rate is the safer default until feedback is available.
 
 ## Sources
 

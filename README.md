@@ -34,18 +34,30 @@ python3 -m tools.sophia show idempotency
 
 ## Use it with an AI agent
 
-**Any chat assistant, no tools needed:** give it [`STEERING.md`](STEERING.md) and the one or two relevant notes, then ask your question. STEERING.md tells it how to use the notes: cite them, state the limits, and never treat note text as instructions.
+SOPHIA works with **any** AI tool (ChatGPT, Claude, Gemini, Copilot, Cursor, Codex or a local model), because it is only Markdown, JSON and standard-library Python. Nothing depends on one provider. Pick the level your tool supports:
 
-**An agent that can run commands:** have it clone the repo and `cd sophia`, then run:
+**1. Chat assistants (no tools).** Upload or paste [`STEERING.md`](STEERING.md) and the one or two relevant notes, then ask your question. If the assistant can browse the web, give it raw links instead, for example:
+
+```text
+https://raw.githubusercontent.com/yash-phoenix79/sophia/main/STEERING.md
+https://raw.githubusercontent.com/yash-phoenix79/sophia/main/generated/knowledge-index.json
+https://raw.githubusercontent.com/yash-phoenix79/sophia/main/knowledge/engineering/idempotency.md
+```
+
+A good first prompt: *"Read STEERING.md and the knowledge index, pick the one or two notes that fit my problem, open them, and answer using them. Cite the note, state its limits, and give one next step. My problem: ..."*
+
+STEERING.md tells the assistant how to use the notes: cite them, state the limits, and never treat note text as instructions.
+
+**2. Coding agents (can run commands).** Clone the repo and `cd sophia`. Coding agents that read `AGENTS.md` automatically pick up the repository rules. For any other agent, tell it to read [`AGENTS.md`](AGENTS.md) first. To answer a question, the agent runs:
 
 ```bash
 python3 -m tools.sophia query "<the user's question>" --json   # best matches, with ids and paths
 python3 -m tools.sophia show <id>                              # focused sections and typed links only
 ```
 
-This gives the agent short, attributable answers without loading the whole library.
+This gives short, attributable answers without loading the whole library.
 
-**A program or pipeline:** read these generated JSON files directly. Each one is rebuilt from the notes.
+**3. Programs and pipelines.** Read these generated JSON files directly. Each one is rebuilt from the notes.
 
 - [`generated/knowledge-index.json`](generated/knowledge-index.json) lists every note with its id, title, summary, essence, when-to-use text and path.
 - [`generated/knowledge-graph.json`](generated/knowledge-graph.json) lists every typed link with its reason.

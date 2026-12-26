@@ -1,6 +1,6 @@
 # SOPHIA — Model, principle and method catalog
 
-**Snapshot: 2026-12-26.** 109 distinct catalog IDs: 17 published notes (5 expanded v1 notes and 12 existing starter notes), 92 discovery candidates. Counts are catalog rows, not mastery, evidence quality or operational AI coverage. Models, frameworks, formal models, biases, methods and normative principles have distinct types. An existing short note is not automatically compliant with the [expanded note standard](NOTE_STANDARD.md). The original M1/M2 experiments remain frozen; changed content requires fresh evaluation.
+**Snapshot: 2026-12-26 (updated after batch 1).** 113 distinct catalog IDs: 34 with notes (all note standard v2, status draft) and 79 discovery candidates. Counts are catalog rows, not mastery, evidence quality or operational AI coverage. Rows marked *Draft v2* link to their note; the validator checks that catalog and notes agree.
 
 Read [source and tool decisions](../../docs/research/mental-model-sources-and-tooling.md), [typed relationship graph](GRAPH.md), and [starter knowledge map](../README.md). Open the repository root as an Obsidian vault and optionally open [the published-note Bases view](Published%20models.base) from within Obsidian; the actual client import/render test remains pending. Ordinary Markdown readers need no plugin. Candidate entries deliberately have no placeholder note file or broken link: they are discovery/index records, not sources for factual guidance. A source marker is a pointer for screening, never proof of coverage, license or validation.
 
@@ -28,6 +28,8 @@ Source keys: **U** user-specified Untools topics; **FS** Farnam Street discovery
 | `energy-management` | Capacity and energy management | principle | capacity constraints; sustainable effort | Candidate | R |
 | `neuroplasticity` | Neuroplasticity | scientific-concept | adaptation; learning | Candidate | R |
 | `sleep` | [Sleep and recovery](../health/sleep.md) | principle | recovery; capacity | Starter note | Starter pack |
+| `absolute-vs-relative-risk` | [Absolute versus relative risk](../health/absolute-vs-relative-risk.md) | scientific-concept | a drug halves risk; reading health headlines | Draft v2 | R |
+| `dose-response` | [Dose-response](../health/dose-response.md) | scientific-concept | how much is too much; toxicity; exercise or drug amount | Draft v2 | R |
 
 ### Communication & relationships
 
@@ -44,7 +46,7 @@ Source keys: **U** user-specified Untools topics; **FS** Farnam Street discovery
 | Stable ID | Model / principle | Kind | Recognize when | Status | Discovery |
 |---|---|---|---|---|---|
 | `bounded-rationality` | Bounded rationality | theory | limited time and information | Candidate | Simon; TK |
-| `circle-of-competence` | Circle of competence | heuristic | scope of expertise | Candidate | FS; TK |
+| `circle-of-competence` | [Circle of competence](../decision/circle-of-competence.md) | heuristic | scope of expertise | Draft v2 | FS; TK |
 | `cynefin` | Cynefin framework | framework | context-dependent response | Candidate | U |
 | `decision-matrix` | Decision matrix | method | criteria; alternatives | Candidate | U |
 | `eisenhower-matrix` | Eisenhower matrix | framework | urgency versus importance | Candidate | U |
@@ -53,7 +55,7 @@ Source keys: **U** user-specified Untools topics; **FS** Farnam Street discovery
 | `ooda-loop` | OODA loop | framework | observe; orient; time-sensitive action | Candidate | U |
 | `pareto-principle` | Pareto principle | heuristic | unequal contribution; priorities | Candidate | TK |
 | `satisficing` | [Satisficing](../decision/satisficing.md) | mental-model | acceptable threshold; search cost | Expanded v1 | TK; Simon |
-| `second-order-thinking` | Second-order thinking | method | downstream consequences; delayed impact | Candidate | U; FS |
+| `second-order-thinking` | [Second-order thinking](../decision/second-order-thinking.md) | method | downstream consequences; delayed impact | Draft v2 | U; FS |
 | `six-thinking-hats` | Six Thinking Hats | method | multiple perspectives; group process | Candidate | U |
 
 ### Economics & strategy
@@ -65,7 +67,7 @@ Source keys: **U** user-specified Untools topics; **FS** Farnam Street discovery
 | `compounding-real-value` | [Compounding and real value](../finance/compounding-real-value.md) | quantitative-method | accumulation; inflation; growth | Starter note | Starter pack |
 | `diminishing-returns` | Diminishing marginal returns | formal-model | marginal contribution | Candidate | R |
 | `game-theory` | Game theory | formal-model | strategic interaction | Candidate | R |
-| `incentives` | Incentives | mental-model | payoffs; behavior | Candidate | R |
+| `incentives` | [Incentives](../economics/incentives.md) | mental-model | payoffs; behavior | Draft v2 | R |
 | `leverage` | Leverage | mental-model | effect per unit input; counter-risk | Candidate | R |
 | `moral-hazard` | Moral hazard | model | post-transaction hidden action | Candidate | R |
 | `network-effects` | Network effects | model | value changes with participation | Candidate | R |
@@ -82,6 +84,7 @@ Source keys: **U** user-specified Untools topics; **FS** Farnam Street discovery
 | `ishikawa-diagram` | Ishikawa diagram | method | possible causes; investigation | Candidate | U |
 | `morphological-analysis` | Morphological analysis (Zwicky box) | method | combine design parameters | Candidate | U |
 | `technology-feature-judgment` | [Technology and feature judgment](../engineering/technology-selection.md) | playbook | selection; reuse; trade-offs | Starter note | Starter pack |
+| `littles-law` | [Little's Law](../engineering/littles-law.md) | formal-model | queue length; wait time; work in progress | Draft v2 | R |
 
 ### Epistemology & reasoning
 
@@ -89,13 +92,14 @@ Source keys: **U** user-specified Untools topics; **FS** Farnam Street discovery
 |---|---|---|---|---|---|
 | `abstraction-laddering` | Abstraction laddering | method | change level of problem framing | Candidate | U |
 | `first-principles-thinking` | [First-principles thinking](../decision/first-principles-thinking.md) | framework | test assumptions; reconstruct | Expanded v1 | U; FS |
-| `inversion` | Inversion | method | failure prevention; opposite question | Candidate | U; FS |
+| `inversion` | [Inversion](../reasoning/inversion.md) | method | failure prevention; opposite question | Draft v2 | U; FS |
 | `issue-trees` | Issue trees | method | decompose questions | Candidate | U |
 | `ladder-of-inference` | Ladder of inference | framework | observations to conclusions | Candidate | U |
-| `map-vs-territory` | Map versus territory | mental-model | representation versus reality | Candidate | FS |
-| `occams-razor` | Occam's razor | heuristic | competing explanations; simplicity | Candidate | TK |
+| `map-vs-territory` | [Map versus territory](../reasoning/map-vs-territory.md) | mental-model | representation versus reality | Draft v2 | FS |
+| `occams-razor` | [Occam's razor](../reasoning/occams-razor.md) | heuristic | competing explanations; simplicity | Draft v2 | TK |
 | `productive-thinking-model` | Productive Thinking Model | framework | creative problem framing | Candidate | U |
 | `revise-beliefs-with-evidence` | [Revise beliefs when evidence changes](../principles/revise-beliefs-with-evidence.md) | principle | contradictory observations; correction | Expanded v1 | P; original |
+| `hanlons-razor` | [Hanlon's razor](../reasoning/hanlons-razor.md) | heuristic | attributing malice; blame after a failure | Draft v2 | FS |
 
 ### Learning & cognition
 
@@ -113,7 +117,7 @@ Source keys: **U** user-specified Untools topics; **FS** Farnam Street discovery
 | `mastery-and-motivation` | Mastery and motivation | principle | craft; sustainable engagement | Candidate | R |
 | `pattern-recognition` | Pattern recognition | concept | inductive recognition; false patterns | Candidate | R |
 | `retrieval-practice` | [Retrieval practice](../learning/retrieval-practice.md) | method | recall; independent application | Starter note | Starter pack |
-| `sunk-cost-fallacy` | Sunk-cost fallacy | empirical-effect | past effort; continuing decisions | Candidate | R |
+| `sunk-cost-fallacy` | [Sunk-cost fallacy](../learning/sunk-cost-fallacy.md) | empirical-effect | past effort; continuing decisions | Draft v2 | R |
 
 ### Physics & mathematics
 
@@ -131,13 +135,13 @@ Source keys: **U** user-specified Untools topics; **FS** Farnam Street discovery
 | `bayesian-updating` | Bayesian updating | formal-model | evidence updates prior | Candidate | R |
 | `calibration` | Calibration | method | probability reliability | Candidate | R |
 | `expected-utility` | Expected utility | formal-model | preference; uncertain outcome | Candidate | R |
-| `expected-value` | Expected value | formal-model | weighted outcomes | Candidate | R |
+| `expected-value` | [Expected value](../probability/expected-value.md) | formal-model | weighted outcomes | Draft v2 | R |
 | `monte-carlo` | Monte Carlo simulation | method | uncertain inputs; simulation | Candidate | R |
 | `probabilistic-thinking` | Probabilistic thinking | framework | uncertainty; distributions | Candidate | R |
 | `reference-class-forecasting` | Reference-class forecasting | method | outside-view estimation | Candidate | R |
-| `regression-to-mean` | Regression to the mean | formal-model | extremes; repeated observations | Candidate | R |
+| `regression-to-mean` | [Regression to the mean](../probability/regression-to-mean.md) | formal-model | extremes; repeated observations | Draft v2 | R |
 | `signal-noise` | Signal versus noise | mental-model | measurements; uncertainty | Candidate | R |
-| `survivorship-bias` | Survivorship bias | bias | missing unsuccessful observations | Candidate | R |
+| `survivorship-bias` | [Survivorship bias](../probability/survivorship-bias.md) | bias | missing unsuccessful observations | Draft v2 | R |
 
 ### Product & strategy
 
@@ -155,7 +159,7 @@ Source keys: **U** user-specified Untools topics; **FS** Farnam Street discovery
 | `asymmetric-outcomes` | Asymmetric outcomes | mental-model | uneven downside and upside | Candidate | R |
 | `diversification` | [Diversification](../finance/diversification.md) | mental-model | concentration; correlated exposures | Starter note | Starter pack |
 | `lindy-effect` | Lindy effect | heuristic | survival conditioning; scope | Candidate | R |
-| `margin-of-safety` | Margin of safety | heuristic | uncertainty buffer | Candidate | R |
+| `margin-of-safety` | [Margin of safety](../risk/margin-of-safety.md) | heuristic | uncertainty buffer | Draft v2 | R |
 | `optionality` | Optionality | mental-model | preserve future choices | Candidate | R |
 | `premortem` | Pre-mortem | method | imagine failure; diagnose reasons | Candidate | R |
 | `redundancy` | Redundancy | concept | failure tolerance; correlated risks | Candidate | R |
@@ -176,13 +180,13 @@ Source keys: **U** user-specified Untools topics; **FS** Farnam Street discovery
 | Stable ID | Model / principle | Kind | Recognize when | Status | Discovery |
 |---|---|---|---|---|---|
 | `balancing-feedback-loop` | Balancing feedback loop | model | counteracting disturbance | Candidate | U; Meadows |
-| `bottlenecks` | Bottlenecks and constraints | model | limiting throughput | Candidate | R |
+| `bottlenecks` | [Bottlenecks and constraints](../systems/bottlenecks.md) | model | limiting throughput | Draft v2 | R |
 | `bounded-flow` | [Bounded flow](../engineering/bounded-flow.md) | model | queues; overload | Starter note | Starter pack |
 | `connection-circles` | Connection circles | method | causal hypotheses; loops | Candidate | U |
 | `delays` | Delays | concept | lag between cause and effect | Candidate | R |
 | `emergence` | Emergence | concept | collective behavior | Candidate | R |
 | `feedback-loops` | [Feedback loops](../systems/feedback-loops.md) | model | causal cycle; stability; change | Expanded v1 | U; Meadows |
-| `goodhart-law` | Goodhart's law | heuristic | proxy becomes target | Candidate | R |
+| `goodhart-law` | [Goodhart's law](../systems/goodhart-law.md) | heuristic | proxy becomes target | Draft v2 | R |
 | `iceberg-model` | Iceberg model | framework | events; patterns; structures | Candidate | U |
 | `nonlinearity` | Nonlinearity | concept | non-proportional response | Candidate | R |
 | `reinforcing-feedback-loop` | Reinforcing feedback loop | model | amplification | Candidate | U; Meadows |

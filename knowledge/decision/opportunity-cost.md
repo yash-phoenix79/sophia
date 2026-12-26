@@ -115,6 +115,7 @@ Under 15 minutes.
 - **complements** [Bounded flow and backpressure](../engineering/bounded-flow.md) — a hard capacity bound makes displacement explicit at system level: admitting one more item means delaying or rejecting another.
 - **applies-in** [Sleep, capacity and recovery](../health/sleep.md) — trading sleep for extra work hours has an opportunity cost in next-day attention and health that a simple hours count hides.
 - **complements** [Compounding and real purchasing power](../finance/compounding-real-value.md) — money spent today forgoes its compounded real growth, so the displaced alternative grows with the time horizon.
+- **complements** [Second-order thinking](second-order-thinking.md) — opportunity cost widens the frame across the alternatives given up now, while second-order thinking widens it across later reactions and time; both counter fixation on the visible first effect.
 
 ## Sources
 

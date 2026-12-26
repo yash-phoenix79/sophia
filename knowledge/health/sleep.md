@@ -126,6 +126,7 @@ flowchart LR
 - **complements** [Implementation intentions](../learning/implementation-intentions.md) — an if-then cue can support a consistent bedtime routine, but a rigid plan must not override recovery needs.
 - **analogous-to** [Bounded flow and backpressure](../engineering/bounded-flow.md) — running above sustainable capacity builds a backlog in both; the analogy breaks because sleep debt is biological, its recovery is not a simple drain rate, and the person cannot see their own queue.
 - **complements** [Revise beliefs when evidence changes](../principles/revise-beliefs-with-evidence.md) — because felt sleepiness plateaus while performance falls, judge readiness by objective signals such as errors rather than by self-report.
+- **complements** [Hanlon's razor](../reasoning/hanlons-razor.md) — fatigue from short or disrupted sleep is a concrete situational cause of lapses, worth checking before an error is read as carelessness or bad intent.
 
 ## Sources
 

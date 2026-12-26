@@ -139,6 +139,8 @@ Unverified here: moderator results within the meta-analysis and later replicatio
 - **complements** [Opportunity cost](../decision/opportunity-cost.md) — each plan claims a time slot, so reserve capacity for the actual chosen goal rather than stacking plans.
 - **complements** [Revise beliefs when evidence changes](../principles/revise-beliefs-with-evidence.md) — the cue/attempt/result record is the evidence for revising a plan instead of blaming the person.
 - **analogous-to** [Feedback loops](../systems/feedback-loops.md) — plan, observe and revise form a corrective loop; the analogy breaks because a person's priorities can change the goal itself, not only the action.
+- **contrasts** [Incentives](../economics/incentives.md) — an if-then plan changes behaviour by pre-deciding the response to a cue, whereas incentive design changes the external payoffs; when the payoff structure rewards the wrong act, a personal plan fights the incentive rather than removing it.
+- **complements** [Inversion](../reasoning/inversion.md) — inversion names the specific obstacle or failure moment, and an if-then plan scripts the response to it so the guard actually fires when that moment arrives.
 
 ## Sources
 

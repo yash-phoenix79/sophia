@@ -159,6 +159,9 @@ A lightweight record of the decision keeps it reviewable later. Michael Nygard's
 - **complements** [Working Backwards — First-Principles Product Discovery and PRFAQ](../product/working-backwards.md) — working backwards supplies the customer outcome the feature gate starts from, while this playbook decides the smallest technology that delivers it.
 - **complements** [Revise beliefs when evidence changes](../principles/revise-beliefs-with-evidence.md) — the experiment step with pass/fail criteria set in advance is how enthusiasm for a tool gets updated by evidence instead of by fashion.
 - **complements** [First-principles thinking](../decision/first-principles-thinking.md) — first principles strips a requirement down to the real need; the ladder then rebuilds the minimal system that meets it.
+- **not-equivalent-to** [Occam's razor](../reasoning/occams-razor.md) — preferring the simplest design that meets the bottleneck is a design rule about components, while the razor orders explanations by added assumptions; one does not justify the other.
+- **complements** [Inversion](../reasoning/inversion.md) — after a technology is chosen on evidence, asking how it would fail under real load or a real outage finds the operational risks that a feature comparison misses.
+- **complements** [Survivorship bias](../probability/survivorship-bias.md) — adopter success stories for a technology omit teams that tried it and abandoned it, so evidence for a choice needs the denominator of all adopters.
 
 ## Sources
 
