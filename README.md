@@ -27,6 +27,13 @@ Read the notes directly as Markdown. A future library is intended to work in Obs
 
 - [Evidence foundations and open-source reuse landscape](docs/research/evidence-and-open-source-landscape.md) — 43 research references, standards, project/alternative comparisons, 24 lifecycle capabilities, 12 domain groups and eight generic use surfaces, reuse/deferral judgments and proposed evaluation gates. Documentation-level screening only; not a dependency decision, systematic review or evidence of SOPHIA outcomes.
 
+## Model, principle and method catalog
+
+- [109-entry catalog](knowledge/models/README.md): 17 published notes and 92 candidates, all 25 supplied Untools topic names mapped; this is not complete content or mastery. Five expanded v1 examples are Satisficing, First-principles thinking, Feedback loops, COM-B and Evidence-responsive judgment.
+- [Expanded knowledge note standard](knowledge/models/NOTE_STANDARD.md) — metadata, mechanism, visual intuition, origin/evidence, scope, cases, errors, independent transfer, typed connections and revision.
+- [Typed knowledge relationship graph](knowledge/models/GRAPH.md) — published links plus explicitly proposed candidate relationships. Optional [Obsidian Bases view](knowledge/models/Published%20models.base) for local use with the vault root; actual client acceptance not yet verified.
+- [Source and tool judgments](docs/research/mental-model-sources-and-tooling.md) — Principles.com, Farnam Street, HBCP/BCIO, Untools, ThinkingKit, Model a Day, Society Explained and Clearer Thinking; rights-aware source discovery, Gloss, Obsidian, and Jev decision model with deterministic baseline. No bulk import, paid API, plugin or runtime integration.
+
 ## Status
 
 Founder-approved product direction; original starter pack and manual proof setup. Broad domain coverage, Obsidian graph/import acceptance, agent compatibility, automated retrieval, full/held-out comparative evaluation, CI, automatic synchronization and measurable user benefit have **not** been demonstrated. No backend, hosted service, personal-data store or paid subscription is required to read these files. No automatic actions are authorized by the notes.
