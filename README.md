@@ -16,12 +16,13 @@ Read the notes directly as Markdown. A future library is intended to work in Obs
 
 - [12-note knowledge map](knowledge/README.md) — bounded original material with mechanisms, recognition cues, worked examples, counterexamples, practice and sources.
 - [Manual AI steering](STEERING.md) — a human-invoked, minimal-context reading contract; no integration claimed.
-- [20 fixed synthetic comparison prompts](evals/m1-cases.md), [evaluation protocol and key](evals/m1-protocol.md), [author manual source-application smoke review](evals/m1-manual-smoke.md). Independent A/B, blind scoring, actual Obsidian/client acceptance and human benefit remain pending; do not confuse authored cases or file checks with evidence of improved AI.
+- [20 fixed synthetic comparison prompts](evals/m1-cases.md), [evaluation protocol and key](evals/m1-protocol.md), [author manual source-application smoke review](evals/m1-manual-smoke.md). Do not confuse authored cases or file checks with proof of improved AI.
+- [Four-case isolated A/B pilot results and actual answers](evals/m1-pilot-results.md) — both arms tied on core answer quality; SOPHIA added explicit source traceability, with extra context. Unblinded author scoring, in-distribution synthetic probes and one run per arm; not evidence of a product-wide benefit. Blind scoring, actual Obsidian/client acceptance and real human benefit remain pending.
 
 ## Status
 
-Founder-approved product direction; original starter pack and manual proof setup. Broad domain coverage, Obsidian graph/import acceptance, agent compatibility, retrieval, evaluations, CI, automatic synchronization and measurable user benefit have **not** been demonstrated. No backend, hosted service, personal-data store or paid subscription is required to read these files. No automatic actions are authorized by the notes.
+Founder-approved product direction; original starter pack and manual proof setup. Broad domain coverage, Obsidian graph/import acceptance, agent compatibility, automated retrieval, full/held-out comparative evaluation, CI, automatic synchronization and measurable user benefit have **not** been demonstrated. No backend, hosted service, personal-data store or paid subscription is required to read these files. No automatic actions are authorized by the notes.
 
 Public visibility is not by itself an open-source or open-content license. A redistribution/reuse license and contribution process are pending owner approval; follow applicable rights for third-party links and do not assume a license has been granted. A clean public release begins with original, non-personal synthesis, not a copied private archive.
 
-The next milestone is a bounded comparison of selected knowledge with existing alternatives, not speculative infrastructure.
+The first bounded comparison did not justify further infrastructure or scaling. Next, only if useful and approved: independently authored changed-case tests and real task/learning-transfer evidence. Prefer the ordinary model when sufficient.
