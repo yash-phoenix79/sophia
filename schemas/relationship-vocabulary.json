@@ -1,0 +1,17 @@
+{
+  "description": "Closed vocabulary of typed, directed relationships between knowledge units. A relationship 'A <predicate> B' is written once, in note A's Connections section, as: - **predicate** [B title](relative/path.md) — rationale. Semantics are canonical in knowledge/models/NOTE_STANDARD.md section 4; see ADR 0003.",
+  "predicates": {
+    "requires": {"meaning": "B is a prerequisite needed to understand or use A in the stated context.", "class": "formal", "acyclic": true},
+    "specializes": {"meaning": "A is a narrower subtype or special case of B; not merely similar.", "class": "formal", "acyclic": true},
+    "part-of": {"meaning": "A is a component or step of B.", "class": "formal", "acyclic": true},
+    "explains": {"meaning": "A supplies a mechanism or explanation for B within a stated scope; evidence or a hypothesis label is required.", "class": "formal", "acyclic": false},
+    "complements": {"meaning": "A and B address an overlapping problem differently; the rationale names the combined benefit.", "class": "associative", "acyclic": false},
+    "contrasts": {"meaning": "A is a different approach for a similar situation; the rationale names conditions and trade-offs.", "class": "associative", "acyclic": false},
+    "limits": {"meaning": "A identifies a constraint or failure boundary for applying B.", "class": "formal", "acyclic": false},
+    "applies-in": {"meaning": "A can inform the case, procedure or domain B; efficacy is not guaranteed.", "class": "associative", "acyclic": false},
+    "analogous-to": {"meaning": "A and B share structure by analogy only; the rationale names where the analogy breaks.", "class": "analogy", "acyclic": false},
+    "not-equivalent-to": {"meaning": "Similar or overlapping concepts that must not be conflated; the rationale names the difference.", "class": "formal", "acyclic": false},
+    "evidence-for": {"meaning": "A supports a specified claim in B; not an action authorization.", "class": "evidence", "acyclic": false},
+    "supersedes": {"meaning": "A replaces B by a documented revision; B must remain visible.", "class": "lifecycle", "acyclic": true}
+  }
+}

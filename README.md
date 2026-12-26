@@ -12,6 +12,22 @@ SOPHIA is a public, human-readable knowledge project with an intended agent-read
 
 Read the notes directly as Markdown. A future library is intended to work in Obsidian and through a documented reading contract for compatible AI agents. For a manual trial, point an authorized agent to a relevant note and ask it to explain the applicable principle, limits, evidence and a feasible next step, or read it yourself. Compare with an ordinary answer on the same task. Do not upload personal context to this repository.
 
+## Structure, tooling and governance (2026-12-26)
+
+- [Architecture](docs/ARCHITECTURE.md), [current verified state](docs/CURRENT.md), [roadmap](docs/ROADMAP.md), [backlog](docs/BACKLOG.md) and [decision records](docs/adr/README.md).
+- [Note standard v2](knowledge/models/NOTE_STANDARD.md): every note answers *How it works, Case study, Real-world examples, When to use it, Common mistakes, Try it now*, plus limits, evidence, typed connections and sources.
+- [Generated knowledge graph](generated/knowledge-graph.md) ([JSON](generated/knowledge-graph.json)) and [index](generated/knowledge-index.json), rebuilt from the notes.
+- Local tooling (Python 3.10+, standard library only):
+
+```bash
+python3 -m tools.sophia validate                     # integrity checks
+python3 -m tools.sophia query "client retried and charged twice"
+python3 -m tools.sophia show idempotency             # focused sections + typed links
+python3 -m tools.sophia build                        # regenerate generated/
+```
+
+- Agents that change the repo follow [AGENTS.md](AGENTS.md). Agents that read it follow [STEERING.md](STEERING.md).
+
 ## M1 starter pack
 
 - [12-note knowledge map](knowledge/README.md) — bounded original material with mechanisms, recognition cues, worked examples, counterexamples, practice and sources.
