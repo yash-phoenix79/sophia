@@ -1,0 +1,38 @@
+# Optional Obsidian core Bases view; read-only by convention; not run in Obsidian.
+filters:
+  and:
+    - 'file.inFolder("knowledge")'
+    - 'file.ext == "md"'
+    - 'note.id != null'
+properties:
+  note.id:
+    displayName: Stable ID
+  note.kind:
+    displayName: Type
+  note.domains:
+    displayName: Domains
+  note.status:
+    displayName: Editorial status
+  note.schema_version:
+    displayName: Note standard
+views:
+  - type: table
+    name: Published knowledge
+    order:
+      - file.name
+      - note.id
+      - note.kind
+      - note.domains
+      - note.status
+      - note.schema_version
+      - note.reviewed
+  - type: table
+    name: Expanded v1 models and principles
+    filters:
+      and:
+        - 'note.schema_version == 1'
+    order:
+      - file.name
+      - note.kind
+      - note.domains
+      - note.reviewed
