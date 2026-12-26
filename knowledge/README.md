@@ -18,3 +18,7 @@
 | Protect biological capacity | [Sleep](health/sleep.md) | Duration, quality, functioning and boundaries |
 
 Human reader: start with the real problem, read one relevant note and one meaningful related note only if needed, try the practice, check the result. AI reader: follow the [manual steering](../STEERING.md). The [evaluation cases](../evals/m1-cases.md) are synthetic and should not become training or answering context for the comparison experiment.
+
+## Expanded model and principle catalog (2026-12-26)
+
+The table above remains the historical M1 starter pack. [Current catalog](models/README.md) contains 109 distinct public entries: 17 linked published notes (12 historical starter notes and five new original expanded notes), 92 candidates. [Expanded note standard](models/NOTE_STANDARD.md), [typed knowledge graph](models/GRAPH.md), [optional Obsidian Bases view](models/Published%20models.base), and [research/source and tooling judgments](../docs/research/mental-model-sources-and-tooling.md). Candidate rows are discovery pointers, not factual sources or placeholder notes. Original source/rights review and independent application remain required. Read only the relevant note sections; existing M1/M2 evidence remains scoped to its pinned inputs.
